@@ -1,12 +1,12 @@
 # Amb veu pròpia
 
-Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 73 pàgines de patrons i dotze casos específics del català.
+Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 77 pàgines de patrons i dotze casos específics del català.
 
 ## Ús
 
 Manteniu la carpeta `patrons` al costat de `index.html`. Obriu `index.html` amb un navegador actual. La fotografia, les icones, el gràfic i el laboratori funcionen sense connexió. Per consultar les fonts externes cal accés a Internet.
 
-Analitzeu el text d’exemple o enganxeu-hi un fragment propi. El filtre "Només patrons repetits" selecciona els patrons amb dues coincidències o més. Els títols amb "Quan..." es destaquen quan almenys dues línies tenen aquest inici i semblen encapçalaments. Els guions llargs es compten per usos, amb una finestra de 60 paraules. Els separadors repetits s’agrupen per línia. El recompte no determina si una construcció és excessiva. Cal valorar-ne el context.
+Analitzeu el text d’exemple o enganxeu-hi un fragment propi. El filtre "Només patrons repetits" selecciona els patrons amb dues coincidències o més i les seqüències repetitives dins un mateix fragment. Els títols amb "Quan..." es destaquen quan almenys dues línies tenen aquest inici i semblen encapçalaments. Els guions llargs es compten per usos, amb una finestra de 60 paraules. Els separadors repetits s’agrupen per línia. El recompte no determina si una construcció és excessiva. Cal valorar-ne el context.
 
 El navegador processa el text localment. Les regles poden marcar usos adequats i deixar passar errors. No serveixen per determinar l’autoria ni per qualificar l’alumnat.
 
@@ -122,3 +122,8 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Influència en un debat sense proves](patrons/influencia-en-el-debat.html)
 - [Elogis a l’apartat de premis](patrons/premis-i-reconeixements.html)
 - [Títols que comencen amb "Quan..."](patrons/titols-amb-quan.html)
+
+
+## Proves de les seqüències
+
+Executeu `node tests/series.cjs` a l’arrel del projecte. Es comproven els exemples de les quatre fitxes, les revisions i els usos justificats. També hi ha casos independents i un text mixt.
