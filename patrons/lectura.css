@@ -318,3 +318,6 @@ body{width:min(91%,1190px)}
 .story .variant .exampleTitle{font-size:18px;margin:1.5rem 0 .6rem;color:var(--accent)}
 .story .tornar{display:inline-block;margin-top:1rem;color:var(--accent);font-size:.92rem}
 #variants{scroll-margin-top:1rem}
+
+.family .groupDesc{grid-column:1/-1;margin:0 0 .75rem;line-height:1.45;color:#544c50}
+#labContext a{font-size:15px;text-underline-offset:.2em}

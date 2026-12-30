@@ -20,132 +20,162 @@ Fotografia de [Jay Turner](https://unsplash.com/@t6adventures) a [Unsplash](http
 
 ## Catàleg
 
-### Com es presenta una idea
+### Veu i atribució
 
-- [Informació que es fa esperar](patrons/revelacio-preparada.html)
-  - [Revelació preparada](patrons/revelacio-preparada.html?v=variants#cas-revelacio-preparada)
-  - [Nom ajornat](patrons/revelacio-preparada.html?v=variants#cas-nom-ajornat)
-  - [Suspens en una explicació](patrons/revelacio-preparada.html?v=variants#cas-suspens-en-una-explicacio)
-- [Paral·lelismes negatius](patrons/parallelismes-negatius.html)
-- [Importància sense justificació](patrons/importancia-sense-justificacio.html)
-  - [Importància sense justificació](patrons/importancia-sense-justificacio.html?v=variants#cas-importancia-sense-justificacio)
-  - [Importància atribuïda a posteriori](patrons/importancia-sense-justificacio.html?v=variants#cas-importancia-atribuida-a-posteriori)
-- [Decisions atribuïdes a entitats abstractes](patrons/abstraccions-que-prenen-decisions.html)
-- [Títols que amaguen el tema o anticipen el veredicte](patrons/titols-que-insinuen-o-dicten-el-resultat.html)
-- [Salt de paràgraf emfàtic](patrons/salt-de-paragraf-emfatic.html)
-- [Pregunta retòrica amb resposta immediata](patrons/pregunta-amb-resposta-immediata.html)
-- [Contrastos amb posicions inventades](patrons/objeccio-inventada.html)
-  - [Refutació d’una objecció inventada](patrons/objeccio-inventada.html?v=variants#cas-objeccio-inventada)
-  - [Alternatives que ningú no ha plantejat](patrons/objeccio-inventada.html?v=variants#cas-alternativa-suposada)
-- [Màxima al final del text](patrons/final-sentencios.html)
-- [Introduccions sobre el món actual](patrons/marc-temporal-generic.html)
-
-### Veu i estil
+Qui expressa una opinió o fa una acció i com es recullen les seves paraules.
 
 - [Opinió personal presentada com a impersonal](patrons/veu-de-lautor.html)
-- [Autoavaluació sense criteris](patrons/autoavaluacio-sense-criteris.html)
-- [Modèstia de fórmula](patrons/modestia-de-formula.html)
-- [Fragments nominals en paral·lel](patrons/estructures-nominals-bimembres.html)
-  - [Estructures nominals bimembres](patrons/estructures-nominals-bimembres.html?v=variants#cas-estructures-nominals-bimembres)
-  - [Successió de fragments paral·lels](patrons/estructures-nominals-bimembres.html?v=variants#cas-fragments-parallels)
-- [Guions llargs i incisos](patrons/incis-final-amb-guio.html)
-- [Fórmules d’èmfasi abans de la informació](patrons/formules-demfasi.html)
-- [Una instrucció presentada com a descoberta](patrons/una-instruccio-presentada-com-a-descoberta.html)
-- [Elogis genèrics i to publicitari](patrons/vocabulari-de-prestigi.html)
-  - [Elogis genèrics i vocabulari de prestigi](patrons/vocabulari-de-prestigi.html?v=variants#cas-vocabulari-de-prestigi)
-  - [Llenguatge de fullet publicitari](patrons/vocabulari-de-prestigi.html?v=variants#cas-llenguatge-de-fullet-publicitari)
-- [Pèrdua de la veu en el discurs referit](patrons/veus-uniformitzades-en-el-discurs-referit.html)
-- [Durades vagues o exagerades](patrons/durada-exagerada.html)
 - [Valoració implícita del narrador](patrons/judici-del-narrador.html)
-
-### Textos informatius i respostes de la IA
-
+- [Pèrdua de la veu en el discurs referit](patrons/veus-uniformitzades-en-el-discurs-referit.html)
 - [Atribucions vagues](patrons/atribucions-vagues.html)
-- [Perífrasis en lloc de "ser"](patrons/perifrasis-en-lloc-de-ser.html)
-- [Comentari afegit amb gerundi](patrons/comentari-afegit-amb-gerundi.html)
-- [Enumeracions de tres elements forçades](patrons/enumeracio-de-tres-elements.html)
-- [Variació de sinònims que confon](patrons/variacio-de-sinonims-que-confon.html)
-- [Rangs il·lògics](patrons/rangs-illogics.html)
-- [Llistes amb etiquetes repetides](patrons/llistes-amb-etiquetes-repetides.html)
-- [Marques tipogràfiques acumulades](patrons/marques-tipografiques-acumulades.html)
-- [Restes de la preparació del text](patrons/restes-de-conversa-amb-lassistent.html)
-  - [Restes de conversa amb l’assistent](patrons/restes-de-conversa-amb-lassistent.html?v=variants#cas-restes-de-conversa-amb-lassistent)
-  - [Restes del procés de preparació](patrons/restes-de-conversa-amb-lassistent.html?v=variants#cas-restes-del-proces-de-preparacio)
-- [Acumulació de reserves](patrons/acumulacio-de-reserves.html)
-- [Omplir buits amb conjectures](patrons/omplir-buits-amb-conjectures.html)
-- [Instruccions que descriuen una actualització](patrons/instruccions-centrades-en-els-canvis.html)
-- [Instruccions amb un responsable poc clar](patrons/responsable-poc-clar.html)
-- [Crides promocionals dins d’instruccions](patrons/crida-promocional.html)
-
-### Precisió i estructura
-
-- [Metàfores que substitueixen l’explicació](patrons/metafora-que-substitueix-lexplicacio.html)
-  - [Metàfora que substitueix l’explicació](patrons/metafora-que-substitueix-lexplicacio.html?v=variants#cas-metafora-que-substitueix-lexplicacio)
-  - [Metàfores per situar una dificultat](patrons/metafora-que-substitueix-lexplicacio.html?v=variants#cas-metafores-que-situen-una-dificultat)
-- [Introduccions que repeteixen informació](patrons/anunci-abans-del-contingut.html)
-  - [Anuncis que repeteixen el contingut](patrons/anunci-abans-del-contingut.html?v=variants#cas-anunci-abans-del-contingut)
-  - [Entradeta que repeteix l’índex](patrons/anunci-abans-del-contingut.html?v=variants#cas-entradeta-que-repeteix-lindex)
-  - [Primera frase que repeteix el títol](patrons/anunci-abans-del-contingut.html?v=variants#cas-eco-del-titol)
-  - [Repetició de l’encàrrec abans de respondre](patrons/anunci-abans-del-contingut.html?v=variants#cas-eco-de-l-encarrec)
-- [To de reglament en una instrucció](patrons/registre-de-reglament-en-una-instruccio.html)
-- [Nominalitzacions en títols i consignes](patrons/nominalitzacions-en-consignes.html)
-  - [Nominalitzacions en consignes](patrons/nominalitzacions-en-consignes.html?v=variants#cas-nominalitzacions-en-consignes)
-  - [Títols nominalitzats](patrons/nominalitzacions-en-consignes.html?v=variants#cas-titols-nominalitzats)
-- [Recompte que no coincideix amb la llista](patrons/recompte-de-llistes.html)
-- [Llistes sense criteri d’agrupació](patrons/llista-sense-nom.html)
-
-### Abast i certesa
-
-- [Generalitzacions a partir de dades parcials](patrons/abast-duna-conclusio.html)
-  - [Generalitzacions a partir d’una mostra](patrons/abast-duna-conclusio.html?v=variants#cas-abast-duna-conclusio)
-  - [Una dada convertida en regla general](patrons/abast-duna-conclusio.html?v=variants#cas-maxima-enganxada-a-una-dada)
-- [Adverbis i locucions de certesa](patrons/adverbis-de-certesa.html)
-- [Adjectius negatius sense diagnòstic](patrons/definir-per-allo-que-falta.html)
-- [Negacions absolutes](patrons/negacions-absolutes.html)
-- [Previsions presentades com a resultats](patrons/previsio-o-mesura.html)
-- [Quantitats vagues amb recompte disponible](patrons/quantitat-sense-recompte.html)
+- [Decisions atribuïdes a entitats abstractes](patrons/abstraccions-que-prenen-decisions.html)
 
 ### To i relació amb el lector
 
-- [Anuncis de sinceritat](patrons/anuncis-de-sinceritat.html)
-- [Explicacions reduïdes a un sol factor](patrons/explicacio-totalitzadora.html)
-- [Titulars de desaparició](patrons/titulars-de-desaparicio.html)
-- [Acord automàtic abans de respondre](patrons/acord-automatic.html)
-- [Invitacions buides a aturar-se](patrons/pausa-retorica.html)
+La manera d’adreçar-se al lector i les suposicions sobre el que sap o pensa.
 
-### Sintaxi i comprensió
+- [Coneixements que es pressuposen](patrons/coneixements-que-es-pressuposen.html)
+- [Acord automàtic abans de respondre](patrons/acord-automatic.html)
+- [Anuncis de sinceritat](patrons/anuncis-de-sinceritat.html)
+- [Modèstia de fórmula](patrons/modestia-de-formula.html)
+- [Invitacions buides a aturar-se](patrons/pausa-retorica.html)
+- [Elogis genèrics i to publicitari](patrons/vocabulari-de-prestigi.html)
+  - [Elogis genèrics i vocabulari de prestigi](patrons/vocabulari-de-prestigi.html?v=categories#cas-vocabulari-de-prestigi)
+  - [Llenguatge de fullet publicitari](patrons/vocabulari-de-prestigi.html?v=categories#cas-llenguatge-de-fullet-publicitari)
+
+### Èmfasi i contrast
+
+Les fórmules que destaquen una idea o la contraposen a una altra.
+
+- [Fórmules d’èmfasi abans de la informació](patrons/formules-demfasi.html)
+- [Paral·lelismes negatius](patrons/parallelismes-negatius.html)
+- [Contrastos amb posicions inventades](patrons/objeccio-inventada.html)
+  - [Refutació d’una objecció inventada](patrons/objeccio-inventada.html?v=categories#cas-objeccio-inventada)
+  - [Alternatives que ningú no ha plantejat](patrons/objeccio-inventada.html?v=categories#cas-alternativa-suposada)
+- [Pregunta retòrica amb resposta immediata](patrons/pregunta-amb-resposta-immediata.html)
+- [Preguntes retòriques seguides](patrons/preguntes-retoriques-seguides.html)
+- [Una instrucció presentada com a descoberta](patrons/una-instruccio-presentada-com-a-descoberta.html)
+
+### Ritme i repetició
+
+Les pauses i les estructures que es repeteixen dins d’un paràgraf.
+
+- [Inicis de frase repetits](patrons/inicis-de-frase-repetits.html)
+- [Cadenes de negacions](patrons/cadenes-de-negacions.html)
+- [Fragments nominals en paral·lel](patrons/estructures-nominals-bimembres.html)
+  - [Estructures nominals bimembres](patrons/estructures-nominals-bimembres.html?v=categories#cas-estructures-nominals-bimembres)
+  - [Successió de fragments paral·lels](patrons/estructures-nominals-bimembres.html?v=categories#cas-fragments-parallels)
+- [Salt de paràgraf emfàtic](patrons/salt-de-paragraf-emfatic.html)
+- [Paràfrasis que no afegeixen informació](patrons/parafrasi-redundant.html)
+
+### Abast i certesa
+
+El grau de seguretat d’una afirmació i els límits de les dades que la sostenen.
+
+- [Generalitzacions a partir de dades parcials](patrons/abast-duna-conclusio.html)
+  - [Generalitzacions a partir d’una mostra](patrons/abast-duna-conclusio.html?v=categories#cas-abast-duna-conclusio)
+  - [Una dada convertida en regla general](patrons/abast-duna-conclusio.html?v=categories#cas-maxima-enganxada-a-una-dada)
+- [Adverbis i locucions de certesa](patrons/adverbis-de-certesa.html)
+- [Acumulació de reserves](patrons/acumulacio-de-reserves.html)
+- [Negacions absolutes](patrons/negacions-absolutes.html)
+- [Explicacions reduïdes a un sol factor](patrons/explicacio-totalitzadora.html)
+- [Omplir buits amb conjectures](patrons/omplir-buits-amb-conjectures.html)
+- [Previsions presentades com a resultats](patrons/previsio-o-mesura.html)
+- [Quantitats vagues amb recompte disponible](patrons/quantitat-sense-recompte.html)
+
+### Mèrits i valoracions
+
+Els fets que justifiquen un elogi o la importància que es dona a un projecte.
+
+- [Importància sense justificació](patrons/importancia-sense-justificacio.html)
+  - [Importància sense justificació](patrons/importancia-sense-justificacio.html?v=categories#cas-importancia-sense-justificacio)
+  - [Importància atribuïda a posteriori](patrons/importancia-sense-justificacio.html?v=categories#cas-importancia-atribuida-a-posteriori)
+- [Autoavaluació sense criteris](patrons/autoavaluacio-sense-criteris.html)
+- [Influència en un debat sense proves](patrons/influencia-en-el-debat.html)
+- [El ressò mediàtic com a mèrit](patrons/resso-mediatic.html)
+- [Elogis a l’apartat de premis](patrons/premis-i-reconeixements.html)
+
+### Precisió del vocabulari
+
+Les paraules que deixen dubtes sobre què volen dir o a què es refereixen.
+
+- [Termes nous sense explicació](patrons/termes-inventats-sense-explicacio.html)
+- [Variació de sinònims que confon](patrons/variacio-de-sinonims-que-confon.html)
+- [Relacions imprecises](patrons/relacions-imprecises.html)
+- [Metàfores que substitueixen l’explicació](patrons/metafora-que-substitueix-lexplicacio.html)
+  - [Metàfora que substitueix l’explicació](patrons/metafora-que-substitueix-lexplicacio.html?v=categories#cas-metafora-que-substitueix-lexplicacio)
+  - [Metàfores per situar una dificultat](patrons/metafora-que-substitueix-lexplicacio.html?v=categories#cas-metafores-que-situen-una-dificultat)
+- [Adjectius negatius sense diagnòstic](patrons/definir-per-allo-que-falta.html)
+- [Durades vagues o exagerades](patrons/durada-exagerada.html)
+- [Perífrasis en lloc de "ser"](patrons/perifrasis-en-lloc-de-ser.html)
+
+### Sintaxi i cohesió
+
+La relació entre les parts d’una frase i els vincles entre oracions.
 
 - [Cadenes de complements del nom](patrons/acumulacio-de-noms.html)
 - [Incisos que separen parts de la frase](patrons/distancia-entre-el-subjecte-i-el-verb.html)
-  - [Distància entre el subjecte i el verb](patrons/distancia-entre-el-subjecte-i-el-verb.html?v=variants#cas-distancia-entre-el-subjecte-i-el-verb)
-  - [Condicions entre el verb i el complement](patrons/distancia-entre-el-subjecte-i-el-verb.html?v=variants#cas-verb-i-complement)
+  - [Distància entre el subjecte i el verb](patrons/distancia-entre-el-subjecte-i-el-verb.html?v=categories#cas-distancia-entre-el-subjecte-i-el-verb)
+  - [Condicions entre el verb i el complement](patrons/distancia-entre-el-subjecte-i-el-verb.html?v=categories#cas-verb-i-complement)
+- [Nominalitzacions en títols i consignes](patrons/nominalitzacions-en-consignes.html)
+  - [Nominalitzacions en consignes](patrons/nominalitzacions-en-consignes.html?v=categories#cas-nominalitzacions-en-consignes)
+  - [Títols nominalitzats](patrons/nominalitzacions-en-consignes.html?v=categories#cas-titols-nominalitzats)
+- [Comentari afegit amb gerundi](patrons/comentari-afegit-amb-gerundi.html)
 - [Relatives que deixen la conseqüència al final](patrons/relatiu-que-recull-tota-una-oracio.html)
-- [Fets que el lector ha de relacionar](patrons/connectors-incompatibles.html)
 - [Demostratius amb més d’un antecedent](patrons/demostratiu-ambigu.html)
+- [Fets que el lector ha de relacionar](patrons/connectors-incompatibles.html)
 
-### Instruccions i materials docents
+### Títols i encapçalaments
 
-- [Fletxes que substitueixen verbs](patrons/fletxes-que-substitueixen-verbs.html)
-- [Termes nous sense explicació](patrons/termes-inventats-sense-explicacio.html)
-- [Enllaços sense una finalitat clara](patrons/enllac-sense-finalitat.html)
+La informació que anuncia un títol i les fórmules que es repeteixen a l’índex.
 
-### Divulgació i biografies
-
-- [Relacions imprecises](patrons/relacions-imprecises.html)
-- [Conclusions genèriques sobre el futur](patrons/conclusions-de-futur.html)
-- [El títol convertit en nom propi](patrons/titol-com-a-nom.html)
-- [El ressò mediàtic com a mèrit](patrons/resso-mediatic.html)
-- [Influència en un debat sense proves](patrons/influencia-en-el-debat.html)
-- [Elogis a l’apartat de premis](patrons/premis-i-reconeixements.html)
+- [Títols que amaguen el tema o anticipen el veredicte](patrons/titols-que-insinuen-o-dicten-el-resultat.html)
 - [Títols que comencen amb "Quan..."](patrons/titols-amb-quan.html)
+- [Titulars de desaparició](patrons/titulars-de-desaparicio.html)
+- [El títol convertit en nom propi](patrons/titol-com-a-nom.html)
 
-### Seqüències i relació amb el lector
+### Inicis i finals de text
 
-- [Preguntes retòriques seguides](patrons/preguntes-retoriques-seguides.html)
-- [Inicis de frase repetits](patrons/inicis-de-frase-repetits.html)
-- [Cadenes de negacions](patrons/cadenes-de-negacions.html)
-- [Coneixements que es pressuposen](patrons/coneixements-que-es-pressuposen.html)
-- [Paràfrasis que no afegeixen informació](patrons/parafrasi-redundant.html)
+Els preàmbuls que retarden la informació i els tancaments que servirien per a qualsevol text.
+
+- [Introduccions que repeteixen informació](patrons/anunci-abans-del-contingut.html)
+  - [Anuncis que repeteixen el contingut](patrons/anunci-abans-del-contingut.html?v=categories#cas-anunci-abans-del-contingut)
+  - [Entradeta que repeteix l’índex](patrons/anunci-abans-del-contingut.html?v=categories#cas-entradeta-que-repeteix-lindex)
+  - [Primera frase que repeteix el títol](patrons/anunci-abans-del-contingut.html?v=categories#cas-eco-del-titol)
+  - [Repetició de l’encàrrec abans de respondre](patrons/anunci-abans-del-contingut.html?v=categories#cas-eco-de-l-encarrec)
+- [Introduccions sobre el món actual](patrons/marc-temporal-generic.html)
+- [Informació que es fa esperar](patrons/revelacio-preparada.html)
+  - [Revelació preparada](patrons/revelacio-preparada.html?v=categories#cas-revelacio-preparada)
+  - [Nom ajornat](patrons/revelacio-preparada.html?v=categories#cas-nom-ajornat)
+  - [Suspens en una explicació](patrons/revelacio-preparada.html?v=categories#cas-suspens-en-una-explicacio)
+- [Màxima al final del text](patrons/final-sentencios.html)
+- [Conclusions genèriques sobre el futur](patrons/conclusions-de-futur.html)
+
+### Llistes i marques gràfiques
+
+Com s’agrupen els elements i quin ús es fa dels signes i de la tipografia.
+
+- [Llistes sense criteri d’agrupació](patrons/llista-sense-nom.html)
+- [Recompte que no coincideix amb la llista](patrons/recompte-de-llistes.html)
+- [Llistes amb etiquetes repetides](patrons/llistes-amb-etiquetes-repetides.html)
+- [Enumeracions de tres elements forçades](patrons/enumeracio-de-tres-elements.html)
+- [Rangs il·lògics](patrons/rangs-illogics.html)
+- [Fletxes que substitueixen verbs](patrons/fletxes-que-substitueixen-verbs.html)
+- [Guions llargs i incisos](patrons/incis-final-amb-guio.html)
+- [Marques tipogràfiques acumulades](patrons/marques-tipografiques-acumulades.html)
+
+### Instruccions i documents d’ús
+
+La informació que necessita el destinatari per seguir una instrucció o utilitzar un recurs.
+
+- [Instruccions amb un responsable poc clar](patrons/responsable-poc-clar.html)
+- [To de reglament en una instrucció](patrons/registre-de-reglament-en-una-instruccio.html)
+- [Instruccions que descriuen una actualització](patrons/instruccions-centrades-en-els-canvis.html)
+- [Enllaços sense una finalitat clara](patrons/enllac-sense-finalitat.html)
+- [Restes de la preparació del text](patrons/restes-de-conversa-amb-lassistent.html)
+  - [Restes de conversa amb l’assistent](patrons/restes-de-conversa-amb-lassistent.html?v=categories#cas-restes-de-conversa-amb-lassistent)
+  - [Restes del procés de preparació](patrons/restes-de-conversa-amb-lassistent.html?v=categories#cas-restes-del-proces-de-preparacio)
+- [Crides promocionals dins d’instruccions](patrons/crida-promocional.html)
 
 ## Proves de les seqüències
 
