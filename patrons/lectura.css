@@ -273,3 +273,8 @@ body{width:min(91%,1190px)}
 #notes .labFamily>details[open] p{padding:10px 0 0}
 #notes .labFamily>details summary:after{border-color:var(--accent)}
 @media(max-width:640px){#labBreakdown{grid-template-columns:1fr;gap:7px}#labBreakdown button{min-height:52px;padding:9px 12px}#labBreakdown .categoryId{font-size:15px}#labContext h3{font-size:18px}}
+
+.story .exampleTitle,.caBody .exampleTitle{font-size:18px;line-height:1.35;letter-spacing:-.02em;margin:24px 0 10px;color:var(--accent);font-weight:650}
+.story .exampleTitle+.compare,.caBody .exampleTitle+.compare{break-inside:avoid}
+.exampleTitle{break-after:avoid}
+.caBody .exampleTitle:first-child{margin-top:8px}
