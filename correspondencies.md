@@ -2,7 +2,7 @@
 
 Els dos reculls de Claude-isms combinen observacions d’edició i criteris de llegibilitat en anglès. Les 63 regles del segon article compten coincidències al blog dels autors. Aquestes dades no mesuren la freqüència dels patrons en català.
 
-Dels 128 punts, 127 es treballen en 57 fitxes ampliades i 16 de noves. Les altres 20 fitxes del catàleg mantenen les seves fonts. El punt 125 tracta variants ortogràfiques de l’anglès.
+El catàleg recull 123 dels 128 punts de Claude-isms. Els punts 39, 60, 62, 125 i 128 queden com a referències de l’original anglès sense fitxa catalana.
 
 ## 1. Sinceritat anunciada
 
@@ -234,9 +234,10 @@ Si la novetat és personal, podeu dir "fins avui no sabia que..." sense atribuir
 
 ## 39. Argot de programació
 
-[Claude-isms, setembre (39)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Clixés sobre el funcionament de les eines digitals](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/argot-tecnic-imprecis.html)
+[Claude-isms, setembre (39)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Sense fitxa catalana
 
-Davant d’una metàfora entre especialistes, descriviu quin error pot cometre qui utilitza l’eina.
+Vocabulari de desenvolupadors.
+
 
 ## 40. Lèxic recurrent
 
@@ -360,9 +361,10 @@ Si el relat explica per què una decisió va importar, identifiqueu la conseqü�
 
 ## 60. El·lipsi verbal
 
-[Claude-isms, setembre (60)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Negació final amb el verb elidit](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/contrast-final-amb-verb-elidit.html)
+[Claude-isms, setembre (60)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Sense fitxa catalana
 
-En català també es pot ometre tot el predicat després de "no". Recupereu-lo si hi ha més d’una lectura.
+L’auxiliar anglès queda sol al final. L’el·lipsi catalana funciona d’una altra manera.
+
 
 ## 61. Descoberta de fórmula
 
@@ -372,9 +374,10 @@ A "resulta que", comproveu si hi ha una expectativa prèvia que justifiqui la so
 
 ## 62. Promeses de simplicitat
 
-[Claude-isms, setembre (62)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Clixés sobre el funcionament de les eines digitals](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/argot-tecnic-imprecis.html)
+[Claude-isms, setembre (62)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Sense fitxa catalana
 
-Preciseu si "sense configuració" vol dir que hi ha valors per defecte o que el centre ja ho ha preparat.
+Eslògans anglesos de programari.
+
 
 ## 63. Franquesa de fórmula
 
@@ -522,7 +525,7 @@ Feu coincidir el salt amb el canvi d’interlocutor o de tesi quan faciliti el s
 
 ## 87. Relació expressada pel connector
 
-[Claude-isms, setembre (87)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) — Fitxa nova — [Connectors que confonen la relació entre idees](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/connectors-incompatibles.html)
+[Claude-isms, setembre (87)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) — Fitxa nova — [Fets que el lector ha de relacionar](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/connectors-incompatibles.html)
 
 Distingiu si la frase següent aporta una causa o introdueix una excepció.
 
@@ -546,7 +549,7 @@ Compareu "No és massa tard?" amb "És massa tard?". La primera pregunta pot ant
 
 ## 91. Concessió i excepció
 
-[Claude-isms, setembre (91)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) — Fitxa nova — [Connectors que confonen la relació entre idees](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/connectors-incompatibles.html)
+[Claude-isms, setembre (91)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) — Fitxa nova — [Fets que el lector ha de relacionar](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/connectors-incompatibles.html)
 
 Acosteu l’excepció a la regla perquè quedi clar a quins casos s’aplica.
 
@@ -648,7 +651,7 @@ El nom d’una eina no explica per què resol el problema. Descriviu-ne la funci
 
 ## 108. Fets sense nexe explícit
 
-[Claude-isms, desembre (108)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa nova — [Connectors que confonen la relació entre idees](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/connectors-incompatibles.html)
+[Claude-isms, desembre (108)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa nova — [Fets que el lector ha de relacionar](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/connectors-incompatibles.html)
 
 Si només consta la successió dels fets, preserveu l’ordre sense atribuir-hi causalitat.
 
@@ -660,7 +663,7 @@ Marqueu on comença i on acaba la hipòtesi. Repetiu la reserva si una frase es 
 
 ## 110. Segona paràfrasi
 
-[Claude-isms, desembre (110)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa nova — [Paràfrasis que repeteixen la mateixa frase](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/parafrasi-redundant.html)
+[Claude-isms, desembre (110)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa nova — [Paràfrasis que no afegeixen informació](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/parafrasi-redundant.html)
 
 Una reformulació es justifica si aporta una definició o un exemple que facilita la comprensió.
 
@@ -690,7 +693,7 @@ Busqueu recordatoris com "la resta queda igual" que depenen d’un esborrany ant
 
 ## 115. Enllaç sense finalitat
 
-[Claude-isms, desembre (115)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa nova — [Enllaços que no indiquen el destí](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/enllac-sense-finalitat.html)
+[Claude-isms, desembre (115)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa nova — [Enllaços sense una finalitat clara](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/enllac-sense-finalitat.html)
 
 Indiqueu què trobarà el lector al destí i per a quina tasca ho necessita.
 
@@ -768,6 +771,6 @@ Si teniu el recompte, doneu el nombre de casos i el total. Si falta, manteniu l�
 
 ## 128. Adjectiu compost amb guionets
 
-[Claude-isms, desembre (128)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#11-from-shreya-shankars-plain-writing-skill) — Fitxa ampliada — [Guionets traslladats de l’anglès](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/guionets-traslladats-de-langles.html)
+[Claude-isms, desembre (128)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#11-from-shreya-shankars-plain-writing-skill) — Sense fitxa catalana
 
-Si el compost imita una forma anglesa, expliqueu la propietat amb una expressió catalana entenedora.
+La creació de compostos anglesos amb guionets no té una correspondència sistemàtica en català.

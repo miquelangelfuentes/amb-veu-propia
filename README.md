@@ -1,6 +1,6 @@
 # Amb veu pròpia
 
-Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 93 pàgines de patrons i dotze casos específics del català.
+Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 86 pàgines de patrons i dotze casos específics del català.
 
 ## Ús
 
@@ -20,8 +20,6 @@ Fotografia de [Jay Turner](https://unsplash.com/@t6adventures) a [Unsplash](http
 
 ## Catàleg
 
-Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oaustegard/claude-skills/blob/61efc049d08ee2c2f6d7492a7f39ac0019f81006/declauding/references/register.md). Cinc ampliacions adapten qüestions de veu, atribució, abast, nominalització i ritme al treball escolar. Les sis fitxes de divulgació i biografies parteixen de la guia de Wikipedia. El laboratori cobreix 30 patrons i dotze casos de català. La resta requereix lectura manual.
-
 ### Com es presenta una idea
 
 - [Revelació preparada](patrons/revelacio-preparada.html)
@@ -36,6 +34,8 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Pregunta retòrica amb resposta immediata](patrons/pregunta-amb-resposta-immediata.html)
 - [Refutació d’una objecció inventada](patrons/objeccio-inventada.html)
 - [Màxima al final del text](patrons/final-sentencios.html)
+- [Introduccions sobre el món actual](patrons/marc-temporal-generic.html)
+- [Alternatives que ningú no ha plantejat](patrons/alternativa-suposada.html)
 
 ### Veu i estil
 
@@ -47,7 +47,6 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Guions llargs i incisos](patrons/incis-final-amb-guio.html)
 - [Fórmules d’èmfasi abans de la informació](patrons/formules-demfasi.html)
 - [Una instrucció presentada com a descoberta](patrons/una-instruccio-presentada-com-a-descoberta.html)
-- [Clixés sobre el funcionament de les eines digitals](patrons/argot-tecnic-imprecis.html)
 - [Elogis genèrics i vocabulari de prestigi](patrons/vocabulari-de-prestigi.html)
 - [Pèrdua de la veu en el discurs referit](patrons/veus-uniformitzades-en-el-discurs-referit.html)
 - [Durades vagues o exagerades](patrons/durada-exagerada.html)
@@ -68,7 +67,8 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Omplir buits amb conjectures](patrons/omplir-buits-amb-conjectures.html)
 - [Instruccions que descriuen una actualització](patrons/instruccions-centrades-en-els-canvis.html)
 - [Instruccions amb un responsable poc clar](patrons/responsable-poc-clar.html)
-- [Guionets traslladats de l’anglès](patrons/guionets-traslladats-de-langles.html)
+- [Repetició de l’encàrrec abans de respondre](patrons/eco-de-l-encarrec.html)
+- [Crides promocionals dins d’instruccions](patrons/crida-promocional.html)
 
 ### Precisió i estructura
 
@@ -79,31 +79,35 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Títols nominalitzats](patrons/titols-nominalitzats.html)
 - [Nominalitzacions en consignes](patrons/nominalitzacions-en-consignes.html)
 - [Entradeta que repeteix l’índex](patrons/entradeta-que-repeteix-lindex.html)
+- [Recompte que no coincideix amb la llista](patrons/recompte-de-llistes.html)
+- [Llistes sense criteri d’agrupació](patrons/llista-sense-nom.html)
 
 ### Abast i certesa
 
 - [Generalitzacions a partir d’una mostra](patrons/abast-duna-conclusio.html)
 - [Adverbis i locucions de certesa](patrons/adverbis-de-certesa.html)
-- [Eines que semblen prendre decisions](patrons/llenguatge-de-sentencia.html)
-- [Etiquetes que no expliquen la verificació](patrons/etiquetes-de-verificacio.html)
 - [Adjectius negatius sense diagnòstic](patrons/definir-per-allo-que-falta.html)
 - [Negacions absolutes](patrons/negacions-absolutes.html)
+- [Previsions presentades com a resultats](patrons/previsio-o-mesura.html)
+- [Quantitats vagues amb recompte disponible](patrons/quantitat-sense-recompte.html)
 
 ### To i relació amb el lector
 
 - [Anuncis de sinceritat](patrons/anuncis-de-sinceritat.html)
-- [Negació final amb el verb elidit](patrons/contrast-final-amb-verb-elidit.html)
 - [Importància atribuïda a posteriori](patrons/importancia-atribuida-a-posteriori.html)
 - [Explicacions reduïdes a un sol factor](patrons/explicacio-totalitzadora.html)
 - [Titulars de desaparició](patrons/titulars-de-desaparicio.html)
+- [Acord automàtic abans de respondre](patrons/acord-automatic.html)
+- [Invitacions buides a aturar-se](patrons/pausa-retorica.html)
 
 ### Sintaxi i comprensió
 
 - [Cadenes de complements del nom](patrons/acumulacio-de-noms.html)
-- [Verbs poc transparents creats a partir de noms](patrons/verbs-creats-a-partir-de-noms.html)
-- [Omissió de la conjunció "que"](patrons/omissio-de-la-conjuncio-que.html)
 - [Distància entre el subjecte i el verb](patrons/distancia-entre-el-subjecte-i-el-verb.html)
 - [Relatives que deixen la conseqüència al final](patrons/relatiu-que-recull-tota-una-oracio.html)
+- [Fets que el lector ha de relacionar](patrons/connectors-incompatibles.html)
+- [Demostratius amb més d’un antecedent](patrons/demostratiu-ambigu.html)
+- [Condicions entre el verb i el complement](patrons/verb-i-complement.html)
 
 ### Instruccions i materials docents
 
@@ -111,7 +115,8 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Termes nous sense explicació](patrons/termes-inventats-sense-explicacio.html)
 - [Llenguatge de fullet publicitari](patrons/llenguatge-de-fullet-publicitari.html)
 - [Restes del procés de preparació](patrons/restes-del-proces-de-preparacio.html)
-
+- [Enllaços sense una finalitat clara](patrons/enllac-sense-finalitat.html)
+- [Primera frase que repeteix el títol](patrons/eco-del-titol.html)
 
 ### Divulgació i biografies
 
@@ -123,13 +128,13 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Elogis a l’apartat de premis](patrons/premis-i-reconeixements.html)
 - [Títols que comencen amb "Quan..."](patrons/titols-amb-quan.html)
 
-
 ### Seqüències i relació amb el lector
 
 - [Preguntes retòriques seguides](patrons/preguntes-retoriques-seguides.html)
 - [Inicis de frase repetits](patrons/inicis-de-frase-repetits.html)
 - [Cadenes de negacions](patrons/cadenes-de-negacions.html)
 - [Coneixements que es pressuposen](patrons/coneixements-que-es-pressuposen.html)
+- [Paràfrasis que no afegeixen informació](patrons/parafrasi-redundant.html)
 
 ## Proves de les seqüències
 
@@ -137,3 +142,5 @@ Executeu `node tests/series.cjs` a l’arrel del projecte. Es comproven els exem
 
 
 [Correspondència dels 128 punts de Claude-isms amb el catàleg](correspondencies.md)
+
+Executeu també `node tests/claudismes.cjs` per comprovar les adaptacions i les exclusions.

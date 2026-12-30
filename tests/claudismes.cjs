@@ -9,13 +9,13 @@ const cases=[
  ['Pareu un instant a pensar-hi.','Atureu-vos a pensar-hi i dibuixeu un esquema.'],
  ['En un món que canvia constantment, fem lectura.','En un món de ficció, els animals parlen.'],
  ['En comptes de quedar-me de braços plegats, vaig insistir.','En lloc de caminar, van nedar.'],
- ['Encara que feia sol, però teníem fred.','Encara que feia sol, teníem fred.'],
+ ['Faltava una monitora. Després van decidir tancar el taller.','Encara que feia sol, teníem fred.'],
  ['Calen quatre documents: carta, rebut i certificat.','Prepareu dos documents: rebut i permís.'],
  ['Segons les estimacions, han comptat 24 visites per a demà.','Segons la projecció, hem registrat 24 inscripcions per a demà.'],
  ['El taller dura poc. En altres paraules, el taller dura poc.','El taller dura poc. És a dir, uns deu minuts.'],
- ['Per llegir la memòria, premeu aquí.','Feu clic sobre la fotografia.'],
+ ['Vegeu el document de suport.','Feu clic sobre la fotografia.'],
  ['# Jornada esportiva\nJornada esportiva. Hi haurà curses.','Jornada esportiva\nLa jornada esportiva comença dilluns.'],
- ['Quasi totes les famílies van venir: 20 de 30.','Quasi totes les famílies van venir: 29 de 30.'],
+ ['Segons el cens, gairebé tothom hi participa.','Segons el cens, gairebé tothom hi participa (29 de 30).'],
  ['Han sortit tard i han perdut el tren. Això ha provocat un retard.','Han perdut el tren. Això ha provocat un retard.'],
  ['Recordeu seguir-nos a les xarxes.','Si voleu, recordeu seguir-nos a les xarxes.'],
  ['Primer, recollir les fitxes. Segon, revisar les dades.','Passos\nPrimer, recollir les fitxes. Segon, revisar les dades.'],
@@ -46,6 +46,10 @@ for(const [id,yes,no] of [
  [13,'Val la pena esmentar que obrim dilluns.','Obrim dilluns.'],
  [4,'Com a model de llenguatge, no puc venir.','No puc venir.']
 ]){check(yes,id,true);check(no,id,false)}
-for (const s of ['La pantalla va petar.', 'Tot va petar.', 'L’aplicació va petar.', 'El navegador es va penjar.', 'El projector funciona sense configurar res perquè el centre ja ho ha fet.', 'La pissarra fa màgia amb els contes.'])check(s,120,false);
-for(const s of ['El corrector fa màgia.', 'La plataforma funciona amb zero configuració.', 'El sistema simplement funciona.'])check(s,120,true);
+for (const [id,s] of [[120,'El corrector fa màgia.'],[153,'La Joana va marxar. En Pol no.'],[149,'Dades verificades a mà.'],[138,'Una tasca basada-en-projectes.'],[148,'El programa es nega a respondre.'],[158,'Cal calendaritzar les visites.']])check(s,id,false);
+check('Us demanem porteu una fotografia de casa.',25,true);
+check('El pati estava tancat. Després vam decidir tornar perquè plovia.',306,false);
+check('La classe acaba divendres. És a dir, divendres acaba la classe.',309,true);
+check('Consulteu la guia per revisar les dades.',310,false);
+check('Segons el recompte, la majoria dels grups (6 de 8) van votar.',312,false);
 console.log(n+' comprovacions superades');

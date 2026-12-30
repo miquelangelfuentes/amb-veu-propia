@@ -27,7 +27,7 @@ Exemple. "El grup va acabar el mural, demostrant la seva capacitat de cooperaci�
 
 ## Aplicació de les fitxes
 
-Els dos reculls de Claude-isms combinen observacions d’edició i criteris de llegibilitat en anglès. Les 63 regles del segon article compten coincidències al blog dels autors. Aquestes dades no mesuren la freqüència dels patrons en català. Dels 128 punts, 127 es treballen en 57 fitxes ampliades i 16 de noves. Les altres 20 fitxes del catàleg mantenen les seves fonts. El punt 125 tracta variants ortogràfiques de l’anglès. Els enllaços indiquen la procedència. Apliqueu les pautes incloses aquí sense obrir-los. Quan una comprovació exigeixi l’original o una dada externa, indiqueu què falta per decidir. Si el recompte no quadra, presenteu les dues possibilitats abans de canviar-lo. No completeu una llista amb elements inventats.
+Els dos reculls de Claude-isms combinen observacions d’edició i criteris de llegibilitat en anglès. Les 63 regles del segon article compten coincidències al blog dels autors. Aquestes dades no mesuren la freqüència dels patrons en català. El catàleg recull 123 dels 128 punts de Claude-isms. Els punts 39, 60, 62, 125 i 128 queden com a referències de l’original anglès sense fitxa catalana. Els enllaços indiquen la procedència. Apliqueu les pautes incloses aquí sense obrir-los. Quan una comprovació exigeixi l’original o una dada externa, indiqueu què falta per decidir. Si el recompte no quadra, presenteu les dues possibilitats abans de canviar-lo. No completeu una llista amb elements inventats.
 
 
 Feu una primera lectura global i després contrasteu cada candidat amb els usos justificats. Una coincidència literal no basta. Si canvien el gènere o el context, expliqueu quin canviaria el diagnòstic. No copieu cap dada d’un exemple a l’original. Si el text és llarg, reviseu també les seqüències entre paràgrafs. En una revisió completa, passeu per totes les famílies i informeu dels canvis que cal valorar. Separeu els ajustos de convenció gràfica de les qüestions gramaticals.
@@ -220,10 +220,16 @@ La frase explicita la causa que suggereix el relat. No sabem si s’hi va arriba
 ### Salt de paràgraf emfàtic
 
 Quan cada frase breu ocupa una línia, el lector interpreta cada pausa com un canvi important. Si el tema és el mateix, la separació pot trencar el raonament.
-- **Esborrany.** Vam revisar el cens. / / Hi faltava una classe.
+- **Esborrany.** Vam revisar el cens.  
+  
+Hi faltava una classe.
 **Revisió possible.** En revisar el cens, vam veure que hi faltava una classe.
 El nou redactat relaciona la comprovació amb la troballa sense atribuir-li cap causa.
-- **Esborrany.** Vam comptar els vots. / / Dues vegades. / / El resultat era el mateix.
+- **Esborrany.** Vam comptar els vots.  
+  
+Dues vegades.  
+  
+El resultat era el mateix.
 **Revisió possible.** Vam comptar els vots dues vegades i vam obtenir el mateix resultat.
 En una acta, interessa que es vegi la relació entre la comprovació i el resultat. Els salts de paràgraf donaven un to de suspens al recompte.
 **Quan convé conservar-la.** Un avís de seguretat pot ocupar una línia pròpia perquè s’ha de veure abans de continuar.
@@ -405,19 +411,24 @@ El ritme de treball relaciona les presses amb el temps disponible i el nombre d�
 ### Estructures nominals bimembres
 
 Dos grups nominals sense verb, units per una coma, poden suggerir una relació que el text encara no ha explicat. La fórmula "una resposta, set opcions" pot funcionar com a títol i resultar ambigua com a instrucció.
+
+**Context fictici.** El professorat confirma que cada grup ha de fer tots els experiments.
 - **Esborrany.** Dos grups, tres experiments.
-**Revisió possible.** Hi ha dos grups i tres experiments.
-La frase conserva les quantitats. Abans de repartir els experiments, cal saber si tots dos grups els han de fer tots.
+**Revisió possible.** Cadascun dels dos grups farà els tres experiments.
+La coma no permetia saber si els grups es repartien els experiments. El verb i el quantitatiu "cadascun" resolen el dubte.
+
+**Context fictici.** L’activitat es fa per parelles. Cada parella té una càmera.
 - **Esborrany.** Quatre alumnes, dues càmeres.
-**Revisió possible.** Hi ha quatre alumnes i dues càmeres.
-Un inventari no determina com s’han de repartir les càmeres.
-Una coma amb més d’una lectura
-"Una resposta, set opcions" pot descriure el format d’un exercici o indicar que només una solució és correcta. Per redactar la consigna cal saber si es demana marcar, escriure o justificar. La simetria del títol no resol cap d’aquestes decisions.
+**Revisió possible.** Els quatre alumnes treballaran per parelles. Cada parella tindrà una de les dues càmeres.
+La revisió conserva les quantitats i explica el repartiment. Sense la consigna, no el podríem deduir.
+
 **Quan convé conservar-la.** Com a títol de la fira, la fórmula pot ser útil si el programa aclareix qui farà cada experiment.
 - **Ús justificat.** "Una sala, quatre experiments" al cartell d’una fira amb programa.
 - **Ús justificat.** "Un poble, dues llengües" al títol d’un estudi comparatiu.
 
-**Criteri de revisió.** Llegiu les dues meitats amb un verb entremig. La coma pot suggerir una correspondència que les quantitats soles no expliquen. Si desconeixeu com es reparteixen, mantingueu oberta aquesta relació.
+**Criteri de revisió.** Proveu de relacionar les dues meitats amb un verb. Quan es tracta d’una consigna, confirmeu com es distribueix la feina abans d’explicar-ho.
+
+
 
 ### Guions llargs i incisos
 
@@ -534,28 +545,6 @@ En una guia, la finalitat orienta el lector. La sorpresa és una reacció que no
 
 - [Claude-isms, setembre (38)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Descoberta d’un ús documentat.** Si la novetat és personal, podeu dir "fins avui no sabia que..." sense atribuir-la a tothom.
 - [Claude-isms, setembre (61)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Descoberta de fórmula.** A "resulta que", comproveu si hi ha una expectativa prèvia que justifiqui la sorpresa.
-
-### Clixés sobre el funcionament de les eines digitals
-
-L’entrada 19 recull fórmules habituals en textos de desenvolupadors com "magic", "just works" i "zero config". Aquí s’han adaptat a guies d’ús per a docents. La font no mesura la freqüència d’aquestes expressions en català. [Declauding, entrada 19](https://github.com/oaustegard/claude-skills/blob/61efc049d08ee2c2f6d7492a7f39ac0019f81006/declauding/references/register.md#L371)
-
-En una guia, dir que una eina "fa màgia" o que funciona "sense configurar res" pot amagar el pas que interessa a qui la fa servir. Expliqueu què fa automàticament i què cal tenir preparat.
-Context fictici. El professorat explica que el campus calcula la mitjana de cada alumne en el moment de publicar les notes.
-- **Esborrany.** En publicar les notes, el campus fa màgia.
-**Revisió possible.** En publicar les notes, el campus calcula automàticament la mitjana de cada alumne.
-La metàfora transmet sorpresa. En una guia interessa saber quin càlcul es fa i quan es fa.
-Context fictici. L’equip tècnic ja ha configurat la impressora als ordinadors de l’aula. El text s’adreça al professorat.
-- **Esborrany.** La impressora funciona sense configurar res.
-**Revisió possible.** Des dels ordinadors de l’aula podeu imprimir directament. L’equip tècnic ja hi ha configurat la impressora.
-El professorat pot imprimir de seguida. La frase original podia fer pensar que tampoc calia configurar la impressora en altres ordinadors.
-**Quan convé conservar-la.** La citació reprodueix l’entusiasme de l’alumna. La instrucció concreta quina configuració s’estalvia i en quines condicions.
-- **Ús justificat.** "La pissarra fa màgia!", va exclamar una alumna en veure aparèixer el dibuix.
-- **Ús justificat.** Amb aquest cable, el projector mostra la pantalla sense que hàgiu de configurar la resolució.
-
-**Criteri de revisió.** Proveu de completar la frase "Quan faig aquesta acció, l’eina...". Si desconeixeu el resultat o els requisits, demaneu-los abans de reescriure. Una expressió col·loquial, per si sola, no és motiu d’avís.
-
-- [Claude-isms, setembre (39)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Argot de programació.** Davant d’una metàfora entre especialistes, descriviu quin error pot cometre qui utilitza l’eina.
-- [Claude-isms, setembre (62)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Promeses de simplicitat.** Preciseu si "sense configuració" vol dir que hi ha valors per defecte o que el centre ja ho ha preparat.
 
 ### Elogis genèrics i vocabulari de prestigi
 
@@ -882,23 +871,6 @@ El verb manté l’obligació i la frase identifica la responsable.
 - [Claude-isms, setembre (80)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Agent i acció.** Busqueu qui pot executar cada acció. Si l’agent es desconeix, conserveu la incertesa.
 - [Claude-isms, desembre (98)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Agent omès en una incidència.** Distingiu qui ha notificat l’error de qui l’ha causat. No deduïu l’un a partir de l’altre.
 
-### Guionets traslladats de l’anglès
-
-En grups com "centrada en l’alumnat", els guionets poden provenir d’una traducció mecànica. Comproveu la construcció catalana abans de copiar la unió gràfica dels mots anglesos.
-- **Esborrany.** Una activitat centrada-en-l’alumnat.
-**Revisió possible.** Una activitat centrada en l’alumnat.
-Aquí hi ha un participi amb un complement, no un mot compost. No cal importar les unions gràfiques de l’original anglès.
-- **Esborrany.** Una proposta basada-en-projectes.
-**Revisió possible.** Una proposta basada en projectes.
-Els mots formen un grup sintàctic. Podem comprovar-ho ampliant el complement amb "projectes de recerca".
-**Quan convé conservar-la.** No generalitzeu la supressió a mots com "nord-est". El criteri depèn de la formació del mot.
-- **Ús justificat.** El vent bufa del nord-est.
-- **Ús justificat.** La proposta té vint-i-dues pàgines.
-
-**Criteri de revisió.** La font anglesa tracta compostos que conserven el guionet en posició predicativa. En català es revisen grups de mots units artificialment. L’ortografia de cada compost català s’ha de comprovar per separat.
-
-- [Claude-isms, desembre (128)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#11-from-shreya-shankars-plain-writing-skill) **Adjectiu compost amb guionets.** Si el compost imita una forma anglesa, expliqueu la propietat amb una expressió catalana entenedora.
-
 ### Repetició de l’encàrrec abans de respondre
 
 De vegades la resposta comença reproduint la petició sencera. Si l’encàrrec ja és visible, aquesta repetició pot retardar la resposta.
@@ -984,18 +956,24 @@ La consigna es dona abans de començar. No cal anunciar-la ni convertir aquest m
 ### Una dada convertida en regla general
 
 La segona meitat de la frase presenta una observació concreta com si demostrés una regla universal. El connector pot fer passar un lema per una inferència.
+
+**Context fictici.** El grup defensa aquesta idea al diari de classe.
 - **Esborrany.** Hem fet dues assemblees i això demostra que parlar sempre resol els conflictes.
-**Revisió possible.** Hem fet dues assemblees. Ens han convençut que parlar sempre resol els conflictes.
-La convicció és del grup. El mot "sempre" expressa la seva tesi i queda obert a discussió. Dues assemblees soles no justifiquen una regla universal.
-Context fictici. L’autor diu que el gest dels set alumnes l’ha convençut d’aquesta idea.
-- **Esborrany.** Set alumnes han compartit els apunts. Això demostra que la generositat sempre s’encomana.
+**Revisió possible.** Hem fet dues assemblees. Aquestes assemblees ens han convençut que parlar sempre resol els conflictes.
+S’explicita de qui és la convicció. La paraula "sempre" pertany a l’opinió del grup.
+
+**Context fictici.** La tutora expressa una convicció personal en una crònica.
+- **Esborrany.** Set alumnes han compartit els apunts i això demostra que la generositat sempre s’encomana.
 **Revisió possible.** Set alumnes han compartit els apunts. Aquest gest m’ha convençut que la generositat sempre s’encomana.
-La segona frase atribueix la màxima a qui escriu. Si vol mantenir "sempre", haurà de justificar l’abast de la tesi.
+La crònica conserva la interpretació de la tutora i la separa del fet observat.
+
 **Quan convé conservar-la.** Una conclusió general és raonable quan s’han presentat proves suficients i se n’han delimitat les condicions.
 - **Ús justificat.** En les dues rondes del debat hem repartit els torns i hi ha intervingut tothom.
 - **Ús justificat.** Amb les dades d’aquest trimestre podem afirmar que totes les classes han passat per la biblioteca.
 
-**Criteri de revisió.** Localitzeu on s’acaba l’observació i on comença la regla general. Si el segon enunciat va més enllà de les proves, presenteu-lo com una convicció i mantingueu visible quina dada l’ha motivat.
+**Criteri de revisió.** Localitzeu el fet i la conclusió que s’hi enganxa. Identifiqueu qui defensa la idea general. Si l’autor vol presentar-la com un fet provat, caldrà aportar més elements.
+
+
 
 ### To de reglament en una instrucció
 
@@ -1087,12 +1065,17 @@ El nombre anunciat coincideix amb els elements de cada llista.
 ### Llistes sense criteri d’agrupació
 
 Els ordinals poden introduir accions successives o opcions independents. Una frase inicial ajuda a saber si cal completar tota la llista.
+
+**Context fictici.** La secretaria accepta qualsevol de les dues vies.
 - **Esborrany.** Primer, enviar un correu. Segon, trucar a secretaria.
-**Revisió possible.** Podeu triar com contactar amb secretaria. Podeu enviar un correu o trucar-hi.
-En aquest centre n’hi ha prou amb una de les dues vies. No s’han de fer totes dues gestions.
+**Revisió possible.** Per contactar amb secretaria, podeu enviar un correu o trucar-hi.
+La conjunció "o" deixa clar que n’hi ha prou amb una de les dues gestions.
+
+**Context fictici.** La guia explica com fer una còpia del fitxer amb l’opció "Desa una còpia".
 - **Esborrany.** Primer, obrir el fitxer. Segon, desar una còpia.
-**Revisió possible.** Per fer una còpia, obriu el fitxer i després deseu-ne una còpia.
-En aquest procediment cal seguir l’ordre indicat.
+**Revisió possible.** Obriu el fitxer. Per fer-ne una còpia, trieu "Desa una còpia".
+La finalitat precedeix els passos. El nom de l’opció correspon al menú d’aquest exemple.
+
 **Usos justificats**
 
 - Teniu dues opcions. Primer, enviar un correu. Segon, trucar a secretaria.
@@ -1145,38 +1128,6 @@ La frase atribueix l’augment a la cartellera amb la mateixa fermesa. Cal poder
 - [Claude-isms, setembre (89)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Fidelitat al grau de certesa.** Compareu "sospito que" amb "sé que". Només el text de partida permet decidir si s’ha exagerat la certesa.
 - [Claude-isms, desembre (97)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Intensificador de certesa.** Si el resultat sembla evident per un càlcul, exposeu-lo perquè es pugui seguir.
 
-### Eines que semblen prendre decisions
-
-En atribuir a una aplicació la voluntat de rebutjar una petició, podem donar per feta una intenció que no coneixem. Distingiu una resposta programada d’un comportament inesperat.
-- **Esborrany.** La plataforma es nega a acceptar el fitxer.
-**Revisió possible.** La plataforma no accepta el fitxer.
-La frase descriu el rebuig del fitxer sense atribuir voluntat al programa.
-- **Esborrany.** El cercador s’obstina a amagar els documents antics.
-**Revisió possible.** El cercador continua sense mostrar els documents antics.
-"Continua" recull la persistència del problema. No sabem de quins cursos són els documents.
-**Quan convé conservar-la.** Si una comissió ha rebutjat una petició en una resolució, "rebutjar" expressa una decisió real.
-- **Ús justificat.** El consell va rebutjar la petició per sis vots.
-- **Ús justificat.** La comissió ha denegat la beca en la resolució d’avui.
-
-**Criteri de revisió.** Comproveu si l’eina té capacitat de decidir o si només s’observa una fallada. Descriviu què fa el sistema i reserveu els verbs de voluntat per a decisions que es puguin atribuir.
-
-### Etiquetes que no expliquen la verificació
-
-Una expressió breu com "verificat a mà" identifica un tipus de revisió, però pot deixar en l’aire què s’ha comparat. La qüestió és si el lector pot reconstruir la comprovació.
-Context fictici. L’equip ha comparat manualment cada dada amb el registre original.
-- **Esborrany.** Dades verificades a mà.
-**Revisió possible.** Hem comprovat a mà cada dada comparant-la amb el registre original.
-"A mà" indica com s’ha fet la revisió. El registre original permet saber amb què s’ha comparat cada dada.
-Context fictici. L’equip ha revisat totes les gravacions i les ha comparades amb cada resposta.
-- **Esborrany.** Hem comprovat exhaustivament les respostes.
-**Revisió possible.** Hem revisat totes les respostes, una per una, i les hem contrastades amb les gravacions completes.
-L’abast de la comprovació queda explícit.
-**Quan convé conservar-la.** En un sistema amb un protocol conegut, un estat breu pot remetre a un informe de verificació accessible.
-- **Ús justificat.** "Revisió manual" en un registre amb la data i el nom de qui ha fet la comprovació.
-- **Ús justificat.** "Signatura verificada" al costat del certificat que ho acredita.
-
-**Criteri de revisió.** Demaneu quin procediment resumeix l’etiqueta i a quina part del material s’ha aplicat. Un estat de verificació pot ser informatiu quan remet a un protocol conegut.
-
 ### Adjectius negatius sense diagnòstic
 
 Adjectius com "inverificable" poden presentar com una propietat de les dades allò que depèn dels recursos disponibles. Expliqueu què s’ha comprovat i quin obstacle s’ha trobat.
@@ -1213,13 +1164,18 @@ La frase precisa a partir de quan compta "mai" i conserva tot el període.
 
 ### Previsions presentades com a resultats
 
-Una previsió i una observació poden compartir xifra. El verb i la procedència de la dada permeten distingir-les.
-- **Esborrany.** Segons la previsió, hem registrat 80 visites per a demà.
-**Revisió possible.** Preveiem 80 visites per a demà.
-La xifra correspon a visites previstes. Si fossin reserves rebudes, caldria anomenar-les reserves.
-- **Esborrany.** Segons la projecció, hem mesurat un estalvi del 12 % per al curs vinent.
-**Revisió possible.** La projecció situa l’estalvi del curs vinent en un 12 %.
-El percentatge i el període es mantenen com a estimació.
+Una xifra obtinguda amb un model pot acabar presentada com si s’hagués mesurat. El temps verbal per si sol no permet decidir-ho. Comproveu d’on surt el nombre.
+
+**Context fictici.** L’informe només conté una estimació del nombre de visites del maig.
+- **Esborrany.** Segons la previsió del centre, al maig vam registrar 80 visites.
+**Revisió possible.** El centre havia previst 80 visites per al maig.
+L’original permet saber què esperava el centre. El nombre real de visites continua pendent de confirmació.
+
+**Context fictici.** El càlcul parteix d’una simulació del consum anual. Encara no hi ha lectures del comptador.
+- **Esborrany.** Segons la projecció anual, hem mesurat un estalvi del 12 %.
+**Revisió possible.** La projecció anual estima un estalvi del 12 %.
+El percentatge continua sent el mateix. La revisió n’identifica el caràcter estimat.
+
 **Usos justificats**
 
 - Hem registrat 80 reserves per a demà.
@@ -1227,20 +1183,25 @@ El percentatge i el període es mantenen com a estimació.
 
 Una reserva ja es pot comptar. La segona frase identifica les dues fonts de la xifra.
 
-**Criteri de revisió.** Comproveu el document de partida. Si només hi ha una estimació, indiqueu-ho al costat del nombre i conserveu-ne el marge.
+**Criteri de revisió.** Busqueu si hi ha una observació independent. Una previsió pot coincidir amb el resultat, però cal distingir les dues dades. El laboratori assenyala frases que combinen una estimació i un verb de mesura.
 
 - [Claude-isms, setembre (93)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Resultat previst i antecedents.** Si hi ha dades de proves prèvies, separeu-les de la previsió nova i indiqueu a quin període corresponen.
 - [Claude-isms, desembre (96)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Predicció presentada com a mesura.** Comproveu d’on surt la xifra abans de triar entre "preveiem" i "hem registrat".
 
 ### Quantitats vagues amb recompte disponible
 
-Una expressió com "gairebé tothom" pot amagar el pes d’una excepció. Si el text ja dona el total i el nombre de casos, contrasteu-los amb la descripció.
-- **Esborrany.** Gairebé tothom hi va votar a favor: 6 de 10 participants.
-**Revisió possible.** Hi van votar a favor 6 de 10 participants.
-Hi ha majoria, però quatre persones de deu no hi han votat a favor.
-- **Esborrany.** Pràcticament tots els equips van acabar: 7 de 12 equips.
-**Revisió possible.** Van acabar 7 dels 12 equips.
-Cinc equips queden fora de l’afirmació. La fracció permet valorar-ne el pes.
+Expressions com "la majoria" poden ser suficients en una conversa. Si un informe es basa en un recompte i la proporció afecta la decisió, indiqueu quants casos hi ha i sobre quin total.
+
+**Context fictici.** El recompte de la votació registra 6 vots favorables entre 10 participants.
+- **Esborrany.** Segons el recompte, la majoria dels participants hi van votar a favor.
+**Revisió possible.** Hi van votar a favor 6 dels 10 participants.
+La majoria és ajustada. La xifra permet distingir-la d’un suport gairebé unànime.
+
+**Context fictici.** El registre final indica que 7 dels 12 equips van acabar la prova.
+- **Esborrany.** Segons el registre final, la majoria dels equips van acabar la prova.
+**Revisió possible.** Van acabar la prova 7 dels 12 equips.
+El recompte dona una idea més precisa de quants equips van completar la prova.
+
 **Usos justificats**
 
 - Gairebé tothom va venir: 99 de 100 participants.
@@ -1248,7 +1209,7 @@ Cinc equips queden fora de l’afirmació. La fracció permet valorar-ne el pes.
 
 En un cas la xifra avala l’aproximació. En l’altre s’identifica la persona que fa l’estimació.
 
-**Criteri de revisió.** Comproveu el denominador i manteniu-lo al costat del recompte. Per convidar a revisar expressions com "gairebé tothom", el laboratori assenyala proporcions inferiors al 85 %. És un llindar de prova, sense valor normatiu. Eviteu inventar una xifra per substituir una aproximació.
+**Criteri de revisió.** Comproveu si teniu accés al recompte. El laboratori pot assenyalar una quantitat vaga al costat d’una referència a dades. Només qui consulta la font pot recuperar els nombres.
 
 - [Claude-isms, desembre (127)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#11-from-shreya-shankars-plain-writing-skill) **Quantitat imprecisa.** Si teniu el recompte, doneu el nombre de casos i el total. Si falta, manteniu l’aproximació.
 
@@ -1271,23 +1232,6 @@ Si cada comentari comença amb "si he de ser sincer" o "francament", la fórmula
 
 - [Claude-isms, setembre (1)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Sinceritat anunciada.** En un informe, "una valoració honesta" diu poc sobre què s’ha comprovat. Indiqueu si s’hi han consignat també els resultats adversos.
 - [Claude-isms, setembre (63)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Franquesa de fórmula.** En un diàleg, "mira" pot demanar el torn. Reviseu-lo si només reclama credibilitat.
-
-### Negació final amb el verb elidit
-
-El contrast perd precisió si el lector ha de reconstruir què nega el final de la frase. Quan hi ha més d’una acció, cal aclarir si es neguen totes o només una part.
-- **Esborrany.** La Jana va llegir el text i va lliurar el resum. En Pol no.
-**Revisió possible.** La Jana va llegir el text i va lliurar el resum. En Pol no va completar totes dues tasques.
-Sabem que en Pol no va fer tot el que va fer la Jana. Per precisar quina tasca va deixar pendent, cal preguntar-ho.
-- **Esborrany.** La Sara va fer l’entrevista i en va transcriure la gravació. En Nil no.
-**Revisió possible.** La Sara va fer l’entrevista i en va transcriure la gravació. En Nil no va completar tot el procés.
-Es mantenen les dues accions de la Sara. El text deixa obert si en Nil va arribar a fer l’entrevista.
-**Quan convé conservar-la.** A "La Jana hi va anar i en Pol no", només hi ha una acció recuperable.
-- **Ús justificat.** L’Aina va votar i en Roc no.
-- **Ús justificat.** La primera mostra es va dissoldre. La segona no.
-
-**Criteri de revisió.** Recupereu el verb que faltaria després del "no". Si hi ha dues accions possibles, el final contundent pot ocultar una ambigüitat. L’anglès pot deixar l’auxiliar sol. En català, el contrast pot recaure en l’adverbi.
-
-- [Claude-isms, setembre (60)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **El·lipsi verbal.** En català també es pot ometre tot el predicat després de "no". Recupereu-lo si hi ha més d’una lectura.
 
 ### Importància atribuïda a posteriori
 
@@ -1375,9 +1319,12 @@ Una ordre de reflexionar pot donar pes a la frase anterior sense orientar la lec
 - **Esborrany.** Han faltat dotze alumnes. Atureu-vos un moment a pensar-hi.
 **Revisió possible.** Han faltat dotze alumnes.
 La xifra queda disponible per valorar-la sense imposar una reacció.
-- **Esborrany.** La meitat del grup va triar poesia. Deixeu que això ressoni.
-**Revisió possible.** La meitat del grup va triar poesia.
-La proporció es conserva. La invitació final no especificava cap feina.
+
+**Context fictici.** El text ja inclou la taula amb els vots per gènere literari.
+- **Esborrany.** La meitat del grup va triar poesia. No em cregueu perquè sí.
+**Revisió possible.** La meitat del grup va triar poesia. Ho podeu comprovar a la taula de votacions.
+La invitació a comprovar la dada es concreta en una acció possible.
+
 **Usos justificats**
 
 - Atureu-vos un moment a comparar els dos mapes.
@@ -1385,7 +1332,7 @@ La proporció es conserva. La invitació final no especificava cap feina.
 
 Comparar els mapes i preparar la votació donen sentit a la pausa.
 
-**Criteri de revisió.** Busqueu una acció concreta després de la invitació. En un discurs oral, la pausa també pot tenir una funció expressiva.
+**Criteri de revisió.** Busqueu si la invitació dona temps per interpretar una dada o si només imposa una reacció. Una proposta de comprovació és útil quan diu què es pot comprovar.
 
 - [Claude-isms, setembre (45)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Pausa ordenada.** Si es demana una pausa, cal poder dir què hi farà el lector.
 - [Claude-isms, setembre (55)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Invitació a desconfiar.** Canvieu "no em cregueu perquè sí" per una comprovació concreta si ja se sap com fer-la.
@@ -1408,36 +1355,6 @@ El protocol explica com gestionar les peticions. Demanar un canvi i gestionar la
 **Criteri de revisió.** Llegiu la cadena començant per l’últim nom. Si "de material" pot dependre de més d’un nom, un verb pot aclarir la relació. En anglès, els noms acostumen a acumular-se davant del nucli. Aquí la dificultat prové dels complements encadenats.
 
 - [Claude-isms, desembre (121)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#10-from-the-write-for-humans-skill) **Noms acumulats.** Desplegueu els noms creats per agrupar conceptes i expliqueu quina relació tenen.
-
-### Verbs poc transparents creats a partir de noms
-
-En un equip, un verb derivat d’un nom pot estalviar una explicació. Si el lector desconeix l’ús que en fa l’equip, pot tenir dificultats per saber quina operació ha de fer.
-- **Esborrany.** Cal calendaritzar les entrevistes.
-**Revisió possible.** Cal fixar les dates de les entrevistes.
-La necessitat es manté sense convertir-la en una ordre adreçada al lector.
-- **Esborrany.** Cal semaforitzar els resultats de la prova.
-**Revisió possible.** Cal marcar els resultats de la prova amb els colors del semàfor.
-La frase desplega el significat del verb. El criteri que correspon a cada color depèn del codi acordat.
-**Quan convé conservar-la.** Un terme compartit pels professionals pot ser precís dins del seu àmbit. La fitxa no resol l’admissió normativa de neologismes.
-- **Ús justificat.** Digitalitzeu el document (tasca tècnica definida).
-- **Ús justificat.** Filtreu la mostra (procediment de laboratori).
-
-**Criteri de revisió.** Comproveu si el verb és compartit pel públic i si concreta prou l’operació. El fet que provingui d’un nom no en determina la correcció normativa.
-
-### Omissió de la conjunció "que"
-
-En una frase com "Esperem que vingueu", la subordinada expressa allò que esperem. En català, la conjunció és necessària en aquesta construcció. En anglès, ometre "that" pot ser una opció gramatical.
-- **Esborrany.** Esperem confirmeu la visita abans de dijous.
-**Revisió possible.** Esperem que confirmeu la visita abans de dijous.
-La conjunció introdueix el contingut de l’espera. El segon verb està conjugat i té un subjecte diferent del primer.
-- **Esborrany.** Us demanem porteu una fotografia de casa.
-**Revisió possible.** Us demanem que porteu una fotografia de casa.
-"Porteu" és un verb conjugat. La conjunció introdueix allò que demanem a les famílies.
-**Quan convé conservar-la.** A "Esperem arribar aviat" el complement és un infinitiu. No s’hi insereix "que".
-- **Ús justificat.** Esperem arribar aviat.
-- **Ús justificat.** No sabem si vindran (pregunta indirecta).
-
-**Criteri de revisió.** En anglès, l’omissió de "that" pot ser gramatical i afectar la lectura. En aquests exemples catalans hi ha subordinades substantives declaratives amb un verb conjugat. La correcció es fonamenta en la gramàtica catalana.
 
 ### Distància entre el subjecte i el verb
 
@@ -1474,23 +1391,28 @@ Es manté el conjunt de les obres com a antecedent. No es pot atribuir tot el so
 
 **Criteri de revisió.** Resseguiu l’antecedent de "cosa que". El patró anglès també posa l’accent en les conseqüències relegades al final de diverses frases. Una relativa catalana aïllada amb referent clar és habitual.
 
-### Connectors que confonen la relació entre idees
+### Fets que el lector ha de relacionar
 
-Dos connectors seguits poden donar instruccions de lectura incompatibles o repetir la mateixa relació. Rellegiu les frases per decidir si hi ha una conseqüència o una concessió.
-- **Esborrany.** Plou. Per tant, per això ajornem la sortida.
-**Revisió possible.** Plou i per això ajornem la sortida.
-La causa de l’ajornament es manté amb un sol enllaç.
-- **Esborrany.** Tot i que plovia, però vam sortir.
-**Revisió possible.** Tot i que plovia, vam sortir.
-La concessió ja indica que la pluja podia impedir la sortida.
+Explicar dos fets en ordre cronològic pot deixar sense resposta per què un ha influït en l’altre. En una acta, distingiu la successió dels fets del motiu d’una decisió.
+
+**Context fictici.** L’acta diu que el pati estava inundat i que aquest era el motiu del trasllat.
+- **Esborrany.** El pati estava inundat. Després vam decidir fer la festa al gimnàs.
+**Revisió possible.** El pati estava inundat. Per això vam decidir després fer la festa al gimnàs.
+"Després" indica l’ordre. "Per això" recupera la raó que consta a l’acta.
+
+**Context fictici.** L’únic autobús disponible no tenia prou places per al grup.
+- **Esborrany.** A l’autobús no hi cabia tot el grup. Tot seguit vam acordar fer dos viatges.
+**Revisió possible.** A l’autobús no hi cabia tot el grup. Per això, tot seguit vam acordar fer dos viatges.
+El segon viatge respon a la manca de places. Si la causa fos desconeguda, afegir "per això" canviaria el relat.
+
 **Usos justificats**
 
 - Tot i que plovia, vam sortir amb impermeable.
 - La porta era tancada. Per tant, vam esperar a fora.
 
-Cada connector orienta la lectura sense duplicar la relació.
+En el primer cas es conserva el contrast entre la pluja i la sortida. En el segon es diu per què cal esperar.
 
-**Criteri de revisió.** Si no coneixeu la causa, manteniu els fets separats. Un connector causal necessita una relació que l’original sostingui.
+**Criteri de revisió.** Busqueu si el text original en dona el motiu. Si només coneixeu l’ordre temporal, manteniu-lo. El laboratori assenyala algunes seqüències amb "després" que contenen una decisió.
 
 - [Claude-isms, setembre (87)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Relació expressada pel connector.** Distingiu si la frase següent aporta una causa o introdueix una excepció.
 - [Claude-isms, setembre (91)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Concessió i excepció.** Acosteu l’excepció a la regla perquè quedi clar a quins casos s’aplica.
@@ -1562,19 +1484,22 @@ S’explica la relació entre l’enquesta i les propostes i es conserva l’ord
 ### Termes nous sense explicació
 
 El redactor coneix el nom intern d’una activitat. El lector nou ha de descobrir què amaga i quina tasca li correspon.
-Context fictici. El docent ha definit així el funcionament de la roda.
+
+**Context fictici.** El docent ha inventat el nom per a una activitat d’intercanvi de textos.
 - **Esborrany.** Avui activarem la roda de retorn.
 **Revisió possible.** Avui farem una roda de retorn. Cada parella llegirà el text d’una altra i li farà un comentari.
-La segona frase explica el nom de l’activitat al grup que la fa per primera vegada.
-Context fictici. En aquesta classe, cada alumne deixa un dubte escrit en sortir.
-- **Esborrany.** Acabarem amb les targetes de sortida.
-**Revisió possible.** Acabarem amb les targetes de sortida. Escriviu-hi un dubte i deixeu-les a la porta.
-Es manté el nom del recurs i s’explica com es fa servir.
+La descripció explica qui revisa cada text. El nom es podrà reutilitzar quan el grup ja conegui la tasca.
+
+**Context fictici.** En aquest grup, la tutora anomena "targetes de boira" les que es deixen a la porta amb un dubte escrit.
+- **Esborrany.** Acabarem amb les targetes de boira.
+**Revisió possible.** Acabarem amb les targetes de boira. Escriviu-hi un dubte i deixeu-les a la porta.
+L’etiqueta és pròpia del grup. Cal explicar als alumnes nous què han d’escriure i on han de deixar les targetes.
+
 **Quan convé conservar-la.** Un cop explicat el procediment, el nom breu pot servir per repetir-lo sense tornar a donar totes les instruccions.
 - **Ús justificat.** Anomenarem "lectura en mirall" la comparació de dues versions cara a cara.
 - **Ús justificat.** El "minut blau" és la pausa que dediquem a revisar la puntuació.
 
-**Criteri de revisió.** Situeu-vos en la primera aparició del terme. Si el grup encara no l’ha après, expliqueu què ha de fer abans de reutilitzar el nom curt.
+**Criteri de revisió.** Reviseu la primera aparició del terme. Si l’equip ha batejat una activitat, expliqueu què ha de fer el grup abans de reutilitzar el nom curt.
 
 - [Claude-isms, desembre (107)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Nom sense propietat.** El nom d’una eina no explica per què resol el problema. Descriviu-ne la funció pertinent.
 
@@ -1615,15 +1540,20 @@ L’hora queda a l’avís. L’encàrrec pendent continua disponible per a qui 
 - [Claude-isms, desembre (114)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Notes de procés.** Busqueu recordatoris com "la resta queda igual" que depenen d’un esborrany anterior.
 - [Claude-isms, desembre (122)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#10-from-the-write-for-humans-skill) **Història privada del treball.** Una decisió de maquetació pot ser útil en una memòria de disseny i sobrar en la guia d’ús.
 
-### Enllaços que no indiquen el destí
+### Enllaços sense una finalitat clara
 
-Una invitació a clicar pot quedar sense sentit quan es llegeix fora del paràgraf. Doneu un nom al recurs i expliqueu què permet fer.
-- **Esborrany.** Per descarregar el formulari de matrícula, cliqueu aquí.
-**Revisió possible.** Descarregueu el formulari de matrícula.
-Enllaceu les paraules "formulari de matrícula" amb la mateixa adreça.
-- **Esborrany.** Per consultar els horaris del menjador, feu clic aquí.
-**Revisió possible.** Consulteu els horaris del menjador.
-Feu que "horaris del menjador" sigui el text de l’enllaç.
+Anomenar el document de destinació pot deixar el lector sense saber per què l’ha d’obrir. Una indicació breu pot explicar quina informació hi trobarà.
+
+**Context fictici.** L’annex 2 d’una circular conté les dates de matrícula de cada curs.
+- **Esborrany.** Consulteu l’annex 2.
+**Revisió possible.** Consulteu l’annex 2 per saber quan us podeu matricular segons el curs.
+La revisió manté el número de l’annex i explica quina consulta permet resoldre.
+
+**Context fictici.** La guia explica com recuperar una tramesa que ha quedat a mig fer.
+- **Esborrany.** Vegeu la guia de lliuraments.
+**Revisió possible.** Vegeu com recuperar una tramesa inacabada a la guia de lliuraments.
+El nom de la guia ja indicava on portava l’enllaç. Faltava explicar per què convenia seguir-lo.
+
 **Usos justificats**
 
 - Descarregueu el plànol de la planta baixa.
@@ -1631,7 +1561,7 @@ Feu que "horaris del menjador" sigui el text de l’enllaç.
 
 Els dos textos permeten identificar el recurs fins i tot dins d’una llista d’enllaços.
 
-**Criteri de revisió.** Llegiu el text de l’enllaç aïllat. Conserveu l’adreça original i comproveu el destí abans de descriure’l.
+**Criteri de revisió.** Llegiu la referència dins del paràgraf. Si el propòsit ja queda clar, estalvieu-vos la repetició. Comproveu el contingut del document abans de descriure’l.
 
 - [Claude-isms, desembre (115)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Enllaç sense finalitat.** Indiqueu què trobarà el lector al destí i per a quina tasca ho necessita.
 
@@ -1767,11 +1697,13 @@ El judici es limita al contingut de l’obra.
 
 En algunes biografies, l’esquema inclou un apartat de premis abans de saber si la persona n’ha rebut cap. L’encapçalament crea una expectativa que un elogi genèric deixa sense resposta.
 Context fictici. La valoració prové de les famílies. La biografia no documenta cap premi.
-- **Esborrany.** Premis i reconeixements / La seva feina ha estat molt valorada.
+- **Esborrany.** Premis i reconeixements  
+La seva feina ha estat molt valorada.
 **Revisió possible.** Les famílies van valorar molt bé la seva feina.
 El reconeixement queda atribuït a les famílies. Sense constància de cap premi, l’elogi pot anar al cos de la biografia.
 Context fictici. El text recull els elogis de totes les escoles del districte. No hi consta cap guardó.
-- **Esborrany.** Guardons i distincions / El projecte ha rebut un ampli reconeixement.
+- **Esborrany.** Guardons i distincions  
+El projecte ha rebut un ampli reconeixement.
 **Revisió possible.** Totes les escoles del districte han elogiat el projecte.
 L’abast del reconeixement s’entén sense crear un apartat de guardons.
 #### Dos casos que podem mantenir
@@ -2000,15 +1932,16 @@ Reviseu les apel·lacions que donen per après un contingut. Comproveu si el pú
 
 - [Claude-isms, setembre (46)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Coneixement pressupostat.** Substituïu "com ja sabeu" per la referència al treball previ quan sigui pertinent.
 
-### Paràfrasis que repeteixen la mateixa frase
+### Paràfrasis que no afegeixen informació
 
-Una reformulació pot ajudar a entendre un terme difícil. Si reprodueix les mateixes paraules en el mateix ordre, comproveu quina ajuda ofereix.
-- **Esborrany.** El termini acaba divendres. Dit d’una altra manera, el termini acaba divendres.
+Canviar les paraules pot ajudar a entendre un terme difícil. Si la segona frase només canvia l’ordre o substitueix una paraula per un sinònim, valoreu què hi guanya el lector.
+- **Esborrany.** El termini acaba divendres. Dit d’una altra manera, divendres s’acaba el termini.
 **Revisió possible.** El termini acaba divendres.
-El segon enunciat repeteix la data i la mateixa formulació.
-- **Esborrany.** La biblioteca obre a les nou. És a dir, la biblioteca obre a les nou.
+Moure la data al principi de la segona frase no aporta cap precisió sobre el termini.
+- **Esborrany.** La biblioteca obre a les nou. És a dir, a les nou obre la biblioteca.
 **Revisió possible.** La biblioteca obre a les nou.
-L’hora no necessita aquesta segona lectura idèntica.
+Una sola frase dona l’hora. En un anunci oral es podria repetir per facilitar que tothom la sentís.
+
 **Usos justificats**
 
 - Cal un quòrum del 50 %, és a dir, la meitat dels membres.
@@ -2016,6 +1949,7 @@ L’hora no necessita aquesta segona lectura idèntica.
 
 La primera reformulació explica un terme i la segona calcula el temps disponible.
 
-**Criteri de revisió.** Llegiu només la segona versió. Conserveu totes dues quan la segona aporti una precisió útil.
+**Criteri de revisió.** Comproveu si la segona formulació aclareix un concepte o n’ofereix un exemple. El laboratori compara les paraules al voltant del reformulador. La coincidència de vocabulari no garanteix que el sentit sigui el mateix.
 
 - [Claude-isms, desembre (110)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Segona paràfrasi.** Una reformulació es justifica si aporta una definició o un exemple que facilita la comprensió.
+
