@@ -25,12 +25,22 @@ for(const [n,[title,text,expected,reason,links]] of rows.entries()){
  }
 }
 assert.equal(count,83);assert.equal(combined,3);assert.equal(pairs.size,14);
-console.log('47 textos, 83 fragments, 3 amb dos criteris i 14 relacions');
-
-
-const display=require('node:vm').runInNewContext(html.slice(html.indexOf('function gerundSyntax('),html.indexOf('function labCard('))+'\n({gerundSyntax,gerundComment})');
-const bridge=analyse(rows[36][1]);
-assert.equal(bridge.length,2);
-assert.ok(bridge.every(h=>display.gerundSyntax(h.id)&&display.gerundComment(h.id)));
-assert.equal(display.gerundComment(28),false);
-assert.equal(display.gerundComment(29),false);
+const {reviewGroups,bothScopes}=require('node:vm').runInNewContext(html.slice(html.indexOf('function gerundSyntax('),html.indexOf('function labCard('))+'\n({reviewGroups,bothScopes})');
+const book=read('quadern-de-proves.html');
+let total=0;
+for(const [i,[title,text,expected]] of rows.entries()){
+ const hits=analyse(text).filter(h=>!h.info);
+ const reviews=reviewGroups(hits);
+ const count=expected.length-Number([5,37,40,41].includes(i+1));
+ assert.equal(reviews.size,count,title);
+ const card=book.split('id="text-'+(i+1)+'"')[1].split('</article>')[0];
+ assert.equal((card.match(/<li>/g)||[]).length,count,title);
+ if([34,36,37,40,41].includes(i+1))assert.ok(hits.every(bothScopes),title);
+ total+=reviews.size;
+}
+assert.equal(total,79);
+const mixed=reviewGroups([{id:28},{id:25},{id:127},{id:25},{id:31}]);
+assert.equal(mixed.size,3);
+assert.equal(mixed.get(24).length,2);
+assert.equal(mixed.get(25).length,2);
+console.log('47 textos, 83 fragments, 79 avisos i 14 relacions');

@@ -9,7 +9,12 @@ Apliqueu aquesta pauta si us demanen revisar un text en català, comparar dues v
 
 ## Criteri de revisió
 
-Si una mateixa construcció activa un patró i un criteri de català, feu un sol avís amb una revisió que integri tots dos criteris. Distingiu una interpretació amb gerundi d’una conseqüència. A "Horari: L’horari és de nou a onze", proposeu "Horari: de nou a onze" una sola vegada. Si els canvis són independents, expliqueu-los per separat. Els enllaços entre fitxes orienten la revisió. No els compteu com a errors addicionals.
+Compteu per separat els avisos i els fragments. Feu un sol avís per cada patró, encara que aparegui en frases diferents. Agrupeu-hi els fragments i indiqueu quina funció té cadascun. Si dos criteris assenyalen la mateixa construcció, expliqueu-los junts i compteu el fragment una sola vegada. Respecteu els usos justificats.
+
+- A "Preu: El preu és de quatre euros", proposeu "Preu: quatre euros". Una sola revisió resol la repetició i la majúscula. Apliqueu el mateix criteri si les majúscules d’un títol afecten també el mot que segueix els dos punts.
+- Agrupeu els gerundis sota "Sintaxi i cohesió / Usos del gerundi". A "Els grups participant en el curs rebran una gravadora" i "Van emetre el programa, demostrant la seva autonomia", indiqueu un avís en dos fragments. Proposeu "que participen" per delimitar el grup i "En emetre el programa van demostrar la seva autonomia" per mantenir la valoració. Distingiu també el contingut d’un escrit del resultat d’una acció. A "incloent-hi", si el dubte és el pronom, reviseu-lo com a pronom.
+- Si dos títols comencen amb "Quan", comenteu la repetició una vegada. Conserveu-la si permet comparar dues situacions.
+- Mantingueu separades les decisions independents, encara que les fitxes s’enllacin. Corregir les inicials d’un títol no resol si és una denominació oficial. Precisar una quantitat no recupera un pronom omès. Comproveu si, un cop revisada la primera construcció, la segona encara requereix una decisió pròpia.
 
 1. Identifiqueu el gènere, el públic i la intenció. Si hi ha dues versions, preneu l’original com a referència. Si manca el text, demaneu-lo sense dades personals.
 2. Llegiu tot el text abans de marcar fragments. Localitzeu repeticions amb la mateixa funció, encara que canviïn els mots. Valoreu la freqüència en relació amb la llargada. Citeu els fragments que justifiquen l’observació. No deduïu autoria ni percentatges d’IA.
