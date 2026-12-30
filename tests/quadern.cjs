@@ -25,5 +25,12 @@ for(const [n,[title,text,expected,reason,links]] of rows.entries()){
  }
 }
 assert.equal(count,83);assert.equal(combined,3);assert.equal(pairs.size,14);
-console.log('47 textos, 83 avisos, 3 avisos conjunts i 14 relacions');
+console.log('47 textos, 83 fragments, 3 amb dos criteris i 14 relacions');
 
+
+const display=require('node:vm').runInNewContext(html.slice(html.indexOf('function gerundSyntax('),html.indexOf('function labCard('))+'\n({gerundSyntax,gerundComment})');
+const bridge=analyse(rows[36][1]);
+assert.equal(bridge.length,2);
+assert.ok(bridge.every(h=>display.gerundSyntax(h.id)&&display.gerundComment(h.id)));
+assert.equal(display.gerundComment(28),false);
+assert.equal(display.gerundComment(29),false);
