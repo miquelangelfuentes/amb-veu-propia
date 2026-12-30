@@ -1,6 +1,6 @@
 # Amb veu pròpia
 
-Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 66 pàgines de patrons i dotze casos específics del català.
+Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 72 pàgines de patrons i dotze casos específics del català.
 
 ## Ús
 
@@ -20,7 +20,7 @@ Fotografia de [Jay Turner](https://unsplash.com/@t6adventures) a [Unsplash](http
 
 ## Catàleg
 
-Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oaustegard/claude-skills/blob/61efc049d08ee2c2f6d7492a7f39ac0019f81006/declauding/references/register.md). Cinc ampliacions adapten qüestions de veu, atribució, abast, nominalització i ritme al treball escolar. El laboratori cobreix 21 patrons i dotze casos de català. La resta requereix lectura manual.
+Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oaustegard/claude-skills/blob/61efc049d08ee2c2f6d7492a7f39ac0019f81006/declauding/references/register.md). Cinc ampliacions adapten qüestions de veu, atribució, abast, nominalització i ritme al treball escolar. Les sis fitxes de divulgació i biografies parteixen de la guia de Wikipedia. El laboratori cobreix 27 patrons i dotze casos de català. La resta requereix lectura manual.
 
 ### Com es presenta una idea
 
@@ -112,3 +112,12 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Llenguatge de fullet publicitari](patrons/llenguatge-de-fullet-publicitari.html)
 - [Restes del procés de preparació](patrons/restes-del-proces-de-preparacio.html)
 
+
+## Divulgació i biografies
+
+- [Relacions imprecises](patrons/relacions-imprecises.html)
+- [Conclusions genèriques sobre el futur](patrons/conclusions-de-futur.html)
+- [El títol convertit en nom propi](patrons/titol-com-a-nom.html)
+- [El ressò mediàtic com a mèrit](patrons/resso-mediatic.html)
+- [Influència en un debat sense proves](patrons/influencia-en-el-debat.html)
+- [Elogis a l’apartat de premis](patrons/premis-i-reconeixements.html)
