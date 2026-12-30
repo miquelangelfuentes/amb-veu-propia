@@ -47,7 +47,7 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Guions llargs i incisos](patrons/incis-final-amb-guio.html)
 - [Fórmules d’èmfasi abans de la informació](patrons/formules-demfasi.html)
 - [Una instrucció presentada com a descoberta](patrons/una-instruccio-presentada-com-a-descoberta.html)
-- [Argot informàtic imprecís](patrons/argot-tecnic-imprecis.html)
+- [Clixés sobre el funcionament de les eines digitals](patrons/argot-tecnic-imprecis.html)
 - [Elogis genèrics i vocabulari de prestigi](patrons/vocabulari-de-prestigi.html)
 - [Pèrdua de la veu en el discurs referit](patrons/veus-uniformitzades-en-el-discurs-referit.html)
 - [Durades vagues o exagerades](patrons/durada-exagerada.html)

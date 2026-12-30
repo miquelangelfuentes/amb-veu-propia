@@ -535,22 +535,24 @@ En una guia, la finalitat orienta el lector. La sorpresa és una reacció que no
 - [Claude-isms, setembre (38)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Descoberta d’un ús documentat.** Si la novetat és personal, podeu dir "fins avui no sabia que..." sense atribuir-la a tothom.
 - [Claude-isms, setembre (61)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Descoberta de fórmula.** A "resulta que", comproveu si hi ha una expectativa prèvia que justifiqui la sorpresa.
 
-### Argot informàtic imprecís
+### Clixés sobre el funcionament de les eines digitals
 
-Entre companys, expressions com "tot va petar" poden transmetre la frustració del moment. En un informe d’incidències, qui ha de reproduir la fallada necessita saber què va deixar de funcionar.
-Context fictici. Qui comunica la incidència precisa que cap aplicació responia.
-- **Esborrany.** En obrir el qüestionari, tot va petar.
-**Revisió possible.** En obrir el qüestionari, totes les aplicacions van deixar de respondre.
-S’explica què va deixar de funcionar. La causa encara és desconeguda.
-Context fictici. Qui ha fet la trucada concreta que la imatge es va congelar i va perdre el so.
-- **Esborrany.** En compartir la pantalla, la videotrucada va petar.
-**Revisió possible.** En compartir la pantalla, la imatge de la videotrucada es va congelar i el so es va tallar.
-Els símptomes permeten identificar la incidència sense atribuir-li cap causa.
-**Quan convé conservar-la.** En una conversa informal entre companys, la frase pot transmetre bé l’ensurt.
-- **Ús justificat.** M’ha petat tot just abans de classe! (missatge informal).
-- **Ús justificat.** El procés del servidor ha fallat amb el codi 137 (registre tècnic).
+L’entrada 19 recull fórmules habituals en textos de desenvolupadors com "magic", "just works" i "zero config". Aquí s’han adaptat a guies d’ús per a docents. La font no mesura la freqüència d’aquestes expressions en català. [Declauding, entrada 19](https://github.com/oaustegard/claude-skills/blob/61efc049d08ee2c2f6d7492a7f39ac0019f81006/declauding/references/register.md#L371)
 
-**Criteri de revisió.** En un informe d’incidències, identifiqueu l’acció que s’estava fent i el símptoma observable. Si només coneixeu l’expressió col·loquial, demaneu què va passar abans de concretar-la.
+En una guia, dir que una eina "fa màgia" o que funciona "sense configurar res" pot amagar el pas que interessa a qui la fa servir. Expliqueu què fa automàticament i què cal tenir preparat.
+Context fictici. El professorat explica que el campus calcula la mitjana de cada alumne en el moment de publicar les notes.
+- **Esborrany.** En publicar les notes, el campus fa màgia.
+**Revisió possible.** En publicar les notes, el campus calcula automàticament la mitjana de cada alumne.
+La metàfora transmet sorpresa. En una guia interessa saber quin càlcul es fa i quan es fa.
+Context fictici. L’equip tècnic ja ha configurat la impressora als ordinadors de l’aula. El text s’adreça al professorat.
+- **Esborrany.** La impressora funciona sense configurar res.
+**Revisió possible.** Des dels ordinadors de l’aula podeu imprimir directament. L’equip tècnic ja hi ha configurat la impressora.
+El professorat pot imprimir de seguida. La frase original podia fer pensar que tampoc calia configurar la impressora en altres ordinadors.
+**Quan convé conservar-la.** La citació reprodueix l’entusiasme de l’alumna. La instrucció concreta quina configuració s’estalvia i en quines condicions.
+- **Ús justificat.** "La pissarra fa màgia!", va exclamar una alumna en veure aparèixer el dibuix.
+- **Ús justificat.** Amb aquest cable, el projector mostra la pantalla sense que hàgiu de configurar la resolució.
+
+**Criteri de revisió.** Proveu de completar la frase "Quan faig aquesta acció, l’eina...". Si desconeixeu el resultat o els requisits, demaneu-los abans de reescriure. Una expressió col·loquial, per si sola, no és motiu d’avís.
 
 - [Claude-isms, setembre (39)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Argot de programació.** Davant d’una metàfora entre especialistes, descriviu quin error pot cometre qui utilitza l’eina.
 - [Claude-isms, setembre (62)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Promeses de simplicitat.** Preciseu si "sense configuració" vol dir que hi ha valors per defecte o que el centre ja ho ha preparat.

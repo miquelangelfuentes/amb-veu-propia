@@ -46,4 +46,6 @@ for(const [id,yes,no] of [
  [13,'Val la pena esmentar que obrim dilluns.','Obrim dilluns.'],
  [4,'Com a model de llenguatge, no puc venir.','No puc venir.']
 ]){check(yes,id,true);check(no,id,false)}
+for (const s of ['La pantalla va petar.', 'Tot va petar.', 'L’aplicació va petar.', 'El navegador es va penjar.', 'El projector funciona sense configurar res perquè el centre ja ho ha fet.', 'La pissarra fa màgia amb els contes.'])check(s,120,false);
+for(const s of ['El corrector fa màgia.', 'La plataforma funciona amb zero configuració.', 'El sistema simplement funciona.'])check(s,120,true);
 console.log(n+' comprovacions superades');

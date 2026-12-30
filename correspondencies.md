@@ -234,7 +234,7 @@ Si la novetat és personal, podeu dir "fins avui no sabia que..." sense atribuir
 
 ## 39. Argot de programació
 
-[Claude-isms, setembre (39)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Argot informàtic imprecís](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/argot-tecnic-imprecis.html)
+[Claude-isms, setembre (39)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Clixés sobre el funcionament de les eines digitals](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/argot-tecnic-imprecis.html)
 
 Davant d’una metàfora entre especialistes, descriviu quin error pot cometre qui utilitza l’eina.
 
@@ -372,7 +372,7 @@ A "resulta que", comproveu si hi ha una expectativa prèvia que justifiqui la so
 
 ## 62. Promeses de simplicitat
 
-[Claude-isms, setembre (62)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Argot informàtic imprecís](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/argot-tecnic-imprecis.html)
+[Claude-isms, setembre (62)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Clixés sobre el funcionament de les eines digitals](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/argot-tecnic-imprecis.html)
 
 Preciseu si "sense configuració" vol dir que hi ha valors per defecte o que el centre ja ho ha preparat.
 
