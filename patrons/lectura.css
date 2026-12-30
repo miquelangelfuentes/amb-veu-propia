@@ -328,3 +328,5 @@ body{width:min(91%,1190px)}
 #catala .caVariant+.caVariant{margin-top:2rem;border-top:1px solid var(--line)}
 #catala .caGroup>.caCase:only-of-type{grid-column:1/-1}
 @media(min-width:1061px){#caTopics .topic{padding:16px;gap:12px 9px}#caTopics .topic b{font-size:18px}}
+
+.crossRead{margin:1.4rem 0;padding:.3rem 0 .3rem 1rem;border-inline-start:3px solid var(--accent,currentColor)}.crossRead p{margin:.5rem 0;font-size:1rem;line-height:1.55}.crossRead p:last-child{margin-bottom:0}
