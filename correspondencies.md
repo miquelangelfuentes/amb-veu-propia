@@ -1,6 +1,6 @@
 # Els 128 punts de Claude-isms i el catàleg d’Amb veu pròpia
 
-Els dos reculls de Claude-isms combinen observacions d’edició i criteris de llegibilitat en anglès. Les 63 regles del segon article compten coincidències al blog dels autors. Aquestes dades no mesuren la freqüència dels patrons en català.
+Els dos reculls de Claude-isms tracten l’edició i la llegibilitat dels textos en anglès. Al segon article, els autors apliquen 63 regles als textos del seu blog i compten les coincidències. Aquestes dades no mesuren la freqüència dels patrons en català.
 
 El catàleg recull 123 dels 128 punts de Claude-isms. Els punts 39, 60, 62, 125 i 128 queden com a referències de l’original anglès sense fitxa catalana.
 
@@ -104,7 +104,7 @@ Llegiu el text sense "ja tenim el veredicte". Conserveu l’anunci si situa una 
 
 [Claude-isms, setembre (17)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text). [Acord automàtic abans de respondre](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/acord-automatic.html) (fitxa nova)
 
-Si després de donar la raó ve un elogi de la pròpia solució, reviseu cada afirmació per separat.
+Si l’assistent us dona la raó i tot seguit elogia la solució que proposa, reviseu cada afirmació per separat.
 
 ## 18. Marc narratiu imposat
 
@@ -160,7 +160,7 @@ Si el text acaba amb "només un és car", comproveu que el lector pugui identifi
 
 Compareu "Dos grups. Una aula." amb una frase que digui si comparteixen l’espai o hi van per torns.
 
-## 27. Comentari sobre el propi raonament
+## 27. Comentari sobre el raonament de qui escriu
 
 [Claude-isms, setembre (27)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review). [Autoavaluació sense criteris](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/autoavaluacio-sense-criteris.html) (fitxa ampliada)
 
@@ -491,7 +491,7 @@ Busqueu qui pot executar cada acció. Si l’agent es desconeix, conserveu la in
 
 [Claude-isms, setembre (81)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side). [Incisos que separen parts de la frase (distància entre el subjecte i el verb)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/distancia-entre-el-subjecte-i-el-verb.html?v=variants#cas-distancia-entre-el-subjecte-i-el-verb) (fitxa ampliada)
 
-Proveu de situar un subjecte breu al costat del verb i traslladar la precisió al final.
+Si el subjecte és breu, acosteu-lo al verb. Proveu de posar la precisió al final.
 
 ## 82. Informació coneguda abans de la nova
 
@@ -749,7 +749,7 @@ Comproveu si el verb figurat atribueix voluntat a un objecte o només descriu un
 
 [Claude-isms, desembre (124)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#10-from-the-write-for-humans-skill). [Crides promocionals dins d’instruccions](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/crida-promocional.html) (fitxa nova)
 
-Separeu l’acció necessària per completar la tasca de la invitació a seguir el canal.
+Indiqueu quin pas cal seguir per acabar la tasca. Convideu el lector a seguir el canal en un espai a part.
 
 ## 125. Dues grafies angleses
 
