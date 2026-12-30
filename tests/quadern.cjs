@@ -3,7 +3,7 @@ const read=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
 const html=read('index.html'),md=read('skills/amb-veu-propia/SKILL.md');
 const analyse=require('node:vm').runInNewContext(html.slice(html.indexOf('const variants='),html.indexOf('function isCatalan('))+'\nanalyse',{cards:[]});
 const rows=JSON.parse(html.split('const exercises=')[1].split(';\n')[0]);
-assert.equal(rows.length,52);
+assert.equal(rows.length,72);
 let count=0,combined=0;
 const pairs=new Set();
 for(const [n,[title,text,expected,reason,links]] of rows.entries()){
@@ -24,7 +24,7 @@ for(const [n,[title,text,expected,reason,links]] of rows.entries()){
   pairs.add(file+'#'+ref);
  }
 }
-assert.equal(count,105);assert.equal(combined,6);assert.equal(pairs.size,14);
+assert.equal(count,124);assert.equal(combined,6);assert.equal(pairs.size,14);
 const {reviewGroups,bothScopes}=require('node:vm').runInNewContext(html.slice(html.indexOf('function gerundSyntax('),html.indexOf('function labCard('))+'\n({reviewGroups,bothScopes})');
 const book=read('quadern-de-proves.html');
 let total=0;
@@ -33,9 +33,10 @@ for(const [i,[title,text,expected]] of rows.entries()){
  const reviews=reviewGroups(hits);
  if(i>=47){
   const [, , ,why,links,controls,sizes]=rows[i];
-  assert.ok(why&&links.length>=1&&text.split(/\s+/).length>=150,title);
+  assert.ok(why&&links.length>=1&&(i>=52||text.split(/\s+/).length>=150),title);
   assert.deepEqual(Array.from(reviews.values(),group=>group.length),sizes,title);
   for(const control of controls){
+   if(i>=52)assert.equal(analyse(control).filter(h=>!h.info).length,0,control);
    const start=text.indexOf(control);
    assert.ok(start>=0&&!hits.some(h=>h.start<start+control.length&&h.end>start),control);
   }
@@ -48,9 +49,9 @@ for(const [i,[title,text,expected]] of rows.entries()){
  if([34,36,37,40,41].includes(i+1))assert.ok(hits.every(bothScopes),title);
  total+=reviews.size;
 }
-assert.equal(total,92);
+assert.equal(total,111);
 const mixed=reviewGroups([{id:28},{id:25},{id:127},{id:25},{id:31}]);
 assert.equal(mixed.size,3);
 assert.equal(mixed.get(24).length,2);
 assert.equal(mixed.get(25).length,2);
-console.log('52 textos, 105 fragments, 92 avisos i 14 relacions');
+console.log('72 textos, 124 fragments, 111 avisos i 14 relacions');
