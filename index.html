@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="ca"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amb veu pròpia | Escriure amb IA a l’aula</title>
+<style>
+*{box-sizing:border-box}body{background:#faf8f1;color:#192e35;margin:auto;width:min(91%,1050px);font:18px/1.55 system-ui}header,nav{display:flex;align-items:center;justify-content:space-between;gap:1.6em;flex-wrap:wrap}header{padding:22px 0;border-bottom:1px solid;font:16px system-ui}a,summary{color:#185853;text-underline-offset:4px}header b{font: bold italic 26px Georgia}main{padding:5vw 0}h1,h2,blockquote{font:normal clamp(38px,5.1vw,68px)/1.07 Georgia;margin:0 0 .45em;letter-spacing:-.03em}h2{font-size:36px}section{margin-top:54px;border-top:1px solid;padding-top:24px}article{background:#e5efea;padding:clamp(20px,4vw,48px);margin-top:32px}blockquote{font-size:clamp(24px,3vw,36px);line-height:1.25;margin:.22em 0 .85em}mark{color:inherit;background:#ffe19b}summary{cursor:pointer;font-weight:600;padding:14px 0}details+details{border-top:1px solid #bac6be}p,li{max-width:72ch}textarea{display:block;width:100%;font:inherit;padding:12px;background:white;border:1px solid;margin:8px 0 16px}button{background:#185853;color:white;border:0;padding:12px 20px;font:inherit;cursor:pointer}output{display:block;white-space:pre-wrap;overflow-wrap:anywhere}output:not(:empty){padding:20px;background:#e5efea;margin-top:12px}:focus-visible{outline:3px solid #a43515;outline-offset:4px}@media(max-width:680px){nav{gap:16px;font-size:15px}header{gap:14px}main{padding-top:36px}}
+input{font:inherit;max-width:100%;padding:8px}summary span{font-weight:400}#patrons details[open]{background:#e5efea;padding:0 16px 8px}#patrons h3{margin:2em 0 .4em}output a{display:block;margin-top:12px}#catala details details summary{padding:0 0 1em;text-decoration:underline}#catala h4{margin-bottom:0}#catala details details{padding-bottom:5px}#catala summary{overflow-wrap:anywhere}#result{white-space:pre-wrap;overflow-wrap:anywhere;line-height:2}#result:not(:empty){padding:20px;background:#fff;margin:20px 0}#result a{color:inherit;background:#ffe19b;text-decoration:underline;text-decoration-thickness:1px}#result .ca{background:#bce6dd}sup{padding:0 3px;font-weight:bold}select{font:inherit;padding:5px}#notes{margin-bottom:20px}#notes details{padding-bottom:10px;overflow-wrap:anywhere}#notes summary{font-weight:400}#notes p{margin:0 0 8px}#notes details:target{background:#e5efea;padding:0 14px 14px}#notes details{scroll-margin:20px}#status:empty{display:none}:root{--ink:#17264c;--blue:#2543b4;--line:#c8cee2;--paper:#fdfbf5;--wash:#edf1fc}
+html{scroll-padding-top:18px}
+body{background:var(--paper);color:var(--ink);width:min(89%,1140px);font:17px/1.6 system-ui}
+.ico{display:inline-block;width:1.24em;height:1.24em;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.23em;margin-right:.45em;color:var(--blue)}
+a,summary{color:#203fa5}a:hover,summary:hover{color:#973b23}
+header,footer{padding:24px 0;border-color:var(--line)}
+header b{font: bold 29px Georgia;letter-spacing:-.05em}
+nav{gap:1.6em;font-size:15px;font-weight:550}
+nav a,.primary,footer a{text-decoration:none}
+nav a{color:var(--ink);padding:9px 0}
+nav a:hover,footer a:hover{text-decoration:underline}
+main{padding:0 0 60px}
+.lead{display:grid;grid-template-columns:1.33fr 1fr;align-items:center;gap:3%;padding:clamp(36px,4.6vw,72px) 0}
+.art{width:100%;display:block}
+h1{font-size:clamp(48px,5.25vw,75px);letter-spacing:-.045em;line-height:1.01;margin-bottom:20px;text-wrap:balance}
+em{color:var(--blue)}
+.lead p{font-size:clamp(17px,1.42vw,21px);line-height:1.55;max-width:48ch;color:#394463;margin:0 0 26px}
+.primary,button{display:inline-flex;align-items:center;background:var(--blue);color:white;padding:13px 20px;font:600 16px system-ui;border-radius:7px;min-height:48px}
+.primary:hover,button:hover{background:#192f83;color:white}
+.primary .ico{margin:0 0 0 16px}
+.primary .ico,button .ico{color:white}
+article{background:var(--wash);padding:clamp(22px,3vw,44px);margin:0;border-radius:14px}
+h2{font-size:clamp(34px,3.8vw,51px);line-height:1.1;letter-spacing:-.04em;text-wrap:balance}
+h2 .ico{width:.82em;height:.82em;vertical-align:-.04em}
+article h2{font-size:clamp(30px,2.8vw,39px);margin:0}
+article>p{margin:8px 0 26px;max-width:none}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6%}
+.pair b{font-size:15px;color:#29428c}
+blockquote{font-size:clamp(23px,2vw,29px);line-height:1.32;margin-top:10px;letter-spacing:-.02em}
+mark{background:#ffe287;padding:0 3px}
+.pair div+div mark{background:#ffc9b9}
+article details{border-top:1px solid var(--line)}
+article summary{padding-bottom:0}
+summary{list-style:none;padding:17px 30px 17px 0;position:relative;line-height:1.45}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'';position:absolute;right:6px;top:21px;width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg)}
+details[open]>summary:after{transform:rotate(225deg);top:25px}
+section{margin-top:76px;padding:38px 0 0;border-color:var(--line)}
+details+details{border-color:var(--line)}
+#patrons .group{display:grid;grid-template-columns:28% 1fr;column-gap:5%;border-top:1px solid var(--line);margin-top:28px;padding-top:12px}
+#patrons .group[hidden]{display:none}
+#patrons h3{margin:14px 0;line-height:1.35;display:flex}
+.group details{grid-column:2;min-width:0}
+.group summary{color:var(--ink)}
+.group summary:hover{color:var(--blue)}
+summary span{color:#556080;font-size:.94em}
+#patrons details[open],#notes details:target{background:var(--wash);border-radius:8px}
+input,textarea,select{border:1px solid #929cb7;border-radius:6px;background:white;color:var(--ink);min-width:0}
+input{margin:10px 0 0 12px}
+label{font-weight:600}
+#catala>h3,#aula h3{font:normal clamp(26px,2.6vw,34px) Georgia;letter-spacing:-.025em;margin:40px 0 14px}
+#catala>ul:first-of-type{display:flex;flex-wrap:wrap;list-style:none;padding:0;gap:10px 26px}
+#catala details,#notes details{max-width:78ch}
+#catala details[open]{background:var(--wash);padding:0 20px 14px;border-radius:8px}
+.timeline{display:block;width:min(100%,520px);margin:24px 0}
+textarea{padding:18px;line-height:1.7}
+#laboratori{padding:clamp(22px,3vw,44px);background:#edf1fc;border:0;border-radius:14px}
+#laboratori>p:first-of-type{max-width:80ch}
+#notes details:target{background:white}
+#result:empty{display:none}
+#notes summary:after{display:none}
+#notes summary{list-style:inside disclosure-closed}
+#notes details[open] summary{list-style-type:disclosure-open}
+#aula li{padding:8px 0 8px 10px}
+#aula li::marker{font:bold 1.3em Georgia;color:var(--blue)}
+footer{display:flex;justify-content:space-between;border-top:1px solid var(--line);font-size:15px}
+@media(max-width:980px){header{gap:14px}nav{width:100%;gap:12px}h1{font-size:clamp(38px,5.5vw,54px)}.lead{grid-template-columns:1.25fr 1fr}}
+@media(max-width:740px){body{width:90%;font-size:16px}header{padding:18px 0 12px}nav{font-size:14px;justify-content:start;gap:0 18px}nav .ico{display:none}nav a{padding:6px 0}.lead,.pair,#patrons .group{display:block}.lead{padding:32px 0 20px}h1{font-size:clamp(39px,9vw,54px);margin:0 0 16px}.art{max-width:290px;margin:12px auto 0}.lead p{margin-bottom:20px}.pair div+div{margin-top:26px}section{margin-top:48px;padding-top:28px}input{display:block;width:100%;margin-left:0}#patrons h3{margin-bottom:0}#laboratori,article{margin-inline:-2%;padding:22px 18px}h2 .ico{display:block;margin-bottom:12px}textarea{padding:10px}summary span{display:block}footer{font-size:14px}#catala>ul:first-of-type{display:grid;gap:6px}#catala details[open]{padding-inline:12px}#notes summary{padding-right:0}}
+@media(max-width:740px){nav{gap:0;justify-content:space-between;font-size:clamp(13px,3.55vw,15px)}nav a{padding:10px 0}}
+@media(max-width:354px){nav{display:grid;grid-template-columns:repeat(3,auto);font-size:14px}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-feather" viewBox="0 0 24 24">
+  <path d="M12.67 19a2 2 0 0 0 1.416-.588l6.154-6.172a6 6 0 0 0-8.49-8.49L5.586 9.914A2 2 0 0 0 5 11.328V18a1 1 0 0 0 1 1z" />
+  <path d="M16 8 2 22" />
+  <path d="M17.5 15H9" />
+</symbol><symbol id="i-book-open" viewBox="0 0 24 24">
+  <path d="M12 7v14" />
+  <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" />
+</symbol><symbol id="i-languages" viewBox="0 0 24 24">
+  <path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" />
+</symbol><symbol id="i-scan-text" viewBox="0 0 24 24">
+  <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+  <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+  <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+  <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+  <path d="M7 8h8" />
+  <path d="M7 12h10" />
+  <path d="M7 16h6" />
+</symbol><symbol id="i-graduation-cap" viewBox="0 0 24 24">
+  <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+  <path d="M22 10v6" />
+  <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+</symbol><symbol id="i-library" viewBox="0 0 24 24">
+  <path d="m16 6 4 14" />
+  <path d="M12 6v14" />
+  <path d="M8 8v12" />
+  <path d="M4 4v16" />
+</symbol><symbol id="i-search" viewBox="0 0 24 24">
+  <circle cx="11" cy="11" r="8" />
+  <path d="m21 21-4.3-4.3" />
+</symbol><symbol id="i-message-circle" viewBox="0 0 24 24">
+  <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+</symbol><symbol id="i-scale" viewBox="0 0 24 24">
+  <path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+  <path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+  <path d="M7 21h10" />
+  <path d="M12 3v18" />
+  <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" />
+</symbol><symbol id="i-text-cursor-input" viewBox="0 0 24 24">
+  <path d="M5 4h1a3 3 0 0 1 3 3 3 3 0 0 1 3-3h1" />
+  <path d="M13 20h-1a3 3 0 0 1-3-3 3 3 0 0 1-3 3H5" />
+  <path d="M5 16H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h1" />
+  <path d="M13 8h7a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-7" />
+  <path d="M9 7v10" />
+</symbol><symbol id="i-list-tree" viewBox="0 0 24 24">
+  <path d="M21 12h-8" />
+  <path d="M21 6H8" />
+  <path d="M21 18h-8" />
+  <path d="M3 6v4c0 1.1.9 2 2 2h3" />
+  <path d="M3 10v6c0 1.1.9 2 2 2h3" />
+</symbol><symbol id="i-pen-tool" viewBox="0 0 24 24">
+  <path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z" />
+  <path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18" />
+  <path d="m2.3 2.3 7.286 7.286" />
+  <circle cx="11" cy="11" r="2" />
+</symbol><symbol id="i-arrow-up" viewBox="0 0 24 24">
+  <path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" />
+</symbol><symbol id="i-arrow-right" viewBox="0 0 24 24">
+  <path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" />
+</symbol><symbol id="i-pencil" viewBox="0 0 24 24">
+  <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" />
+  <path d="m15 5 4 4" />
+</symbol><symbol id="i-sparkles" viewBox="0 0 24 24">
+  <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z" />
+  <path d="M20 3v4" />
+  <path d="M22 5h-4" />
+  <path d="M4 17v2" />
+  <path d="M5 18H3" />
+</symbol><symbol id="i-bot" viewBox="0 0 24 24">
+  <path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" />
+</symbol><symbol id="i-chevron-down" viewBox="0 0 24 24">
+  <path d="m6 9 6 6 6-6" />
+</symbol><symbol id="i-notebook-pen" viewBox="0 0 24 24">
+  <path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" />
+  <path d="M2 6h4" />
+  <path d="M2 10h4" />
+  <path d="M2 14h4" />
+  <path d="M2 18h4" />
+  <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" />
+</symbol><symbol id="i-highlighter" viewBox="0 0 24 24">
+  <path d="m9 11-6 6v3h9l3-3" />
+  <path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4" />
+</symbol></defs></svg><header id="inici"><b><svg class="ico" aria-hidden="true"><use href="#i-feather"/></svg>Amb veu pròpia</b><nav><a href="#patrons"><svg class="ico" aria-hidden="true"><use href="#i-book-open"/></svg>Patrons</a><a href="#catala"><svg class="ico" aria-hidden="true"><use href="#i-languages"/></svg>Ús del català</a><a href="#laboratori"><svg class="ico" aria-hidden="true"><use href="#i-scan-text"/></svg>Laboratori</a><a href="#aula"><svg class="ico" aria-hidden="true"><use href="#i-graduation-cap"/></svg>A l’aula</a><a href="#fonts"><svg class="ico" aria-hidden="true"><use href="#i-library"/></svg>Fonts</a></nav></header>
+<main><div class="lead"><div><h1>Què canvia quan la&nbsp;IA ens <em>revisa un text?</em></h1>
+<p>Una guia per a docents sobre com preservar la veu de l’alumnat quan la IA intervé en l’escriptura.</p>
+<a class="primary" href="#laboratori">Prova el laboratori <svg class="ico" aria-hidden="true"><use href="#i-arrow-right"/></svg></a></div><svg class="art" viewBox="0 0 450 320" role="img" aria-label="Una anotació manuscrita substitueix Sens dubte per Potser i conserva el matís de dubte.">
+<defs><pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#334dcc"/></pattern></defs>
+<circle fill="#fadb66" cx="230" cy="159" r="135"/><path fill="url(#dots)" d="M37 145h152v135H37z"/>
+<g transform="rotate(-8 205 165)" stroke="#172653" stroke-width="2.5" stroke-linejoin="round">
+<path fill="#243883" d="M83 47h251v244H83z"/><path fill="#fffef9" d="M75 36h209l42 41v204H75z"/><path fill="#e1e6fa" d="M284 36v42h42"/>
+<path stroke="#b6c4ed" stroke-width="1.5" d="M95 96h211M95 132h211M95 168h211M95 204h211M95 240h211"/>
+<path stroke="#ffb5a2" d="M109 37v243" stroke-width="1.5"/>
+<path stroke="#192958" stroke-linecap="round" stroke-width="4" d="M126 84h54m12 0h62M126 228h68m12 0h45"/>
+<g stroke="none" font-family="Georgia,serif"><text x="125" y="126" font-size="29" fill="#1e2b51">Sens dubte</text>
+<text x="126" y="190" font-size="49" font-style="italic" fill="#2a47bf">Potser</text></g>
+<path d="M118 117q68 0 148-5M123 120l134-4" stroke="#cf442d" stroke-linecap="round" stroke-width="3"/>
+<path fill="none" stroke="#304ac0" stroke-linecap="round" stroke-width="3" d="M123 200q43-6 125-3M119 204l84-3"/>
+</g>
+<g transform="translate(255 198) rotate(-44)" stroke="#172653" stroke-width="2.8" stroke-linejoin="round">
+<path fill="#fff0d6" d="M0 0l44-17h149a13 13 0 0 1 13 13v8a13 13 0 0 1-13 13H44z"/>
+<path fill="#223db8" d="M1 0l14-6V6zM42-17h123v34H42l6-11-6-6 6-7z"/>
+<path fill="#647ee5" stroke="none" d="M46-15h117v7H49z"/><path d="M48 6h115M49-7h115"/>
+<path fill="#ff8566" d="M175-17h19q12 0 12 13v8q0 13-12 13h-19z"/>
+<path fill="#fff" d="M163-18h14v36h-14z"/><path d="M169-16v32" stroke-width="1.4"/>
+</g>
+<path d="M348 229l23 1m-28 15 18 11m-34-1 8 20M63 67 42 57m29-3L58 34" stroke="#2447c3" stroke-width="4" stroke-linecap="round"/></svg></div>
+<article><h2>Del dubte a la certesa</h2><p>Compareu les dues versions d’aquest diari de lectura fictici. Quina publicaríeu a la revista de l’institut?</p>
+<div class="pair"><div><b><svg class="ico" aria-hidden="true"><use href="#i-pencil"/></svg>Esborrany de l’alumna</b>
+<blockquote>"Em sembla que la Júlia <mark>potser</mark> menteix. M’ho fa pensar que amagui la carta."</blockquote></div>
+<div><b><svg class="ico" aria-hidden="true"><use href="#i-bot"/></svg>Reformulació amb IA</b>
+<blockquote>"El fet que la Júlia amagui la carta <mark>demostra</mark> que menteix."</blockquote></div></div><details><summary>Què ha perdut la segona versió?</summary><p>La Júlia podria amagar la carta per altres motius. L’alumna proposava una interpretació i la revisió la dona per certa. També ha desaparegut el "jo" del diari.</p><p>Si l’alumna vol evitar repetir el dubte, podria escriure "Em sembla que la Júlia menteix perquè amaga la carta". Amb aquest "perquè", amagar la carta és el motiu pel qual la Júlia menteix o l’indici que fa sospitar l’alumna? Proveu de començar per la carta.</p><p>"Quan la Júlia amaga la carta, penso que potser menteix."</p></details></article>
+<section id="patrons"><h2><svg class="ico" aria-hidden="true"><use href="#i-book-open"/></svg>Catàleg de patrons lingüístics</h2><p>Trieu una de les 21 fitxes. Abans de llegir la revisió, proposeu-ne una en parelles. Els exemples són inventats i també podrien aparèixer en textos escrits sense IA. Cap d’aquests trets permet atribuir-ne l’autoria.</p><label for="filter"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>Filtra les fitxes </label><input id="filter" type="search" placeholder="Per exemple, certesa"><p id="count" role="status"></p><div class="group"><h3><svg class="ico" aria-hidden="true"><use href="#i-message-circle"/></svg>Veu i punt de vista</h3><details id="fitxa-1" data-key="es considera que"><summary>Veu de l’autor <span>("es considera que")</span></summary>
+<p><b>Esborrany</b><br>"Es considera que el final és precipitat."</p><p><b>Una revisió possible</b><br>"El final m’ha semblat precipitat."</p><p>En una ressenya personal, la forma impersonal pot fer passar una opinió per un consens.</p><p><b>Quan pot funcionar l’original?</b> En una acta, si ja heu identificat el grup que ha pres l’acord.</p><p><b>A l’aula</b><br>Reescriviu la frase com si a la classe hi hagués dues opinions. Qui pensa què?</p><p>Patró de referència a <a href="https://github.com/blader/humanizer">Humanizer</a> (atribucions vagues).</p></details>
+<details id="fitxa-2" data-key="malauradament"><summary>Judici del narrador <span>("malauradament")</span></summary>
+<p><b>Esborrany</b><br>"Malauradament, el consell va rebutjar la proposta."</p><p><b>Una revisió possible</b><br>"El consell va rebutjar la proposta."</p><p>L’adverbi diu com valora la decisió qui redacta la notícia.</p><p><b>Quan pot funcionar l’original?</b> En una columna d’opinió, si l’autor lamenta el resultat.</p><p><b>A l’aula</b><br>Redacteu un titular per al diari i una entrada per al vostre diari personal. On hi deixaríeu l’adverbi?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 23</a>.</p></details>
+<details id="fitxa-3" data-key="segons els experts"><summary>Opinió atribuïda a experts <span>("segons els experts")</span></summary>
+<p><b>Esborrany</b><br>"Segons els experts, cal allargar el pati."</p><p><b>Una revisió possible</b><br>"L’autora de l’article que hem llegit proposa allargar el pati."</p><p>Si només teniu un article d’opinió, el plural amplia el suport que consta a la font.</p><p><b>Quan pot funcionar l’original?</b> Si ja heu identificat els experts i heu comprovat que coincideixen.</p><p><b>A l’aula</b><br>Busqueu la signatura i el passatge que sosté la proposta. Què escriuríeu si no els trobéssiu?</p><p>Patró de referència a <a href="https://github.com/blader/humanizer">Humanizer</a> (atribucions vagues).</p></details>
+<details id="fitxa-4" data-key="aquí tens"><summary>Restes de conversa amb la IA <span>("aquí tens")</span></summary>
+<p><b>Esborrany</b><br>"Aquí tens la crònica que m’has demanat. A les nou vam sortir de l’escola."</p><p><b>Una revisió possible</b><br>"A les nou vam sortir de l’escola."</p><p>La salutació respon a qui ha fet l’encàrrec. El lector de la revista espera que comenci la crònica.</p><p><b>Quan pot funcionar l’original?</b> Al missatge amb què envieu l’article a la redacció.</p><p><b>A l’aula</b><br>Separeu el correu de lliurament del text que publicareu. On va cada frase?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 31</a>.</p><p>Vegeu també <a href="#cas1">Majúscules després dels dos punts</a>.</p></details>
+</div><div class="group"><h3><svg class="ico" aria-hidden="true"><use href="#i-scale"/></svg>Proves i grau de certesa</h3><details id="fitxa-5" data-key="demostra que"><summary>Abast d’una conclusió <span>("demostra que")</span></summary>
+<p><b>Esborrany</b><br>"L’enquesta demostra que tothom vol més ombra."</p><p><b>Una revisió possible</b><br>"Tothom qui ha respost vol més ombra."</p><p>Si totes les respostes coincideixen, encara falta saber què volen les persones que no han contestat.</p><p><b>Quan pot funcionar l’original?</b> En una prova matemàtica que justifica la conclusió.</p><p><b>A l’aula</b><br>Imagineu que han respost 12 dels 30 alumnes. A qui inclou cada versió de "tothom"?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 43</a>.</p><p>Vegeu també <a href="#cas2">Gerundi de posterioritat i de conseqüència</a>.</p></details>
+<details id="fitxa-6" data-key="evidentment"><summary>Certesa sense proves <span>("evidentment")</span></summary>
+<p><b>Esborrany</b><br>"Evidentment, la planta ha crescut més per la llum."</p><p><b>Una revisió possible</b><br>"La planta que rebia més llum ha crescut més."</p><p>Si també variava el reg, l’observació no permet aïllar l’efecte de la llum. Treure l’adverbi sol no resol el problema.</p><p><b>Quan pot funcionar l’original?</b> En un diàleg, si voleu caracteritzar algú que dona una explicació per òbvia.</p><p><b>A l’aula</b><br>Dibuixeu un segon experiment. Què mantindríeu igual per comprovar la hipòtesi?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 43</a>.</p></details>
+<details id="fitxa-7" data-key="cosa que fa pensar que"><summary>Explicació inventada <span>("cosa que fa pensar que")</span></summary>
+<p><b>Esborrany</b><br>"La biografia no esmenta cap germà, cosa que fa pensar que era filla única."</p><p><b>Una revisió possible</b><br>"La biografia no diu si tenia germans."</p><p>El silenci d’una font deixa la pregunta oberta.</p><p><b>Quan pot funcionar l’original?</b> Si hi ha un indici concret i presenteu la inferència com a hipòtesi.</p><p><b>A l’aula</b><br>Anoteu què sabeu i què voldríeu esbrinar. Quin document consultaríeu després?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 33</a>.</p></details>
+<details id="fitxa-8" data-key="podria ser que potser"><summary>Acumulació de reserves <span>("podria ser que potser")</span></summary>
+<p><b>Esborrany</b><br>"Podria ser que potser el narrador s’equivoqués."</p><p><b>Una revisió possible</b><br>"Potser el narrador s’equivoca."</p><p>Les dues fórmules expressen el mateix dubte. La revisió encara deixa oberta la interpretació.</p><p><b>Quan pot funcionar l’original?</b> En una conversa transcrita, si la vacil·lació és significativa.</p><p><b>A l’aula</b><br>Llegiu les dues frases i després traieu també "potser". Quan passa qui escriu la ressenya d’expressar un dubte a afirmar que el narrador s’equivoca?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 32</a>.</p></details>
+</div><div class="group"><h3><svg class="ico" aria-hidden="true"><use href="#i-text-cursor-input"/></svg>Paraules i sintaxi</h3><details id="fitxa-9" data-key="dur a terme la revisió"><summary>Nominalitzacions <span>("dur a terme la revisió")</span></summary>
+<p><b>Esborrany</b><br>"Cada parella ha de dur a terme la revisió del guió."</p><p><b>Una revisió possible</b><br>"Reviseu el guió per parelles."</p><p>En una consigna, el verb indica directament què ha de fer l’alumnat.</p><p><b>Quan pot funcionar l’original?</b> En un calendari, "Revisió del guió" pot ser el nom de l’activitat.</p><p><b>A l’aula</b><br>Passeu del calendari a la consigna. Quin verb necessiteu i a qui us adreceu?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 41</a>.</p></details>
+<details id="fitxa-10" data-key="constitueix un"><summary>Perífrasi en lloc de "ser" <span>("constitueix un")</span></summary>
+<p><b>Esborrany</b><br>"El diari de camp constitueix un registre de les observacions."</p><p><b>Una revisió possible</b><br>"El diari de camp és un registre de les observacions."</p><p>La frase defineix el diari. El verb llarg no hi afegeix informació.</p><p><b>Quan pot funcionar l’original?</b> Quan "constituir" vol dir formar o crear, com a "La classe constitueix un jurat".</p><p><b>A l’aula</b><br>Substituïu "constitueix" per "és" en els dos exemples. Què passa amb el jurat?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 24</a>.</p></details>
+<details id="fitxa-11" data-key="l’esmentat espai"><summary>Sinònims que confonen <span>("l’esmentat espai")</span></summary>
+<p><b>Esborrany</b><br>"Vam visitar el refugi. L’esmentat espai és sota la plaça."</p><p><b>Una revisió possible</b><br>"Vam visitar el refugi que hi ha sota la plaça."</p><p>Canviar el nom pot fer dubtar de quin lloc parlem.</p><p><b>Quan pot funcionar l’original?</b> Si "espai" designa un conjunt que inclou el refugi i altres dependències.</p><p><b>A l’aula</b><br>Dibuixeu el recorregut a partir de cada versió. Quants llocs hi marqueu?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 27</a>.</p></details>
+<details id="fitxa-12" data-key="després de consultar"><summary>Verb massa lluny del subjecte <span>("després de consultar")</span></summary>
+<p><b>Esborrany</b><br>"La comissió, després de consultar les famílies i de llegir les propostes dels delegats, va ajornar la votació."</p><p><b>Una revisió possible</b><br>"Després de consultar les famílies i de llegir les propostes dels delegats, la comissió va ajornar la votació."</p><p>L’incís separa qui decideix de la decisió. Moure’l conserva l’ordre dels fets.</p><p><b>Quan pot funcionar l’original?</b> Si l’incís és breu i ajuda a identificar de qui es parla.</p><p><b>A l’aula</b><br>Encercleu el subjecte i el verb. Llegiu les frases en veu alta. On us va millor fer una pausa?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 56</a>.</p></details>
+</div><div class="group"><h3><svg class="ico" aria-hidden="true"><use href="#i-list-tree"/></svg>Organització del discurs</h3><details id="fitxa-13" data-key="cal destacar que"><summary>Èmfasi innecessari <span>("cal destacar que")</span></summary>
+<p><b>Esborrany</b><br>"Cal destacar que la sortida s’ha ajornat."</p><p><b>Una revisió possible</b><br>"La sortida s’ha ajornat."</p><p>Les famílies troben abans el canvi si l’avís comença amb la notícia.</p><p><b>Quan pot funcionar l’original?</b> En una reunió, quan cal remarcar un punt entre molts acords.</p><p><b>A l’aula</b><br>Escriviu l’assumpte del correu. Què han de saber les famílies abans d’obrir-lo?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 17</a>.</p></details>
+<details id="fitxa-14" data-key="a continuació explicaré"><summary>Anunci del que vindrà <span>("a continuació explicaré")</span></summary>
+<p><b>Esborrany</b><br>"A continuació explicaré com vam mesurar el soroll. Vam posar el sonòmetre al pati."</p><p><b>Una revisió possible</b><br>"Vam posar el sonòmetre al pati."</p><p>Si l’apartat ja es diu "Com vam mesurar el soroll", el lector rep la mateixa indicació dues vegades.</p><p><b>Quan pot funcionar l’original?</b> En una exposició oral llarga, per orientar qui escolta.</p><p><b>A l’aula</b><br>Prepareu el començament de l’informe i el de l’exposició sense diapositives. Què canvia?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 38</a>.</p></details>
+<details id="fitxa-15" data-key="no és només"><summary>Contrast forçat <span>("no és només")</span></summary>
+<p><b>Esborrany</b><br>"La biblioteca no és només un lloc per llegir, és un lloc per trobar-nos."</p><p><b>Una revisió possible</b><br>"A la biblioteca hi llegim i ens hi trobem."</p><p>La primera versió pressuposa que algú redueix la biblioteca a un sol ús.</p><p><b>Quan pot funcionar l’original?</b> Si responeu a una proposta de reservar-la exclusivament a la lectura.</p><p><b>A l’aula</b><br>Escriviu una resposta al consell escolar i un peu de foto. En quin text té sentit contraposar els usos?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 2</a>.</p></details>
+<details id="fitxa-16" data-key="la solució?"><summary>Pregunta amb resposta immediata <span>("la solució?")</span></summary>
+<p><b>Esborrany</b><br>"Al pati faltava ombra. La solució? Un tendal."</p><p><b>Una revisió possible</b><br>"Al pati faltava ombra i vam proposar posar-hi un tendal."</p><p>La primera versió deixa un dubte. El tendal només s’ha proposat o ja s’ha aprovat?</p><p><b>Quan pot funcionar l’original?</b> En un debat, si deixeu temps perquè la classe proposi alternatives.</p><p><b>A l’aula</b><br>Escriviu la versió de l’acta abans de votar i després d’aprovar la proposta. Quin verb canvia?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 10</a>.</p></details>
+</div><div class="group"><h3><svg class="ico" aria-hidden="true"><use href="#i-highlighter"/></svg>Precisió i estil</h3><details id="fitxa-17" data-key="útil, pràctic i funcional"><summary>Enumeració redundant <span>("útil, pràctic i funcional")</span></summary>
+<p><b>Esborrany</b><br>"El mapa és útil, pràctic i funcional per trobar les fonts."</p><p><b>Una revisió possible</b><br>"El mapa serveix per trobar les fonts."</p><p>Els tres adjectius no expliquen tres qualitats diferents en aquest context.</p><p><b>Quan pot funcionar l’original?</b> Si cada adjectiu correspon a un criteri de la rúbrica i el podeu justificar.</p><p><b>A l’aula</b><br>Assigneu una prova a cada adjectiu. Quins podríeu defensar per separat?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 26</a>.</p></details>
+<details id="fitxa-18" data-key="del reciclatge al"><summary>Rangs il·lògics <span>("del ... al ...")</span></summary>
+<p><b>Esborrany</b><br>"La revista tracta tota mena de temes, del reciclatge al teatre."</p>
+<p><b>Una revisió possible</b><br>"La revista tracta temes com el reciclatge i el teatre."</p>
+<p>Què hi ha a mig camí entre el reciclatge i el teatre? La frase presenta dos exemples com si fossin els extrems d’una escala. Ni tan sols sabem si la revista tracta gaires temes més.</p>
+<p><b>Quan pot funcionar l’original?</b> Si els articles segueixen aquest ordre, "del reciclatge al teatre" pot descriure un recorregut per la revista. A "del gener al juny", l’ordre és temporal. També podem triar expressament dos extrems inesperats per fer humor.</p>
+<p><b>A l’aula</b><br>Compareu "del primer al darrer capítol", "del pati al laboratori" i "de la poesia a la robòtica". Dibuixeu el recorregut o l’escala que pressuposa cada expressió. Quan us cal conèixer el context? Quan escriuríeu "com ara"?</p>
+<p><a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 28</a> i <a href="https://en.wikipedia.org/w/index.php?title=Wikipedia:Signs_of_AI_writing&amp;oldid=1340855780#False_ranges">Viquipèdia, "False ranges", revisió del 28 de febrer de 2026</a>.</p></details>
+<details id="fitxa-21" data-key="una resposta, set opcions"><summary>Estructures nominals bimembres <span>("Una resposta, set opcions")</span></summary>
+<p><b>Esborrany</b><br>"Una resposta, set opcions."</p>
+<p><b>Una revisió possible</b><br>Si és una pregunta de resposta única, "Tria una de les set opcions". Si voleu donar una pista sobre la solució, "De les set opcions, només una és correcta".</p>
+<p>Els dos grups nominals tenen la mateixa estructura. La coma els juxtaposa, però deixa al lector la feina de deduir quina relació hi ha entre la resposta i les opcions.</p>
+<p><b>Quan pot funcionar l’original?</b> Com a títol d’un joc, si les instruccions expliquen com s’hi juga. És una decisió d’estil.</p>
+<p><b>A l’aula</b><br>Doneu a cada parella el títol "Una classe, dues llengües". Escriviu dues frases amb verbs diferents que puguin dur aquest títol. Quina informació hi heu hagut d’afegir?</p>
+<p>Proposta didàctica pròpia relacionada amb el ritme dels fragments paral·lels que descriu <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 15</a>. La font no classifica aquesta estructura catalana com un indicador d’autoria.</p></details>
+<details id="fitxa-19" data-key="el motor de"><summary>Metàfora poc informativa <span>("el motor de")</span></summary>
+<p><b>Esborrany</b><br>"La ràdio és el motor de la participació a l’institut."</p><p><b>Una revisió possible</b><br>"A la ràdio, l’alumnat tria els temes del programa."</p><p>La revisió concreta una forma de participació. Feu-la servir només si les actes confirmen que l’alumnat tria els temes.</p><p><b>Quan pot funcionar l’original?</b> En un discurs, si després expliqueu com la ràdio impulsa altres iniciatives.</p><p><b>A l’aula</b><br>Consulteu l’acta d’una reunió. Quina decisió podeu atribuir a l’alumnat?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 37</a>.</p></details>
+<details id="fitxa-20" data-key="ho va canviar tot"><summary>Títol que exagera <span>("ho va canviar tot")</span></summary>
+<p><b>Esborrany</b><br>"El dia que ho va canviar tot"</p><p><b>Una revisió possible</b><br>"El dia que vam obrir el pati al barri"</p><p>En una crònica de la inauguració, el segon títol identifica el fet que s’hi explica.</p><p><b>Quan pot funcionar l’original?</b> En un relat de ficció, si voleu ajornar la descoberta del canvi.</p><p><b>A l’aula</b><br>Proposeu un títol per a l’arxiu de l’escola i un altre per a un conte. Amb quin trobaríeu abans la notícia?</p><p>Patró de referència a <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 7</a>.</p><p>Vegeu també <a href="#cas0">Majúscules als títols</a>.</p></details>
+</div></section>
+<section id="catala"><h2><svg class="ico" aria-hidden="true"><use href="#i-languages"/></svg>Ús del català en textos revisats amb IA</h2>
+<p>Quan reviseu una proposta de la IA, distingiu què depèn del gust de qui escriu, què segueix una convenció ortotipogràfica i què afecta la sintaxi. Compareu els exemples abans d’obrir les solucions.</p>
+<ul><li><a href="#cas0">Majúscules als títols</a></li><li><a href="#cas1">Després dels dos punts</a></li><li><a href="#cas2">El gerundi</a></li><li><a href="#calc-4">Omissió de "que"</a></li><li><a href="#fitxa-18">Rangs il·lògics</a></li><li><a href="#fitxa-21">Estructures nominals bimembres</a></li></ul><p>Les fonts de sintaxi són la <i>Gramàtica de la llengua catalana</i> (GIEC), la <i>Gramàtica essencial</i> (GEIEC), la <i>Gramàtica bàsica i d’ús</i> (GBU) i <i>Novetats en els textos normatius (2016-2023)</i>. Les fitxes de majúscules remeten als criteris editorials.</p><h3 id="cas0">Majúscules als títols</h3>
+<p>La revista <i>La Veu del Pati</i> publica un article titulat "Els Ocells de Girona". Quines majúscules conservaríeu?</p>
+<details><summary>Compara el nom de la revista amb el títol de l’article</summary>
+<p><b>Proposta de revisió</b><br>La revista <i>La Veu del Pati</i> publica un article titulat "Els ocells de Girona".</p>
+<p>En un títol de llibre o d’article en català, escrivim amb majúscula la inicial del primer mot i mantenim les majúscules que corresponen als noms propis, com "Girona". Aplicar el <i lang="en">title case</i> anglès a tots els mots principals de l’article s’aparta d’aquesta convenció. En el nom d’una publicació periòdica, en canvi, també porten majúscula els noms i adjectius significatius, com "Veu" i "Pati".</p>
+<p><b>A l’aula</b><br>Feu servir els mateixos mots per posar nom a una revista i a un article sobre la vida escolar. Com escriuríeu "La veu del pati" en cada cas? Justifiqueu per què "del" es manté igual.</p>
+<p>La <a href="https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing/Style#Title_case">Viquipèdia en anglès</a> assenyala l’ús de majúscules als mots principals dels encapçalaments. En català, per exemple, escriuríem "Com viuen els ocells" en lloc de "Com Viuen els Ocells".</p><p>Criteris editorials de l’IEC. <a href="https://criteria.iec.cat/wp-content/uploads/2019/05/3-1-2_Regles-de-maj%C3%BAscules-i-min%C3%BAscules-amb-%C3%ADndex_05-1.pdf#page=38">Regles d’ús de les majúscules i les minúscules, § 16.1</a>, <a href="https://criteria.iec.cat/wp-content/uploads/2019/05/3-1-2_Regles-de-maj%C3%BAscules-i-min%C3%BAscules-amb-%C3%ADndex_05-1.pdf#page=39">§ 16.2, publicacions periòdiques</a> i <a href="https://criteria.iec.cat/wp-content/uploads/2019/05/3-1-2_Regles-de-maj%C3%BAscules-i-min%C3%BAscules-amb-%C3%ADndex_05-1.pdf#page=40">§ 16.4, parts d’una obra</a>.</p></details>
+<h3 id="cas1">Majúscules després dels dos punts</h3>
+<p>Compareu aquestes dues frases de l’acta. En quina canviaríeu la inicial?</p>
+<ul><li>La delegada va fer una proposta: Obrir la biblioteca al migdia.</li><li>La delegada va dir: "Obrim la biblioteca al migdia?"</li></ul>
+<details><summary>Distingeix una explicació d’una citació</summary>
+<p><b>Proposta de revisió</b><br>La delegada va fer una proposta: obrir la biblioteca al migdia.</p>
+<p>En una explicació o una enumeració que continua dins la mateixa frase, després dels dos punts escrivim minúscula. Un nom propi conserva la majúscula, com a "Hi van anar dues alumnes: Aina i Núria".</p>
+<p>En el segon exemple, "Obrim" encapçala una intervenció completa en estil directe i porta majúscula. També en trobem després de certes fórmules administratives, com "Certifico:", i al començament del paràgraf que segueix la salutació d’una carta acabada en dos punts.</p>
+<p><b>A l’aula</b><br>Transformeu la frase <i>La tutora va dir: "Cal portar aigua"</i> en un avís que comenci per "Recordatori:". Què passa amb la inicial de "cal" quan deixeu de citar la tutora?</p>
+<p>Fonts. <a href="https://aplicacions.llengua.gencat.cat/llc/AppJava/index.html?action=Principal&amp;database=FITXES_PUB&amp;idFont=9824&amp;input_cercar=despr%EF%BF%BDs+dos+punts&amp;method=detall_completa&amp;numPagina=1&amp;tipusCerca=cerca.normes&amp;titol=maj%EF%BF%BDscules+o+min%EF%BF%BDscules+despr%EF%BF%BDs+de+dos+punts">Optimot, fitxa 106/3, majúscules o minúscules després de dos punts</a> i <a href="https://estil.iec.cat/wp-content/uploads/sites/24/2019/02/08_Pag_279-318_p.pdf#page=4">Manual d’estil, cap. VIII, § 2.2.1, inici de citació</a>.</p></details>
+<h3 id="cas2">Gerundi de posterioritat i de conseqüència</h3>
+<svg class="timeline" viewBox="0 0 370 176" role="img" aria-label="Travessar i córrer coincideixen en el temps. Lliurar el treball i rebre la nota són accions successives.">
+<g font-family="system-ui" font-size="14" fill="#152447"><text x="12" y="20" font-weight="650">Accions simultànies</text>
+<text x="12" y="109" font-weight="650">Accions successives</text>
+<path stroke="#bec6dc" stroke-dasharray="3 3" d="M153 24v57M285 24v57M97 118v43M270 118v43"/>
+<text x="12" y="46">Travessar el pati</text><text x="12" y="73">Córrer</text>
+<path stroke="#2545b4" stroke-width="9" stroke-linecap="round" d="M153 41h132m-132 27h132"/>
+<path stroke="#263b7a" fill="none" stroke-width="1.6" d="M12 133h340l-6-5m6 5-6 5"/>
+<circle cx="97" cy="133" r="6" fill="#2545b4"/><circle cx="270" cy="133" r="6" fill="#c4472b"/>
+<g text-anchor="middle"><text x="97" y="158">Lliurar el treball</text><text x="270" y="158">Rebre la nota</text></g></g></svg>
+<p>Què passa primer en cada frase? En quina hi ha dues accions simultànies?</p>
+<ul><li>Vam lliurar el treball divendres, rebent la nota dilluns.</li><li>La canonada es va trencar, provocant la inundació del gimnàs.</li><li>Vam travessar el pati corrent.</li></ul>
+<details><summary>Comprova la relació entre les accions</summary>
+<p><b>Posterioritat</b><br>Vam lliurar el treball divendres i en vam rebre la nota dilluns.</p>
+<p>Rebre la nota és un fet posterior al lliurament. Per narrar els dos fets en ordre, podem coordinar dos verbs en forma personal.</p>
+<p><b>Conseqüència</b><br>La canonada es va trencar i això va provocar la inundació del gimnàs.</p>
+<p>La inundació és el resultat del trencament. El gerundi adjunt no és acceptable per expressar aquesta conseqüència. La revisió amb "i això" manté explícita la relació causal.</p>
+<p>L’<a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">entrada 25 de Declauding</a> descriu un patró anglès en què s’afegeix un comentari al final de la frase amb una forma en <i lang="en">-ing</i>. En traduir "The pipe burst, flooding the gym", cal decidir quina relació hi ha entre els fets. Aquí el segon és una conseqüència del primer.</p><p><b>Simultaneïtat i anterioritat</b><br>Conservem "Vam travessar el pati corrent" perquè "corrent" indica com el vam travessar. També podem dir "Havent acabat l’assaig, vam desar els instruments". En aquest cas, l’assaig ja havia acabat quan vam desar els instruments.</p>
+<p><b>A l’aula</b><br>Dibuixeu una línia del temps per a cada exemple. Després compareu "La canonada es va trencar i el gimnàs es va inundar" amb la versió que inclou "això va provocar". Quina afirma explícitament que un fet és la causa de l’altre?</p>
+<p>Fonts de l’IEC. <a href="https://giec.iec.cat/textgramatica/codi/32.3.2a">GIEC, § 32.3.2a</a>, <a href="https://giec.iec.cat/textgramatica/codi/24.6.2a">GIEC, § 24.6.2a</a>, <a href="https://geiec.iec.cat/text/29.5">GEIEC, § 29.5</a> i <a href="https://publicacions.iec.cat/repository/pdf/00000495/00000088.pdf#page=293">Novetats, § 4.11.3.3 (PDF, pàg. 293)</a>.</p></details>
+<h3 id="calc-4">La conjunció "que" després de "creure"</h3><p>En anglès es pot ometre "that" en aquest exemple. Què passa si fem el mateix en català?</p>
+<p><i lang="en">I think we need more time.</i><br>Crec necessitem més temps.</p>
+<details><summary>Comprova la teva proposta</summary><p><b>Revisió</b><br>Crec que necessitem més temps.</p><p>En aquesta subordinada substantiva, "necessitem" és un verb conjugat. La conjunció "que" és necessària en català, encara que l’anglès pugui ometre "that".</p>
+<p><b>A l’aula</b><br>Reviseu també una circular traduïda de "Rogamos confirmen la asistencia". On falta una conjunció a "Preguem confirmeu l’assistència"?</p>
+<p><a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">Declauding, entrada 55</a> tracta l’omissió de "that" com una qüestió de llegibilitat en anglès. Aquí la diferència és gramatical.</p><p>Fonts de l’IEC. <a href="https://giec.iec.cat/textgramatica/codi/26.4">GIEC, § 26.4</a>, <a href="https://geiec.iec.cat/text/23.2">GEIEC, § 23.2</a> i <a href="https://publicacions.iec.cat/repository/pdf/00000495/00000088.pdf#page=398">Novetats, § 4.21.2.1 (PDF, pàg. 398)</a>.</p></details>
+</section>
+<section id="laboratori"><h2><svg class="ico" aria-hidden="true"><use href="#i-scan-text"/></svg>Laboratori de revisió</h2>
+<p>Enganxa-hi un text i revisa els fragments assenyalats. Selecciona un fragment ressaltat per veure el criteri de revisió. Les regles busquen indicis d’estil, ortografia i sintaxi. Poden passar per alt errors o marcar construccions correctes.</p>
+<label for="draft">Text per revisar</label><textarea rows="7" id="draft">Els Secrets de la Lectura
+Crec necessitem més temps per llegir. La proposta és senzilla: Reservar deu minuts al dia.
+La biblioteca va ampliar l’horari, permetent que hi anéssim a la tarda.
+Dos grups, un repte.</textarea>
+<button id="check"><svg class="ico" aria-hidden="true"><use href="#i-scan-text"/></svg>Analitza el text</button>
+<p id="status" role="status"></p><div id="scope" hidden><label for="category">Mostra </label><select id="category"><option value="all">Tots els indicis</option><option value="ca">Ús del català</option><option value="style">Estil i discurs</option></select></div>
+<div id="result"></div><div id="notes"></div>
+<details><summary>Què pot identificar el laboratori?</summary>
+<p>Busca variants de les expressions del catàleg i estructures com dues frases nominals seguides o dos extrems units per "del ... al ...". No pot saber si aquests extrems tenen una relació lògica ni si una afirmació està ben fonamentada.</p>
+<p>Per detectar majúscules de títol, posa cada encapçalament en una línia pròpia. El laboratori també busca majúscules després dels dos punts, alguns gerundis amb valor de resultat i possibles omissions de "que". Pot confondre noms propis o formes verbals.</p>
+<p>El text es processa al navegador. No s’envia a cap servidor. Els resultats no permeten atribuir l’autoria.</p></details></section>
+
+<section id="aula"><h2><svg class="ico" aria-hidden="true"><use href="#i-graduation-cap"/></svg>A l’aula</h2><h3>Una ressenya a dues veus</h3><ol>
+<li>Escriu una interpretació del final d’un llibre. Cita el passatge que t’ha fet pensar així.</li>
+<li>Conserva l’esborrany. Si feu servir IA a classe, demana-li "Revisa el meu text per a la revista de l’institut". Si treballeu amb les dues versions de la portada, citeu aquest passatge fictici del conte. "La Júlia va amagar la carta sota el coixí. Quan li vaig preguntar si havia arribat el correu, em va dir que no."</li>
+<li>Per parelles, subratlleu què ha canviat. En quina versió es distingeix millor el que diu el llibre del que en pensa qui escriu?</li>
+<li>Tria quins canvis acceptes. Llegeix la versió final a la parella i explica una decisió que has pres.</li></ol>
+<p><strong>Criteri d’avaluació.</strong> L’alumne identifica un canvi concret, explica com afecta la lectura i justifica si el manté d’acord amb el passatge citat.</p></section>
+<section id="fonts"><h2><svg class="ico" aria-hidden="true"><use href="#i-library"/></svg>Fonts i criteris</h2>
+<p>Les fitxes parteixen del <a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">catàleg anglès de Declauding</a>. La numeració correspon a les entrades del catàleg. Els exemples i les activitats en català són propis. Les excepcions depenen del gènere i del destinatari.</p><p>El mètode de comparar versions i comprovar què es perd s’inspira en <a href="https://github.com/oaustegard/claude-skills/tree/main/declauding">Declauding</a>. Una part del seu catàleg prové de <a href="https://github.com/blader/humanizer">Humanizer</a>, que adapta les observacions de la comunitat de la <a href="https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing">Viquipèdia en anglès</a>.</p>
+<p>El laboratori pren com a referent el <a href="https://tools.simonwillison.net/llm-cliche-highlighter">ressaltador de Simon Willison</a>. Les expressions catalanes són una selecció didàctica pròpia. No n’hem mesurat la freqüència en un corpus català.</p>
+<p><a href="https://arxiv.org/abs/2610.29162">Clark, Martin i Mahowald</a> estudien trets sintàctics i lèxics que poden dificultar la comprensió en anglès. Cal estudiar fins a quin punt els resultats es poden aplicar al català.</p></section></main><footer><a href="#inici"><svg class="ico" aria-hidden="true"><use href="#i-arrow-up"/></svg>Torna a l’inici</a><a href="https://lucide.dev/">Icones de Lucide</a></footer><!--ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+-->
+<script>
+const cards=[...document.querySelectorAll('[data-key]')],filter=document.querySelector('#filter'),count=document.querySelector('#count');
+function revealCard(){
+const el=cards.find(c=>'#'+c.id===location.hash);
+if(el){filter.value='';filter.oninput();el.open=true;el.scrollIntoView()}
+}
+addEventListener('hashchange',revealCard);
+addEventListener('load',revealCard);
+const norm=x=>x.toLowerCase().normalize('NFD').replace(/\p{M}/gu,'').replaceAll("’","'");
+filter.oninput=()=>{
+let visible=0;
+for(const el of cards){el.hidden=!norm(el.textContent+' '+el.parentNode.firstChild.textContent).includes(norm(filter.value.trim()));if(!el.hidden)visible++}
+for(const g of document.querySelectorAll('#patrons div'))g.hidden=!g.querySelector('details:not([hidden])');
+count.textContent=!filter.value?'':visible?visible===1?'1 fitxa':visible+' fitxes':'No s’ha trobat cap fitxa. Proveu un altre terme.'
+};
+const $=id=>document.getElementById(id);
+const draft=$('draft'),result=$('result'),statusLine=$('status'),notes=$('notes');
+const hints=[
+'Qui expressa aquesta opinió? Si és teva, prova la primera persona.',
+'Aquest mot valora el fet. En una notícia, separa el fet de la valoració.',
+'Es pot identificar la font? Indica qui ho diu i on ho has llegit.',
+'Comprova si és una resposta a l’encàrrec que ha quedat dins del text.',
+'Què permeten afirmar les dades? Delimita el grup o les condicions.',
+'Prova de treure aquesta expressió. Quina prova sosté la certesa?',
+'Quin indici justifica aquesta inferència? Si falta informació, explicita el dubte.',
+'Prova de conservar només una marca de dubte. Compara el grau de certesa.',
+'Busca el verb que correspon al nom. Per exemple, "avaluar" en lloc de "fer una avaluació".',
+'Prova el verb "ser". Conserva el verb original si expressa una acció.',
+'Comprova si es tracta del mateix referent. Repetir el nom pot evitar una confusió.',
+'Localitza el subjecte i el verb principal. Prova de moure l’incís al principi o al final.',
+'Comença directament amb la informació. Què perds si elimines l’èmfasi?',
+'Si el títol ja orienta el lector, prova de començar amb el contingut.',
+'Quina idea qüestiones? Si ningú la defensa, potser pots sumar les dues idees.',
+'La pregunta deixa temps per pensar? En un informe pots formular directament la resposta.',
+'Què aporta cada terme de la llista? Conserva els que expressen idees diferents.',
+'Hi ha una escala, un ordre o un recorregut? Si només són exemples, prova "com ara".',
+'Quina acció concreta expressa la metàfora? Descriu-la si en tens constància.',
+'Què va canviar exactament? Prova d’anomenar-ho al títol.',
+'Quina relació hi ha entre els dos grups? Si és una consigna, explicita l’acció amb un verb.'
+];
+const extra=[
+['cas0','Majúscules al títol','En un títol, conserva la majúscula inicial i les dels noms propis. Comprova si és el nom d’una publicació periòdica.'],
+['cas1','Majúscula després dels dos punts','Si és una explicació, comença amb minúscula. Mantén la majúscula en noms propis i citacions completes.'],
+['cas2','Possible gerundi de posterioritat o conseqüència','Què passa primer? Si el gerundi expressa un fet posterior, prova "i després". Si expressa una conseqüència, prova "i això va…". Conserva’l si indica com es fa l’acció.'],
+['calc-4','Possible omissió de "que"','Comprova si el segon verb conjugat introdueix una subordinada. Prova d’intercalar "que" després del primer verb.']
+];
+const rules=[
+/(?:es (?:considera|creu|pensa|diu|dona per fet|pressuposa|pot afirmar)|se sol dir|hom (?:creu|considera|diu)) que/,
+/(?:malauradament|afortunadament|lamentablement|sortosament|per desgràcia|per sort|tristament)/,
+/(?:segons (?:els |diversos |molts |alguns )?(?:experts|especialistes|estudis|investigadors|analistes|fonts)|(?:diversos|alguns|molts) (?:estudis|experts|autors|especialistes) (?:apunten|assenyalen|afirmen|suggereixen|indiquen))/,
+/(?:aqu[ií] (?:ho )?(?:tens|teniu|et deixo|us deixo|hi ha la versió)|espero que (?:et|us|t’|això)|si (?:vols|voleu),? (?:també )?(?:puc|et puc|us puc)|com a model (?:de llenguatge|d’intel·ligència artificial))/,
+/(?:demostr(?:a|en|ava|aven|at)|prov(?:a|en|at)|confirm(?:a|en|at)|evidenci(?:a|en)|garanteix(?:en)?|deix(?:a|en) clar) (?:clarament )?que/,
+/(?:evidentment|òbviament|clarament|sens dubte|sense cap (?:mena de )?dubte|indubtablement|inequívocament|és (?:obvi|evident|indiscutible|innegable) que)/,
+/(?:(?:cosa que|fet que|la qual cosa|això) (?:ens )?(?:pot )?(?:fa (?:pensar|suposar)|suggereix|podria indicar|indica|porta a pensar|deixa entreveure) que)/,
+/(?:(?:podria ser que|és possible que|és probable que|sembla que) (?:potser|possiblement|probablement|tal vegada)|(?:potser|possiblement|probablement|tal vegada) (?:\p{L}+ ){0,2}(?:podr(?:ia|ien|íem|íeu|ies)|és possible|sembla que))/,
+/(?:dur a terme|port(?:ar|a|em|en|eu) a terme|duu(?:en)? a terme|realitz(?:ar|a|em|eu|en)|efectu(?:ar|a|em|eu|en)|fer|fem|feu|procedir a) (?:la |el |les |els |un |una |uns |unes |l’)(?:\p{L}+ )?[\p{L}·]+(?:ció|cions|sió|sions|ment|ments|atge|atges|lisi|lisis)/,
+/(?:constitueix(?:en)?|constitueixen|represent(?:a|en)|esdevé|esdevenen|es configura com|actua com a) (?:un|una|uns|unes|el|la|els|les)/,
+/(?:(?:l’|el |la |els |les )?(?:esmenta(?:t|ts|da|des)|cita(?:t|ts|da|des)|susdit(?:a|s|es)?|referi(?:t|ts|da|des)|menciona(?:t|ts|da|des)) [\p{L}·]+)/,
+/(?:després de|abans de|tot i|malgrat|segons|un cop|a banda de) [\p{L}’·-]+/,
+/(?:(?:cal|convé|és (?:important|necessari|interessant|fonamental)|val la pena|s’ha de) (?:destacar|remarcar|recordar|assenyalar|subratllar|tenir en compte|esmentar) que)/,
+/(?:a continuació|tot seguit|en aquest(?:a)? (?:apartat|article|text|capítol|secció)|en les línies següents) (?:us |et |es )?(?:explicar|veur|analitzar|descriur|presentar|abordar|explorar|tractar|parlar|exposar|mostrar)\p{L}+/,
+/(?:no (?:és|són|som|era|es tracta|consisteix|es limita) (?:només|solament|tan sols|simplement)|no només [^.!?\n,]{1,65},? sinó|no és [^.!?\n,]{1,45}, sinó)/,
+/(?:(?:el|la|els|les|un|una) [\p{L}·-]+|i (?:ara|això)|per què|com|què (?:passa|cal fer))\?(?= \p{Lu})/u,
+/[\p{L}·-]+, [\p{L}·-]+ (?:i|o) [\p{L}·-]+/,
+/(?:des (?:de |del |dels |d’)|de |del |dels |d’)(?:[\p{L}\d’·-]+ ){1,5}(?:fins )?(?:a (?:la |les |l’)?|al |als )[\p{L}\d’·-]+/,
+/(?:el|la|un|una) (?:motor|cor|pilar|clau|pedra angular|eix vertebrador|catalitzador|pont|ànima|brúixola|palanca) (?:de|del|dels|per a|d’\p{L}+)/,
+/(?:ho (?:va|van|ha|han) (?:canviar|canviat|transformar|transformat) tot|(?:canviarà|canvia|revolucionarà) (?:tot|el món)|(?:un|el) abans i un després|(?:la|el) [\p{L}·]+ que (?:va|ha) (?:revolucionar|revolucionat|transformar|transformat))/,
+/(?:un|una|dos|dues|tres|quatre|cinc|sis|set|vuit|nou|deu|cent|mil|molts|moltes|cap|\d+) [\p{L}·-]+(?: [\p{L}·-]+)?, (?:un|una|dos|dues|tres|quatre|cinc|sis|set|vuit|nou|deu|cent|mil|molts|moltes|cap|\d+) [\p{L}·-]+(?: [\p{L}·-]+)?(?=[.!?…\n;:]|$)/
+];
+
+function analyse(raw){
+const s=raw.replaceAll("'","’").replace(/\r/g,' ');
+const hits=[], seen=new Set();
+function add(id,start,len){
+const key=id+':'+start;
+if(seen.has(key))return;
+seen.add(key);hits.push({id,start,end:start+len});
+}
+function scan(id,rx,ok=()=>true){
+for(const m of s.matchAll(rx))if(ok(m))add(id,m.index,m[0].length);
+}
+const order=/(?<!\p{L})(?:gener|febrer|març|abril|maig|juny|juliol|agost|setembre|octubre|novembre|desembre|dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|primer|primera|inici|principi|matí|migdia|nord|sud|menor|major|petit|bressol|zero|final|darrer|darrera|últim|última)(?!\p{L})|\d/iu;
+rules.forEach((rule,index)=>{
+const id=index+1;
+const rx=new RegExp('(?<![\\p{L}\\d])(?:'+rule.source.replaceAll(' ','[ \\t]+')+')(?![\\p{L}\\d])','giu');
+scan(id,rx,m=>{
+if(id===12)return false;
+if(id===18)return !order.test(m[0])&&!/^(?:de |del |dels |d’)(?:dur |tenir |ser |dir |fer |parlar |donar )|\b(?:al|a) (?:terme|classe|l’institut|l’escola|casa|l’aula)$/iu.test(m[0])&&!/^(?:de |del |dels |d’)(?:la |les |l’)?(?:anar|tornar|venir|caminar|sortir|portar|visitar|fer|participar|treballar|prendre|parlar|donar)(?!\p{L})/iu.test(m[0]);
+if(id===16)return /\?\s+\p{Lu}/u.test(s.slice(m.index,m.index+m[0].length+5));
+return true;
+});
+});
+scan(12,/(?<=\p{L}),[ \t]+[^,.;!?\n]{10,230},[ \t]+[\p{L}’]+/gu,m=>m[0].trim().split(/\s+/).length>=9);
+for(const c of cards){
+const id=Number(c.id.slice(6));
+if(id===12||id===18)continue;
+const escaped=c.dataset.key.replace(/[.*+?^\x24{}()|[\]\\]/g,'\\$&').replaceAll(' ','[ \\t]+');
+scan(id,new RegExp('(?<!\\p{L})'+escaped+'(?!\\p{L})','giu'),m=>!hits.some(h=>h.id===id&&h.start<=m.index&&h.end>m.index));
+}
+for(const m of s.matchAll(/^[ \t#]*([^\n]{3,110})$/gm)){
+const line=m[1].trim();
+if(/[.!:;]$/.test(line)||line.includes('://'))continue;
+const words=line.match(/[\p{L}·’]+/gu)||[];
+const caps=words.slice(1).filter(w=>/^\p{Lu}\p{Ll}/u.test(w));
+if((caps.length>=2||caps.length===1&&words.length===2&&/^(?:Guia|Manual|Projecte|Activitats|Educació|Aprenentatge|Lectura|Avaluació|Recursos|Treball|Competències|Metodologia) /u.test(line))&&words.length<=16&&!/^(?:Institut|Universitat|Escola|Generalitat|Ajuntament|Sant|Santa|Maria|Joan|Pere|Josep) /u.test(line))
+add(22,m.index+m[0].indexOf(line),line.length);
+}
+scan(23,/:[ \t]+\p{Lu}[\p{Ll}·’]+/gu,m=>{
+const before=s.slice(Math.max(0,m.index-70),m.index);
+const word=m[0].slice(1).trim();
+if(/(?:certifico|exposo|sol·licito|disposo|manifesten|declaro|faig constar|va dir|digué|pregunta|respon|nom|cognoms|ciutat|localitat|autor|autora|lloc)\s*$/iu.test(before))return false;
+if(/^(?:Barcelona|Girona|Tarragona|Lleida|Catalunya|València|Mallorca|Andorra|Madrid|Europa|Maria|Anna|Júlia|Aina|Núria|Pere|Joan|Marc|Pau|Laia|Ramon|França|Institut|Universitat|Escola|Ajuntament|Generalitat|Sant|Santa)$/u.test(word))return false;
+return !/^\s*(?:,| i \p{Lu}| \p{Lu})/u.test(s.slice(m.index+m[0].length));
+});
+scan(24,/(?<!\p{L})(?:[\p{L}·]{2,}(?:ant|int|ent))(?:-(?:se|ne|hi|lo|la|les|los)|’[nls])?(?!\p{L})/giu,m=>{
+const left=s.slice(Math.max(0,m.index-150),m.index).split(/[.!?;\n]/).pop();
+const right=s.slice(m.index+m[0].length,m.index+m[0].length+90).split(/[.!?;\n]/)[0];
+if(!left.trim()||/^(?:durant|abans|infant|gran|davant|estudiant|docent|present|absent|següent|evident|diferent|important|mentre|finalment|constant|excel·lent|tant|bastant|sovint|malgrat|interessant|pendent|ambient|moment|talent|accident|resultant|conseqüent|recent|urgent|solament|.*ment)$/iu.test(m[0]))return false;
+const consequence=/^(?:provoc|caus|gener|ocasion|origin|comport|permet|imped|oblig|afavor|facilit|contribu|aconsegu|deix|don|result|deriv|desencaden|augment|redu|millor|produ|destac|mostr|reflect|port|convert|fent|creant|arrib|obten|rebent|guany|perdent|acabant|morint|trencant|sent|essent)/iu.test(m[0]);
+return (consequence&&/[,;]\s*$|(?:tot) +$/iu.test(left))||/(?:després|més tard|endemà|posteriorment|finalment|al cap de|dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|així)(?!\p{L})/iu.test(right)&&!/^(?:anava|estava|està|continua|va seguir) $/i.test(left)||/^(?:provocant|causant|ocasionant|desencadenant|obligant|generant)$/iu.test(m[0])&&left.split(/\s+/).length>3&&!/(?:està|estan|estava|continua|segueix) +$/iu.test(left);
+});
+scan(25,/(?<!\p{L})(?:crec|creiem|penso|pensem|considero|considerem|suposo|suposem|sembla|espero|esperem|diu|diuen|afirma|afirmem|recordeu|preguem|demanem|volem|suggereix|sabem|entenc|entenen|confio|opino|opinem|indica|vull|sé|assegura|sospito|recomanem|agrairem|demano|confirma|mostra|demostra) +(?:(?:el|la|els|les|en|aquest|aquesta|aquests|aquestes) +[\p{L}·’]+ +|l’[\p{L}·]+ +|(?:jo|tu|ell|ella|nosaltres|vosaltres|ells|elles|això|tothom|avui|demà) +)?(?:no +)?(?:hi +|ens +|us +|es +|ho +|s’)?(?:és|són|som|serà|seran|era|eren|sigui|siguin|sigueu|està|estan|estem|estigui|cal|caldria|caldrà|falta|falten|tinc|tenim|té|tenen|ha|han|hem|heu|has|hagi|havia|hauríem|hauria|pot|puc|poden|podem|podria|podríem|va|van|vam|farà|fa|fan|fas|funciona|vindrà|vindran|val|plourà|plou|vol|vols|vull|sap|agrada|convé|necessita|necessiten|necessito|necessites|funcionarà|millorarà|podreu|podran|anirà|arribarà|vindrà|seria|anem|tindrem|[\p{L}·]{3,}(?:em|eu|im|iu|essin|aran|irem|arà|in))(?!\p{L})/giu,m=>!/\bque\b/iu.test(m[0]));
+return hits.sort((a,b)=>a.start-b.start||a.id-b.id);
+}
+
+function clearReview(){
+result.replaceChildren();notes.replaceChildren();statusLine.textContent='';$('scope').hidden=true;
+}
+draft.oninput=clearReview;
+function render(s,hits){
+const list=hits.filter(h=>$('category').value==='all'||(h.id>21?'ca':'style')===$('category').value);
+result.replaceChildren();notes.replaceChildren();
+statusLine.textContent=!list.length?(hits.length?'Cap indici en aquest grup.':'Cap indici amb les regles actuals. Revisa igualment el sentit del text.'):list.length===1?'1 indici per revisar':list.length+' indicis per revisar';
+if(!list.length)return;
+let pos=0;
+for(const [i,h] of list.entries()){
+const [ref,name,hint]=extra[h.id-22]||['fitxa-'+h.id,$('fitxa-'+h.id).querySelector('summary').firstChild.textContent.trim(),hints[h.id-1]];
+const n=i+1;
+const fragment=s.slice(h.start,h.end);
+const box=document.createElement('details'),head=document.createElement('summary'),label=document.createElement('strong');
+box.id='nota-'+n;label.textContent=n+'. '+name;
+head.append(label,document.createElement('br'),fragment);box.append(head);
+const p=document.createElement('p');p.textContent=hint;
+const a=document.createElement('a');a.textContent='Consulta la fitxa';a.href='#'+ref;
+a.onclick=()=>{
+if(h.id>21){let el=$(ref).nextElementSibling;while(el&&el.tagName!=='DETAILS')el=el.nextElementSibling;if(el)el.open=true}
+else{filter.value='';filter.oninput();$(ref).open=true;}
+};
+box.append(p,a);notes.append(box);
+if(h.start>pos)result.append(s.slice(pos,h.start));
+const link=document.createElement('a');link.href='#nota-'+n;link.className=h.id>21?'ca':'style';
+link.setAttribute('aria-label',n+'. '+name+' '+fragment);
+link.title=name;link.append(s.slice(Math.max(pos,h.start),h.end));
+const sup=document.createElement('sup');sup.textContent=n;link.append(sup);
+link.onclick=()=>{box.open=true;head.focus({preventScroll:true})};
+result.append(link);pos=Math.max(pos,h.end);
+}
+result.append(s.slice(pos));notes.firstChild.open=true;
+}
+$('check').onclick=()=>{
+clearReview();
+const s=draft.value.normalize('NFC');
+if(!s.trim()){statusLine.textContent='Escriu un fragment per revisar.';draft.focus();return}
+const hits=analyse(s);
+$('category').value='all';$('scope').hidden=!hits.length;
+$('category').onchange=()=>render(s,hits);render(s,hits);
+};
+</script></html>
