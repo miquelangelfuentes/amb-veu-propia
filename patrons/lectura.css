@@ -201,3 +201,21 @@ body{width:min(91%,1190px)}
 .caRefs>summary{color:var(--weak)}
 @media(max-width:1060px){#caTopics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:620px){#caTopics{grid-template-columns:1fr;gap:12px}.caCase>summary{font-size:17px}}
+
+/* La veu en granat, l’anàlisi en tinta blava, els gèneres en terracota i la llengua en verd. */
+[data-tone="veu"]{--accent:#802338}
+[data-tone="analisi"]{--accent:#32476a}
+[data-tone="text"]{--accent:#91451f}
+[data-tone="llengua"],#catala{--accent:#10635c}
+.topic{--tint:#faf8f5;border:1px solid #e6dfd8;border-radius:12px}
+.topic>.ico{color:white;background:var(--accent);border-radius:10px;width:40px;height:40px;padding:8px;box-sizing:border-box}
+.topic .total{color:var(--accent)}
+.topic:hover,.topic:focus-visible{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+#catala .topic{--tint:#f5f8f6;border-color:#dbe5e1}
+#catala .topic:is(:hover,:focus-visible){border-color:var(--accent)}
+#patrons .family h3,#patrons .family .entry>.ico{color:var(--accent)}
+#catala h2 .ico,#caBack,.caCase[open]>summary,#catala .find .ico{color:var(--accent)}
+@media(max-width:620px){
+ .topic{grid-template-columns:32px 1fr auto}
+ .topic>.ico{width:32px;height:32px;padding:6px;border-radius:8px}
+}
