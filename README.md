@@ -1,6 +1,6 @@
 # Amb veu pròpia
 
-Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 66 pàgines de patrons i quatre casos específics del català.
+Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 66 pàgines de patrons i cinc casos específics del català.
 
 ## Ús
 
@@ -20,7 +20,7 @@ Fotografia de [Jay Turner](https://unsplash.com/@t6adventures) a [Unsplash](http
 
 ## Catàleg
 
-Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oaustegard/claude-skills/blob/61efc049d08ee2c2f6d7492a7f39ac0019f81006/declauding/references/register.md). Cinc ampliacions adapten qüestions de veu, atribució, abast, nominalització i ritme al treball escolar. El laboratori cobreix 21 patrons i quatre casos de català. La resta requereix lectura manual.
+Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oaustegard/claude-skills/blob/61efc049d08ee2c2f6d7492a7f39ac0019f81006/declauding/references/register.md). Cinc ampliacions adapten qüestions de veu, atribució, abast, nominalització i ritme al treball escolar. El laboratori cobreix 21 patrons i cinc casos de català. La resta requereix lectura manual.
 
 ### Com es presenta una idea
 
@@ -37,7 +37,7 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Objecció inventada](patrons/objeccio-inventada.html)
 - [Final sentenciós](patrons/final-sentencios.html)
 
-### Veu, autoria i ritme
+### Veu i estil
 
 - [Veu de l’autor](patrons/veu-de-lautor.html)
 - [Autoavaluació sense criteris](patrons/autoavaluacio-sense-criteris.html)
