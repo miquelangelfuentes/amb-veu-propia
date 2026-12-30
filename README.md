@@ -193,3 +193,9 @@ Executeu `node tests/series.cjs` a l’arrel del projecte. Es comproven els exem
 [Correspondència dels 128 punts de Claude-isms amb el catàleg](correspondencies.md)
 
 Executeu també `node tests/claudismes.cjs` per comprovar les adaptacions i les exclusions.
+
+## Llicències
+
+[Codi: GNU GPL v3](https://www.gnu.org/licenses/gpl-3.0.html) | [Contingut adaptat: CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ca) | [Codi obert](https://github.com/miquelangelfuentes/amb-veu-propia)
+
+Consulteu l’[abast de les llicències i els crèdits de tercers](LICENSE-SCOPE.md).
