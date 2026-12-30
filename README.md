@@ -113,7 +113,7 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Restes del procés de preparació](patrons/restes-del-proces-de-preparacio.html)
 
 
-## Divulgació i biografies
+### Divulgació i biografies
 
 - [Relacions imprecises](patrons/relacions-imprecises.html)
 - [Conclusions genèriques sobre el futur](patrons/conclusions-de-futur.html)
@@ -123,6 +123,13 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Elogis a l’apartat de premis](patrons/premis-i-reconeixements.html)
 - [Títols que comencen amb "Quan..."](patrons/titols-amb-quan.html)
 
+
+### Seqüències i relació amb el lector
+
+- [Preguntes retòriques seguides](patrons/preguntes-retoriques-seguides.html)
+- [Inicis de frase repetits](patrons/inicis-de-frase-repetits.html)
+- [Cadenes de negacions](patrons/cadenes-de-negacions.html)
+- [Coneixements que es pressuposen](patrons/coneixements-que-es-pressuposen.html)
 
 ## Proves de les seqüències
 
