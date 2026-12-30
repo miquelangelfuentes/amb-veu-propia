@@ -9,7 +9,7 @@ Apliqueu aquesta pauta si us demanen revisar un text en català, comparar dues v
 
 ## Criteri de revisió
 
-Compteu per separat els avisos i els fragments. Feu un sol avís per cada patró, encara que aparegui en frases diferents. Agrupeu-hi els fragments i indiqueu quina funció té cadascun. Si dos criteris assenyalen la mateixa construcció, expliqueu-los junts i compteu el fragment una sola vegada. Respecteu els usos justificats.
+Compteu per separat els avisos i els fragments. Feu un sol avís quan el mateix patró demani el mateix canvi en frases diferents. Agrupeu-hi els fragments i indiqueu quina funció té cadascun. Si dos criteris assenyalen la mateixa construcció, expliqueu-los junts i compteu el fragment una sola vegada. Respecteu els usos justificats.
 
 - A "Preu: El preu és de quatre euros", proposeu "Preu: quatre euros". Una sola revisió resol la repetició i la majúscula. Apliqueu el mateix criteri si les majúscules d’un títol afecten també el mot que segueix els dos punts.
 - Agrupeu els gerundis sota "Sintaxi i cohesió / Usos del gerundi". A "Els grups participant en el curs rebran una gravadora" i "Van emetre el programa, demostrant la seva autonomia", indiqueu un avís en dos fragments. Proposeu "que participen" per delimitar el grup i "En emetre el programa van demostrar la seva autonomia" per mantenir la valoració. Distingiu també el contingut d’un escrit del resultat d’una acció. A "incloent-hi", si el dubte és el pronom, reviseu-lo com a pronom.
@@ -27,6 +27,32 @@ Compteu per separat els avisos i els fragments. Feu un sol avís per cada patró
 - Distingiu el gerundi de manera o simultaneïtat del que expressa posterioritat o conseqüència. Examineu si coordina fets independents, restringeix un nom o presenta el contingut d’un escrit. Comproveu el verb i el context abans de substituir-lo.
 - Comproveu el pronom "en" amb quantitats i el referent de "hi" a "incloent-hi". Distingiu la possessió de "la seva pròpia veu" de l’èmfasi de "la mateixa autora".
 - Reviseu la preposició del relatiu, el subjuntiu amb "perquè" final i la conjunció "que" en les subordinades substantives declaratives. Si hi ha un dubte normatiu que la guia no resol, expliciteu-lo. Eviteu atribuir a l’IEC comprovacions que no hàgiu fet.
+
+## Com evitar falsos positius
+
+Abans de donar un avís, llegiu el fragment amb les frases del voltant. Identifiqueu què fa la construcció en aquest text i què es perdria si la canviéssiu. Si compleix una funció clara, conserveu-la i excloeu-la del recompte d’avisos. Si us falta context per decidir, expliqueu quina dada us falta. No presenteu el dubte com un error.
+
+**Relacions entre idees**
+
+- **Rangs.** Comproveu si "de" i "a" introdueixen dos extrems. A "aplica el criteri de l’IEC a les subordinades", el primer complement precisa de qui és el criteri i el segon indica on s’aplica. Tampoc hi ha un rang a "una ratlla de color al marge". Conserveu els trajectes reals, com el de l’aigua dins la planta, i les transicions entre pantalles o estats. Si dos exemples inconnexos es presenten com els límits de tot un àmbit, demaneu quin criteri els ordena.
+- **Enumeracions.** Identifiqueu què es compta. Tres cognoms poden identificar tres autors. "Al mòbil, obriu i tanqueu les instruccions" conté dues accions. Comproveu si cada terme aporta informació abans de proposar que se’n suprimeixi cap.
+- **Contrastos i imatges.** "Destaca més que" pot comparar la visibilitat de dos controls. "El pont d’un vaixell" té sentit literal. Reviseu una oposició si presenta com a incompatibles dues opcions compatibles, o una metàfora si ocupa el lloc d’una explicació necessària.
+- **Abast de les conclusions.** Identifiqueu qui confirma el fet i amb quines dades. Distingiu una confirmació administrativa d’una generalització a partir d’una mostra. Llegiu les negacions dins de l’oració que modifiquen. "No garanteixen que" limita una conclusió. A "les propostes que ningú no havia defensat", la relativa delimita el conjunt.
+
+**Funció de les paraules**
+
+- **Verbs i noms.** Si una icona representa una acció, substituir "representa" per "és" altera el significat. Distingiu també "una prova que permet decidir" de "això prova que". A "l’espera dura deu minuts", "espera" és un nom. Demaneu la conjunció "que" quan el verb "esperar" introdueix una subordinada declarativa amb verb conjugat.
+- **Relatius.** Proveu de recuperar el nom omès després de l’article. "Sumem els llibres nous als que ja teníem" admet "als llibres que ja teníem". En canvi, a "les escoles amb les que col·laborem", l’antecedent és explícit. En registre formal proposeu "les escoles amb què col·laborem".
+- **Referents.** Abans de marcar un canvi de sinònim, comproveu si dos noms designen el mateix objecte. "Citada textualment" descriu com s’ha reproduït una intervenció. No hi ha cap canvi de nom.
+
+**Gènere i destinatari**
+
+- **Majúscules.** Separeu els crèdits i les referències dels títols d’obres. Mantingueu els noms propis encara que n’hi hagi diversos a la mateixa línia.
+- **Preguntes i instruccions.** Si la frase següent demana a l’alumnat que seleccioni una opció o observi una imatge, la resposta continua oberta. Si l’autor respon tot seguit, valoreu si la pausa ajuda a seguir l’explicació.
+- **Fletxes.** En una ruta de menú, conserveu els noms exactes de les opcions i l’ordre dels passos. En prosa, expliciteu la relació entre les accions si la fletxa deixa dubtes.
+- **Citacions i exemples.** Distingiu l’ús d’una expressió del comentari sobre aquesta expressió. Conserveu "per a que" si és la forma que una fitxa ensenya a corregir. En una instrucció de finalitat, proposeu "perquè" o "per tal que" amb subjuntiu. Les cometes soles no justifiquen l’ús.
+
+Abans de lliurar la revisió, torneu a llegir cada avís. Agrupeu les repeticions que demanen el mateix canvi. Si dues variants exigeixen decisions diferents, expliqueu-les per separat. En un text mixt, citeu només els fragments afectats. Si tot té una funció justificada, indiqueu que no cal fer cap canvi.
 
 ## Resposta
 Escriviu en català i adreceu-vos al docent en segona persona del plural. Respecteu el tractament del text revisat. Citeu el fragment exacte que voleu canviar. Expliqueu per què proposeu la nova redacció. Indiqueu què val la pena conservar. Si no cal canviar res, expliqueu-ho breument. Doneu una versió íntegra si us la demanen.
@@ -2172,3 +2198,282 @@ Referències normatives de la fitxa. GIEC, § 29.3.3c, GIEC, § 29.3.1
 [GIEC, § 29.3.3c](<https://giec.iec.cat/textgramatica/codi/29.3.3c>)
 
 [GIEC, § 29.3.1](<https://giec.iec.cat/textgramatica/codi/29.3.1>)
+
+## Proves de falsos positius
+
+Aquests 20 casos corresponen als textos 53 a 72 del quadern. Feu-los servir per comprovar el criteri quan hi hagi dubtes. Els exemples són material de consulta. No els afegiu a les revisions d’altres textos.
+
+Cada bloc distingeix els fragments que convé conservar dels que cal examinar. Un avís d’estil demana valorar el context. No implica necessàriament una incorrecció gramatical.
+
+**53. El recorregut de l’aigua**
+
+Conserveu aquests usos.
+
+- La tija transporta l’aigua de les arrels a les fulles.
+- En passar de la tauleta a l’ordinador, comproveu si el dibuix es veu sencer.
+- L’aigua passa de l’estat gasós al líquid en refredar-se.
+
+Reviseu aquest fragment.
+
+> La revista tracta tota mena de temes, de la botànica a la dansa.
+
+El recorregut, el canvi de dispositiu i el canvi d’estat tenen un origen i una destinació. La botànica i la dansa no delimiten cap escala. Si només coneixeu aquests dos temes, enumereu-los.
+
+**54. La posició dels elements**
+
+Conserveu aquests usos.
+
+- Alineeu els camps del formulari a l’esquerra.
+- Una ratlla de color al marge pot semblar un codi.
+- La mida de la imatge s’ajusta al marc.
+- Els controls principals ocupen el mateix lloc a totes les activitats.
+
+Reviseu aquest fragment.
+
+> El programa cobreix tots els àmbits, del dibuix al civisme.
+
+El marge i l’esquerra indiquen una posició. El verb "ajustar-se" demana la preposició "a". En canvi, el dibuix i el civisme són dos exemples que no justifiquen l’abast anunciat.
+
+**55. Les fonts de la guia**
+
+Conserveu aquests usos.
+
+- Les fitxes de català remeten a les gramàtiques de l’IEC.
+- L’entrada explica l’ús de majúscules als mots principals dels encapçalaments.
+- Els criteris de detecció són adaptacions al català.
+
+Reviseu aquest fragment.
+
+> El dossier tracta qualsevol qüestió, de la puntuació al reciclatge.
+
+Comproveu de quin verb o nom depèn cada complement. Les preposicions de les primeres frases no introdueixen extrems.
+
+**56. La fitxa de la fotografia**
+
+Conserveu aquests usos.
+
+- Fotografia de Jay Turner a Unsplash (llicència)
+- Punts 43 a 75 (Simon Willison)
+- La imatge mostra els quaderns oberts.
+
+Reviseu aquest fragment.
+
+> Guia de Fotografia per a Famílies
+
+Conserveu els noms propis dels crèdits. Al títol del manual, escriviu "Guia de fotografia per a famílies".
+
+**57. Les signatures i els passos**
+
+Conserveu aquests usos.
+
+- Clark, Martin i Mahowald van comparar textos en anglès.
+- Al mòbil, obriu i tanqueu les instruccions.
+- La prova continua, fins i tot si canvieu de pantalla.
+
+Reviseu aquest fragment.
+
+> Volem una explicació clara, entenedora i comprensible.
+
+Els cognoms identifiquen persones diferents. "Obriu i tanqueu" són dues accions i "fins i tot" és una locució. Reviseu si els tres adjectius finals aporten matisos diferents.
+
+**58. Com llegir el gràfic**
+
+Conserveu aquests usos.
+
+- En un gràfic de barres, la llargada representa una quantitat.
+- Els mapes representen el territori a una mida reduïda.
+- Cada icona representa una sola acció.
+
+Reviseu aquest fragment.
+
+> El vestíbul constitueix un espai de trobada per a les famílies.
+
+Una figura representa una cosa diferent d’ella mateixa. Al final podeu dir "El vestíbul és un espai de trobada per a les famílies".
+
+**59. L’espera i l’acord**
+
+Conserveu aquests usos.
+
+- La compra i l’espera són alternatives identificables que afecten la decisió.
+- L’espera dura deu minuts.
+
+Reviseu aquest fragment.
+
+> La coordinadora espera presenteu la proposta avui.
+
+A les dues primeres frases, "espera" és un nom. A la darrera és un verb i cal escriure "espera que presenteu".
+
+**60. El recompte de llibres**
+
+Conserveu aquests usos.
+
+- Cada dia sumem els llibres nous als que ja teníem.
+- Veure com s’actualitza el total permet distingir els llibres nous dels que ja s’havien comptat.
+- La xifra és diferent de la que esperàvem.
+
+Reviseu aquest fragment.
+
+> Aquestes són les escoles amb les que col·laborem.
+
+Podeu recuperar el nom omès a "als llibres que ja teníem". A la darrera frase, l’antecedent és explícit. Escriviu "les escoles amb què col·laborem".
+
+**61. Preguntes de l’activitat**
+
+Conserveu aquests usos.
+
+- Quin material pesa entre 9,4 i 9,8 grams? Selecciona’l.
+- Quin astre se situa entre els altres dos durant un eclipsi solar? Fixa’t en la imatge.
+
+Reviseu aquest fragment.
+
+> El problema? La falta de temps.
+
+Les consignes deixen que l’alumnat trobi la resposta. A la darrera frase, qui escriu es respon. Si la pausa no té cap funció, podeu escriure "Falta temps".
+
+**62. Els límits d’una conclusió**
+
+Conserveu aquests usos.
+
+- El centre confirma que cal la signatura de les famílies.
+- Els préstecs tampoc garanteixen que s’hagin llegit els llibres.
+- Afegiu una prova que permeti decidir si funciona.
+
+Reviseu aquest fragment.
+
+> Les quatre respostes demostren que l’institut vol canviar el menú.
+
+Una confirmació administrativa i una reserva sobre les dades tenen un abast delimitat. Aquí "prova" és un nom. Quatre respostes soles no permeten atribuir una preferència a tot el centre.
+
+**63. Les indicacions de la pantalla**
+
+Conserveu aquests usos.
+
+- La xifra dels minuts destaca més que els noms dels astres.
+- El botó blau es veu més que el gris.
+
+Reviseu aquest fragment.
+
+> Cal fomentar la reflexió en lloc de la repetició.
+
+Comparar la visibilitat de dos elements té una funció precisa. En la consigna final, comproveu si reflexionar i repetir s’exclouen realment.
+
+**64. Un recorregut pels menús**
+
+Conserveu aquests usos.
+
+- Obriu el menú i seguiu aquesta ruta.
+- Configuració → Permisos → Càmera
+- Activeu l’accés només si voleu fer una fotografia.
+
+Reviseu aquest fragment.
+
+> Enquesta → propostes → votació
+
+La ruta reprodueix les opcions que cal obrir. A la darrera línia, indiqueu qui recull les propostes i com es decideix què es vota.
+
+**65. Una hipòtesi de debat**
+
+Conserveu aquests usos.
+
+- Reviseu les alternatives que ningú no ha plantejat.
+- El grup va rebutjar una proposta que ningú no havia defensat.
+
+Reviseu aquest fragment.
+
+> Ningú no ha demanat obrir la biblioteca al migdia.
+
+Les relatives delimiten les propostes que s’estan discutint. A la darrera afirmació cal precisar a quin registre o període es refereix "ningú".
+
+**66. La citació i el fitxer**
+
+Conserveu aquests usos.
+
+- Respecteu els noms propis i l’inici d’una intervenció completa citada textualment.
+- La citació i el text original coincideixen.
+
+Reviseu aquest fragment.
+
+> Obriu la carpeta. Copieu els arxius al directori. Tanqueu el contenidor.
+
+"Citada textualment" descriu com s’ha reproduït la intervenció. Si els tres noms de la instrucció designen la mateixa carpeta, mantingueu un sol terme.
+
+**67. La línia de temps**
+
+Conserveu aquests usos.
+
+- En passar de les instruccions al plànol, l’alumnat pot oblidar on havia de girar.
+- Una distribució estable facilita el pas d’una fitxa a la següent.
+- La llegenda de color es manté al llarg de la ruta.
+- El calendari va de gener a juny.
+
+No cal cap avís.
+
+Aquest text no necessita cap avís. Els canvis de pantalla indiquen un recorregut i els mesos delimiten un interval real.
+
+**68. Exemples citats en una guia**
+
+Conserveu aquests usos.
+
+- La forma "per a que" amb aquest sentit és un calc.
+- A "Horari: L’horari és de nou a onze", l’etiqueta es repeteix.
+- L’expressió "val la pena assenyalar que" retarda la dada.
+
+Reviseu aquest fragment.
+
+> Obrim la sala per a que les famílies hi puguin entrar.
+
+Les cometes identifiquen formes que el text comenta. En l’avís de la sala, escriviu "perquè les famílies hi puguin entrar".
+
+**69. Dos complements en una frase**
+
+Conserveu aquests usos.
+
+- La fitxa aplica el criteri de l’IEC a les subordinades substantives.
+- El text atribueix tot l’èxit del menjador a la tria del menú.
+- Observeu una gota d’aigua de l’estany al microscopi.
+
+Reviseu aquest fragment.
+
+> La mostra aplega de tot, de la cuina a la geometria.
+
+Aplicar un criteri a un cas i atribuir un resultat a una causa són construccions verbals. El microscopi és l’instrument. A la darrera frase, els dos temes no són extrems d’una escala.
+
+**70. Accions que es poden triar**
+
+Conserveu aquests usos.
+
+- Cal saber si es demana marcar, escriure o justificar.
+- Una fletxa pot indicar temps, transformació o causalitat.
+- Si dues lectures comporten canvis de sentit, indiqueu-les i demaneu aclariment.
+
+Reviseu aquest fragment.
+
+> El missatge ha de ser curt, breu i concís.
+
+Les alternatives de la consigna i els sentits de la fletxa són diferents. A la frase final, valoreu si un sol adjectiu ja expressa el que demaneu.
+
+**71. El pont del vaixell**
+
+Conserveu aquests usos.
+
+- El taller disposa d’un simulador que reprodueix el pont d’un vaixell.
+- La tripulació hi practica les maniobres d’entrada a port.
+
+Reviseu aquest fragment.
+
+> La biblioteca és el cor del barri.
+
+El pont és una part del vaixell. La imatge del cor pot tenir sentit si expliqueu quines activitats reuneixen el veïnat.
+
+**72. Les etiquetes del plànol**
+
+Conserveu aquests usos.
+
+- Poseu les etiquetes al costat del que identifiquen.
+- El símbol de la porta és diferent del que havíem dibuixat.
+
+Reviseu aquest fragment.
+
+> Aquesta és la sala en la que farem la reunió.
+
+A les dues primeres frases es pot recuperar el referent omès. Amb "la sala" com a antecedent explícit, escriviu "la sala en què farem la reunió".
