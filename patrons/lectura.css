@@ -278,3 +278,34 @@ body{width:min(91%,1190px)}
 .story .exampleTitle+.compare,.caBody .exampleTitle+.compare{break-inside:avoid}
 .exampleTitle{break-after:avoid}
 .caBody .exampleTitle:first-child{margin-top:8px}
+
+/* Targetes de les fitxes */
+#patrons .family:not([hidden]),#catala .caGroup:not([hidden]){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+#patrons .family h3,#catala .caGroup h3{grid-column:1/-1;margin:14px 0 2px}
+#patrons .entry:not([hidden]),#catala .caCase{border:1px solid color-mix(in srgb,var(--accent) 21%,white);border-radius:12px;background:white;min-width:0;margin:0}
+#patrons .entry:not([hidden]){display:grid;grid-template-columns:38px minmax(0,1fr) 18px;gap:14px;align-items:start;padding:19px;text-decoration:none}
+#patrons .entry>span,.topic b,.topic .desc,#catala .caCase>summary{min-width:0;overflow-wrap:anywhere}
+#patrons .entry b{font-size:18px;line-height:1.28;display:block;margin:0}
+#patrons .entry small{margin-top:7px}
+#patrons .entry>.ico:last-child{width:18px;height:18px;align-self:center}
+#patrons .entry>.motif,#catala .caCase>summary>.motif{width:38px;height:38px;flex:none;color:var(--accent);padding:8px;box-sizing:border-box;border-radius:10px;margin:0;background:color-mix(in srgb,var(--accent) 9%,white);stroke-width:1.85}
+#catala .caCase>summary{gap:14px;padding:17px 42px 17px 18px;border-radius:11px;line-height:1.35;height:100%;box-sizing:border-box}
+#catala .caCase>summary:after{top:50%;right:19px;margin-top:-5px}
+#catala .caCase[open]{grid-column:1/-1;border-color:var(--accent)}
+#catala .caCase[open]>summary{height:auto;border-radius:11px 11px 0 0}
+#catala .caBody{padding:0 20px 15px}
+#patrons .entry:is(:hover,:focus-visible),#catala .caCase:has(>summary:is(:hover,:focus-visible)){border-color:var(--accent);background:color-mix(in srgb,var(--accent) 4%,white)}
+#patrons .find input,#catala .find input{background:transparent;min-width:0;box-sizing:border-box}
+.topic{grid-template-columns:40px minmax(0,1fr)}
+@media(max-width:740px){
+ #patrons .family:not([hidden]),#catala .caGroup:not([hidden]){grid-template-columns:minmax(0,1fr);gap:10px}
+ #patrons .entry:not([hidden]){padding:15px 12px;gap:10px;grid-template-columns:34px minmax(0,1fr) 16px}
+ #patrons .entry>.motif,#catala .caCase>summary>.motif{width:34px;height:34px;padding:7px}
+ #catala .caCase>summary{padding:14px 36px 14px 12px;gap:10px}
+ #catala .caBody{padding:0 12px 12px}
+ .topic{grid-template-columns:32px minmax(0,1fr) auto}
+}
+@media(max-width:460px){
+ .topic{grid-template-columns:32px minmax(0,1fr);grid-template-rows:auto auto auto}
+ .topic .total{grid-row:3;grid-column:2;justify-content:space-between}
+}
