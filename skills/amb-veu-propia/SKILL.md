@@ -18,7 +18,7 @@ Apliqueu aquesta pauta si us demanen revisar un text en català, comparar dues v
 - Reviseu les majúscules dels títols i després dels dos punts. Tingueu en compte els noms propis i les citacions textuals.
 - Distingiu el gerundi de manera o simultaneïtat del que expressa posterioritat o conseqüència. Examineu si coordina fets independents, restringeix un nom o presenta el contingut d’un escrit. Comproveu el verb i el context abans de substituir-lo.
 - Comproveu el pronom "en" amb quantitats i el referent de "hi" a "incloent-hi". Distingiu la possessió de "la seva pròpia veu" de l’èmfasi de "la mateixa autora".
-- Reviseu la preposició del relatiu, el subjuntiu amb "perquè" final i la conjunció "que" després de "creure". Si hi ha un dubte normatiu que la guia no resol, expliciteu-lo. Eviteu atribuir a l’IEC comprovacions que no hàgiu fet.
+- Reviseu la preposició del relatiu, el subjuntiu amb "perquè" final i la conjunció "que" en les subordinades substantives declaratives. Si hi ha un dubte normatiu que la guia no resol, expliciteu-lo. Eviteu atribuir a l’IEC comprovacions que no hàgiu fet.
 
 ## Resposta
 Escriviu en català i adreceu-vos al docent en segona persona del plural. Respecteu el tractament del text revisat. Per cada canvi rellevant, mostreu el fragment exacte i la proposta, i expliqueu-ne el motiu. Indiqueu què val la pena conservar. Si no cal canviar res, expliqueu-ho breument. Doneu una versió íntegra si us la demanen.
@@ -1180,7 +1180,7 @@ Identifiqueu un títol aïllat amb "Quan" sense comptar-lo com a repetició. Si 
 
 ## Ús del català
 
-### Majúscules als títols
+### Majúscules als títols de llibres i articles
 
 En títols d’articles i llibres, reserveu les majúscules per al primer mot i els que en requereixen pel seu compte. Distingiu-los de les capçaleres de publicacions periòdiques.
 - **Esborrany.** Els Ocells de Girona
@@ -1189,6 +1189,7 @@ En títols d’articles i llibres, reserveu les majúscules per al primer mot i 
   **Revisió possible.** Una setmana a Barcelona
 - **Ús justificat.** La Veu del Pati (revista).
 - **Ús justificat.** Els ocells de Girona (article).
+Referències de la fitxa. IEC, Regles d’ús de les majúscules i les minúscules, §§ 16.1, 16.2 i 16.4
 
 ### Majúscules després dels dos punts
 
@@ -1196,11 +1197,12 @@ Si l’explicació continua la frase, useu minúscula. Respecteu els noms propis
 - **Esborrany.** La delegada va fer una proposta: Obrir la biblioteca al migdia.
   **Revisió possible.** La delegada va fer una proposta: obrir la biblioteca al migdia.
 - **Esborrany.** Cal portar tres coses: Sabates còmodes, aigua i una gorra.
-  **Revisió possible.** Cal portar tres coses: sabates còmodes i una gorra, a més d’aigua.
+  **Revisió possible.** Cal portar tres coses: sabates còmodes, aigua i una gorra.
 - **Ús justificat.** La delegada va dir: "Obrim a les nou."
 - **Ús justificat.** Hi ha un sol destí: Girona.
+Referències de la fitxa. Optimot, fitxa 106/3 i Manual d’estil, VIII, § 2.2.1
 
-### Gerundi de posterioritat i de conseqüència
+### Gerundi de posterioritat o de conseqüència
 
 Establiu l’ordre dels fets i la causalitat. Si el segon és posterior o conseqüència del primer, feu servir un verb conjugat. La manera i l’anterioritat poden admetre el gerundi.
 - **Esborrany.** Vam lliurar el treball divendres, rebent la nota dilluns.
@@ -1211,7 +1213,7 @@ Establiu l’ordre dels fets i la causalitat. Si el segon és posterior o conseq
 - **Ús justificat.** Havent acabat la feina, vam sortir.
 Referències normatives de la fitxa. GIEC, § 32.3.2a, GIEC, § 24.6.2a, GEIEC, § 29.5
 
-### El gerundi copulatiu
+### El gerundi copulatiu i el resultat simultani
 
 Proveu de coordinar els dos verbs amb "i". Si el segon fet és independent o un resultat, la coincidència temporal no basta. Mantingueu el gerundi si explica com es fa l’acció.
 - **Esborrany.** Vaig tancar la porta atrapant-me els dits.
@@ -1222,7 +1224,7 @@ Proveu de coordinar els dos verbs amb "i". Si el segon fet és independent o un 
 - **Ús justificat.** Va obrir la capsa estirant la cinta.
 Referències normatives de la fitxa. GIEC, § 32.3.2a
 
-### El gerundi en lloc d’una relativa
+### El gerundi en lloc d’una relativa especificativa
 
 Si el gerundi restringeix quins individus formen el grup, feu servir una relativa. Una escena percebuda o fotografiada pot admetre una predicació simultània.
 - **Esborrany.** Els alumnes assistint al taller necessiten un portàtil.
@@ -1233,27 +1235,27 @@ Si el gerundi restringeix quins individus formen el grup, feu servir una relativ
 - **Ús justificat.** Veig els infants jugant al pati.
 Referències normatives de la fitxa. GEIEC, § 29.5.3
 
-### El gerundi després de "cartell" o "missatge"
+### El gerundi que expressa el contingut d’un escrit
 
-Per expressar què diu un escrit, feu servir una relativa. Comproveu si un verb d’aparició presenta un element nou i permet un gerundi predicatiu.
+Per expressar què diu un escrit, feu servir una relativa. Comproveu que hi hagi alhora un verb d’aparició i un complement del nom abans del gerundi, com "de la direcció".
 - **Esborrany.** Hi ha un cartell anunciant la reunió.
   **Revisió possible.** Hi ha un cartell que anuncia la reunió.
 - **Esborrany.** Hem rebut un missatge confirmant la reserva.
   **Revisió possible.** Hem rebut un missatge que confirma la reserva.
 - **Ús justificat.** Ha aparegut un cartell de l’associació anunciant la reunió.
-- **Ús justificat.** Ha aparegut un missatge advertint del perill.
+- **Ús justificat.** Ha aparegut un missatge de la direcció advertint del perill.
 Referències normatives de la fitxa. GIEC, § 32.3.5c, GEIEC, § 29.5.3
 
-### El pronom "en" amb quantitats
+### El pronom "en" amb un complement directe quantificat
 
-Si ometeu el nom del complement directe quantificat, recupereu-lo amb "en". Comproveu si el nom ja és explícit o si el numeral forma part del subjecte.
+Si ometeu el nom del complement directe indefinit quantificat, recupereu-lo amb "en". Comproveu si el nom ja és explícit o si el numeral forma part del subjecte.
 - **Esborrany.** De les cinc lectures, he de triar una.
   **Revisió possible.** De les cinc lectures, he de triar-ne una.
 - **Esborrany.** Ens falten cartolines. Demà compraré dues.
   **Revisió possible.** Ens falten cartolines. Demà en compraré dues.
 - **Ús justificat.** He de triar una lectura.
 - **Ús justificat.** Dues alumnes han arribat tard.
-Referències normatives de la fitxa. GIEC, § 18.6.3.1b
+Referències normatives de la fitxa. GIEC, § 18.6.3.1, quadre 18.3
 
 ### El pronom "hi" amb "incloent"
 
@@ -1264,9 +1266,9 @@ Identifiqueu el conjunt on incloeu un element. Recupereu-lo amb "hi" quan queda 
   **Revisió possible.** La sortida costa deu euros, incloent-hi el transport.
 - **Ús justificat.** Estem incloent els dibuixos a la revista.
 - **Ús justificat.** Hi estem incloent els dibuixos.
-Referències normatives de la fitxa. GIEC, § 18.6.4.1a
+Referències normatives de la fitxa. GIEC, § 18.6.4.1a i Optimot, fitxa 8142/2
 
-### "Propi" o "mateix" davant del nom
+### "Propi" i "mateix" per expressar possessió o èmfasi
 
 Si voleu dir "en persona", trieu "mateix" o "mateixa". Mantingueu "propi" si expressa possessió o una característica distintiva. La posició tota sola no decideix el cas.
 - **Esborrany.** La pròpia autora va llegir el conte.
@@ -1275,8 +1277,9 @@ Si voleu dir "en persona", trieu "mateix" o "mateixa". Mantingueu "propi" si exp
   **Revisió possible.** El director mateix va portar les claus.
 - **Ús justificat.** L’autora va llegir el seu propi conte.
 - **Ús justificat.** Cadascú té una veu pròpia.
+Referències de la fitxa. GIEC, § 15.5.3b i Optimot, fitxa 4106/5
 
-### El relatiu amb preposició
+### Preposició i relatiu amb antecedent explícit
 
 Amb antecedent explícit, en registre formal trieu la preposició que regeix el verb i un relatiu adequat, com "en què" o "en el qual". Distingiu-ne les relatives sense antecedent explícit.
 - **Esborrany.** Presentem els projectes en els que treballem.
@@ -1287,9 +1290,9 @@ Amb antecedent explícit, en registre formal trieu la preposició que regeix el 
 - **Ús justificat.** De les dues carpetes, escriu a la que té l’etiqueta verda.
 Referències normatives de la fitxa. GIEC, § 27.4.2.3
 
-### "Perquè" amb valor final
+### "Perquè" i "per tal que" per expressar finalitat
 
-Per indicar propòsit amb un verb conjugat, useu "perquè" i subjuntiu. Distingiu la interrogació "per a què" i la preposició davant un nom.
+Per indicar propòsit amb un verb conjugat, useu "perquè" o "per tal que" i subjuntiu. Distingiu la interrogació "per a què" i la preposició davant un nom.
 - **Esborrany.** Deixem temps per a que tothom pugui llegir.
   **Revisió possible.** Deixem temps perquè tothom pugui llegir.
 - **Esborrany.** Vaig ampliar la lletra per a que la llegíssiu millor.
@@ -1298,16 +1301,16 @@ Per indicar propòsit amb un verb conjugat, useu "perquè" i subjuntiu. Distingi
 - **Ús justificat.** He preparat una guia per a les famílies.
 Referències normatives de la fitxa. GIEC, § 29.3.3c, GIEC, § 29.3.1
 
-### La conjunció "que" després de "creure"
+### La conjunció "que" en les subordinades substantives declaratives
 
-Davant una subordinada substantiva amb verb conjugat dependent de "creure", mantingueu "que". Distingiu l’infinitiu i eviteu copiar l’omissió anglesa de "that".
+Mantingueu "que" si una subordinada declarativa amb verb conjugat expressa allò que es creu, s’espera o es demana. Distingiu l’infinitiu i eviteu copiar l’omissió anglesa de "that".
 - **Esborrany.** Crec necessitem més temps.
   **Revisió possible.** Crec que necessitem més temps.
 - **Esborrany.** La tutora espera arribeu puntuals.
   **Revisió possible.** La tutora espera que arribeu puntuals.
 - **Ús justificat.** Crec haver trobat la clau.
 - **Ús justificat.** Crec que necessitem més temps.
-Referències normatives de la fitxa. GIEC, § 26.4, GEIEC, § 23.2
+Referències normatives de la fitxa. GIEC, § 26.4, GEIEC, § 23.2a
 
 ## Seqüències i relació amb el lector
 
