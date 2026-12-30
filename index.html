@@ -2,7 +2,7 @@
 <html lang="ca"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Amb veu pròpia | Patrons d’escriptura de la IA</title>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii00IC00IDMyIDMyIj48cmVjdCB4PSItNCIgeT0iLTQiIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgcng9IjYiIGZpbGw9IiM3OTI2MzQiLz48ZyBzdHJva2U9IndoaXRlIiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgPHBhdGggZD0iTTEyLjY3IDE5YTIgMiAwIDAgMCAxLjQxNi0uNTg4bDYuMTU0LTYuMTcyYTYgNiAwIDAgMC04LjQ5LTguNDlMNS41ODYgOS45MTRBMiAyIDAgMCAwIDUgMTEuMzI4VjE4YTEgMSAwIDAgMCAxIDF6IiAvPgogIDxwYXRoIGQ9Ik0xNiA4IDIgMjIiIC8+CiAgPHBhdGggZD0iTTE3LjUgMTVIOSIgLz4KPC9nPjwvc3ZnPg==">
-<link rel="stylesheet" href="patrons/lectura.css?v=c675a1faa860">
+<link rel="stylesheet" href="patrons/lectura.css?v=3d8dcc4fb7d8">
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="i-feather" viewBox="0 0 24 24">
   <path d="M12.67 19a2 2 0 0 0 1.416-.588l6.154-6.172a6 6 0 0 0-8.49-8.49L5.586 9.914A2 2 0 0 0 5 11.328V18a1 1 0 0 0 1 1z" />
   <path d="M16 8 2 22" />
@@ -77,11 +77,13 @@
 <label for="draft">Text per revisar</label><textarea rows="5" id="draft" aria-describedby="status">Cal destacar que la biblioteca obrirà els dissabtes. És important assenyalar que l’horari serà de deu a dues. Convé recordar que el servei de préstec també estarà disponible.</textarea>
 <div class="actions"><button id="check">Analitza el text</button><button type="button" class="plain" id="resetText">Buida el camp</button></div><p class="privacy">El text es processa al navegador.</p>
 <div id="scope" hidden><label for="category">Mostra </label><select id="category"><option value="all">Totes les coincidències</option><option value="repeat">Només patrons repetits</option><option value="ca">Ús del català</option><option value="style">Estil i discurs</option></select></div><p id="status" role="status" tabindex="-1"></p>
-<div id="repeats"></div><div id="result"></div><div id="notes"></div>
+<p id="labHelp" hidden>Tria una categoria per desplegar les coincidències i ressaltar-les al text. Torna-hi a clicar per veure-les totes.</p>
+<div id="labBreakdown" role="group" aria-label="Filtra per categoria"></div>
+<div id="labContext"></div><div id="result"></div><div id="repeats"></div><div id="notes"></div>
 <details><summary>Criteris i límits de l’anàlisi</summary>
 <p>Busca variants de les expressions del catàleg i estructures com dues frases nominals seguides o dos extrems units per "del ... al ...". No pot saber si aquests extrems tenen una relació lògica ni si una afirmació està ben fonamentada.</p>
 <p>Per detectar majúscules de títol, posa cada encapçalament en una línia pròpia. El laboratori també revisa les majúscules després dels dos punts. Revisa també els pronoms "en" i "hi", els relatius amb preposició i l’ús de "per a que". Assenyala possibles omissions de "que" i alguns gerundis que expressen un resultat o fan de complement d’un nom. Quan troba "propi" davant d’un nom, el context ajuda a distingir el valor possessiu de l’ús emfàtic.</p>
-<p>Els <a href="patrons/incis-final-amb-guio.html">guions llargs</a> es compten per usos i per proximitat. Una parella que delimita un incís compta una vegada. Per als <a href="patrons/marques-tipografiques-acumulades.html#separadors">separadors repetits</a>, el recompte es fa per línia.</p><p>El recompte agrupa les coincidències de cada fitxa. Dues aparicions ja compten com a repetició. Repetir una fórmula en dues frases seguides pot tenir més pes que fer-ho en dos capítols diferents. Valora si la repetició ajuda a seguir el fil.</p></details></section>
+<p>Els <a href="patrons/incis-final-amb-guio.html">guions llargs</a> es compten per usos i per proximitat. Una parella que delimita un incís compta una vegada. Per als <a href="patrons/marques-tipografiques-acumulades.html#separadors">separadors repetits</a>, el recompte es fa per línia.</p><p>Cada categoria compta els fragments detectats. Una línia amb diversos separadors genera una sola coincidència. Els números del text es mantenen quan canvies de categoria. El recompte de repeticions agrupa les coincidències de cada fitxa. Dues aparicions ja compten com a repetició. Repetir una fórmula en dues frases seguides pot tenir més pes que fer-ho en dos capítols diferents. Valora si la repetició ajuda a seguir el fil.</p></details></section>
 
 <section id="patrons"><div class="topline"><h2><svg class="ico " aria-hidden="true" viewBox="0 0 24 24">
   <path d="M12 7v14" />
@@ -1065,7 +1067,12 @@ if(draft.value){cleared=draft.value;draft.value=''}
 else{draft.value=cleared||draft.defaultValue;cleared=''}
 clearReview();draft.focus()
 };
+function clearGroups(){
+ $('labBreakdown').replaceChildren();$('labContext').replaceChildren();$('labHelp').hidden=true;
+ result.removeAttribute('tabindex');
+}
 function clearReview(){
+clearGroups();
 draft.removeAttribute('aria-invalid');
 $('resetText').textContent=draft.value?'Buida el camp':cleared?'Recupera el text':'Recupera l’exemple';
 $('repeats').replaceChildren();$('category').onchange=null;
@@ -1091,13 +1098,122 @@ function categoryLabel(card){
  return label;
 }
 function render(s,hits){
+clearGroups();
 const freq=new Map();
 for(const h of hits)freq.set(h.id,(freq.get(h.id)||0)+1);
 const repeatedUse=h=>freq.get(h.id)>1||h.nearby||h.count>1;
-const list=hits.filter(h=>$('category').value==='repeat'?repeatedUse(h):$('category').value==='all'||(isCatalan(h.id)?'ca':'style')===$('category').value);
+const eligible=hits.filter(h=>$('category').value==='repeat'?repeatedUse(h):$('category').value==='all'||(isCatalan(h.id)?'ca':'style')===$('category').value);
 $('repeats').replaceChildren();result.replaceChildren();notes.replaceChildren();
-statusLine.textContent=!list.length?(hits.length?'Cap coincidència en aquest grup. Selecciona "Totes les coincidències" per veure la resta.':'Cap coincidència amb les regles actuals.'):list.length===1?'1 coincidència':list.length+' coincidències';
-if(!list.length)return;
+statusLine.textContent=!eligible.length?(hits.length?'Cap coincidència en aquest grup. Selecciona "Totes les coincidències" per veure la resta.':'Cap coincidència amb les regles actuals.'):eligible.length===1?'1 coincidència':eligible.length+' coincidències';
+if(!eligible.length)return;
+
+const groups=new Map(),numbers=new Map(),byId=new Map(),refs=new Map();
+for(const [i,h] of eligible.entries()){
+ if(!byId.has(h.id))byId.set(h.id,categoryFor(h.id));
+ const card=byId.get(h.id);
+ numbers.set(h,i+1);
+ if(!groups.has(card))groups.set(card,{items:[],name:card.querySelector('b').textContent});
+ groups.get(card).items.push(h);
+}
+const summaryText=count=>count===1?'1 coincidència':count+' coincidències';
+const allText=summaryText(eligible.length)+' en '+groups.size+(groups.size===1?' categoria':' categories');
+$('labHelp').hidden=false;
+let selected=null;
+for(const [card,group] of [...groups].sort((a,b)=>b[1].items.length-a[1].items.length)){
+ const button=document.createElement('button'),badge=document.createElement('span'),panel=document.createElement('div');
+ const key=card.hash.slice(1);
+ group.button=button;group.panel=panel;
+ button.type='button';button.id='filtra-'+key;button.dataset.tone=card.dataset.tone;
+ button.setAttribute('aria-label',group.name+', '+summaryText(group.items.length));
+ button.setAttribute('aria-controls','llista-'+key+' result');
+ button.setAttribute('aria-expanded','false');
+ badge.className='totalHits';badge.textContent=group.items.length;
+ button.append(categoryLabel(card),badge);
+ button.onclick=()=>{
+  select(selected===card?null:card);
+  if(selected&&$('labContext').getBoundingClientRect().top>innerHeight*.65){
+   $('labContext').scrollIntoView({block:'start'});
+   $('labContext').querySelector('button').focus({preventScroll:true});
+  }
+ };
+ $('labBreakdown').append(button);
+ panel.id='llista-'+key;panel.className='labFamily';panel.hidden=true;
+ panel.setAttribute('role','group');panel.setAttribute('aria-labelledby',button.id);notes.append(panel);
+}
+function populate(group){
+ const panel=group.panel;
+ if(panel.childElementCount)return;
+ for(const h of group.items){
+const [ref,name,hint]=signs[h.id]||extra[h.id-22]||['fitxa-'+h.id,titleFor(h.id),h.id===40?'Compara aquests inicis amb els de l’esborrany. Si la repetició expressa el ritme que busques, conserva-la.':h.id>=34?wikiHints[h.id-34]:hints[h.id-1]];
+const n=numbers.get(h);
+const fragment=h.fragment||h.heading||s.slice(h.start,h.end);
+const box=document.createElement('details'),head=document.createElement('summary'),label=document.createElement('strong');
+box.id='nota-'+n;label.textContent=n+'. '+name;
+const card=categoryFor(h.id);
+box.dataset.tone=card.dataset.tone;
+head.append(label,document.createElement('br'),fragment);box.append(head);
+const p=document.createElement('p');p.textContent=h.count?h.count+(h.count===1?' separador en aquesta línia. ':' separadors en aquesta línia. ')+hint:hint;
+const a=document.createElement('a');a.textContent='Consulta la fitxa';a.href=signs[h.id]?punctuationPage(h.id)+'#'+ref:isCatalan(h.id)?'#'+ref:$(ref).getAttribute('href');
+if(isCatalan(h.id))a.onclick=e=>openCaSolution(e,ref);
+else{a.target='_blank';a.rel='noopener';a.textContent='Obre la fitxa en una altra pestanya'}
+box.append(p,a);panel.append(box);
+
+ refs.set(h,{box,head});
+ }
+}
+function select(active,focusHit){
+ selected=active;
+ const group=groups.get(active);
+ const list=group?group.items:eligible;
+ for(const [card,item] of groups){
+  item.button.setAttribute('aria-expanded',String(card===active));
+  item.panel.hidden=card!==active;
+ }
+ $('repeats').replaceChildren();result.replaceChildren();$('labContext').replaceChildren();
+ statusLine.textContent=group?summaryText(list.length)+' de '+eligible.length+' en total':allText;
+ if(group){
+  populate(group);
+  const title=document.createElement('h3'),clear=document.createElement('button');
+  title.dataset.tone=active.dataset.tone;title.className='categoryId';
+  title.append(active.querySelector('svg').cloneNode(true),group.name);
+  clear.type='button';clear.className='plain';clear.textContent='Totes les categories';
+  clear.onclick=()=>{select(null);group.button.focus({preventScroll:true});group.button.scrollIntoView({block:'nearest'})};
+  $('labContext').append(title,clear);
+  if(!focusHit&&!group.panel.querySelector('details[open]'))group.panel.firstElementChild.open=true;
+  showRepeated(list);
+ }
+ let pos=0;
+ for(const h of list){
+  const n=numbers.get(h),card=byId.get(h.id),name=titleFor(h.id),fragment=h.heading||h.fragment||s.slice(h.start,h.end);
+if(h.start>pos)result.append(s.slice(pos,h.start));
+const link=document.createElement('a');link.href='#nota-'+n;link.className=isCatalan(h.id)?'ca':'style';
+const categoryName=groups.get(card).name;
+link.dataset.tone=card.dataset.tone;
+link.setAttribute('aria-label',n+'. '+categoryName+'. '+name+'. '+fragment);
+link.title=categoryName+" / "+name;link.append(s.slice(Math.max(pos,h.start),h.end));
+const sup=document.createElement('sup');sup.append(card.querySelector('svg').cloneNode(true),String(n));link.append(sup);
+link.onclick=event=>{
+ event.preventDefault();
+ select(card,h);
+};
+result.append(link);pos=Math.max(pos,h.end);
+}
+
+ result.append(s.slice(pos));
+ if(result.scrollHeight>result.clientHeight)result.tabIndex=0;
+ else result.removeAttribute('tabindex');
+ if(focusHit){
+  const {box,head}=refs.get(focusHit);box.open=true;
+  head.focus({preventScroll:true});box.scrollIntoView({block:'nearest'});
+ }else{
+  result.scrollTop=0;
+  if(group&&result.scrollHeight>result.clientHeight){
+   const first=result.querySelector('a');
+   if(first)result.scrollTop=Math.max(0,first.getBoundingClientRect().top-result.getBoundingClientRect().top-50);
+  }
+ }
+}
+function showRepeated(list){
 const dashHits=list.filter(h=>h.uses);
 if(dashHits.length){
  const {uses,words}=dashHits[0],info=document.createElement('p');
@@ -1110,14 +1226,14 @@ if(repeated.length){
 const title=document.createElement('h3');title.textContent='Patrons repetits';$('repeats').append(title);
 for(const id of repeated){
 const row=document.createElement('p'),strong=document.createElement('b');
-const card=categoryFor(id);
+const card=byId.get(id);
 row.className='repeatGroup';row.dataset.tone=card.dataset.tone;
-row.append(categoryLabel(card));
+
 strong.textContent=titleFor(id)+' ('+freq.get(id)+')';
 if(signs[id]){
  const items=list.filter(h=>h.id===id);
  const lines=[...new Set(items.map(h=>h.line))];
- strong.textContent=titleFor(id)+' ('+items.reduce((n,h)=>n+(h.count||1),0)+')';
+ strong.textContent=titleFor(id)+' ('+items.length+')';
  row.append(strong,(lines.length>1?'Línies ':'Línia ')+lines.join(', '));$('repeats').append(row);continue;
 }
 if(id===40){
@@ -1131,32 +1247,10 @@ if(id===40){
 const forms=Array.from(new Set(list.filter(h=>h.id===id).map(h=>s.slice(h.start,h.end).toLocaleLowerCase('ca'))));
 row.append(strong,forms.slice(0,5).join(', ')+(forms.length>5?'…':''));$('repeats').append(row)
 }}
-let pos=0;
-for(const [i,h] of list.entries()){
-const [ref,name,hint]=signs[h.id]||extra[h.id-22]||['fitxa-'+h.id,titleFor(h.id),h.id===40?'Compara aquests inicis amb els de l’esborrany. Si la repetició expressa el ritme que busques, conserva-la.':h.id>=34?wikiHints[h.id-34]:hints[h.id-1]];
-const n=i+1;
-const fragment=h.fragment||h.heading||s.slice(h.start,h.end);
-const box=document.createElement('details'),head=document.createElement('summary'),label=document.createElement('strong');
-box.id='nota-'+n;label.textContent=n+'. '+name;
-const card=categoryFor(h.id);
-box.dataset.tone=card.dataset.tone;
-head.append(categoryLabel(card),label,document.createElement('br'),fragment);box.append(head);
-const p=document.createElement('p');p.textContent=h.count?h.count+(h.count===1?' separador en aquesta línia. ':' separadors en aquesta línia. ')+hint:hint;
-const a=document.createElement('a');a.textContent='Consulta la fitxa';a.href=signs[h.id]?punctuationPage(h.id)+'#'+ref:isCatalan(h.id)?'#'+ref:$(ref).getAttribute('href');
-if(isCatalan(h.id))a.onclick=e=>openCaSolution(e,ref);
-else{a.target='_blank';a.rel='noopener';a.textContent='Obre la fitxa en una altra pestanya'}
-box.append(p,a);notes.append(box);
-if(h.start>pos)result.append(s.slice(pos,h.start));
-const link=document.createElement('a');link.href='#nota-'+n;link.className=isCatalan(h.id)?'ca':'style';
-const categoryName=card.querySelector('b').textContent;
-link.dataset.tone=card.dataset.tone;
-link.setAttribute('aria-label',n+'. '+categoryName+'. '+name+'. '+fragment);
-link.title=categoryName+" / "+name;link.append(s.slice(Math.max(pos,h.start),h.end));
-const sup=document.createElement('sup');sup.append(card.querySelector('svg').cloneNode(true),String(n));link.append(sup);
-link.onclick=()=>{box.open=true;head.focus({preventScroll:true})};
-result.append(link);pos=Math.max(pos,h.end);
+
 }
-result.append(s.slice(pos));notes.firstChild.open=true;
+select(null);
+
 }
 $('check').onclick=()=>{
 clearReview();
