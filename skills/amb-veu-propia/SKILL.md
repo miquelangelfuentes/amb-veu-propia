@@ -1895,6 +1895,10 @@ La primera subscripció és funcional i la segona invitació és explícitament 
 
 ## Ús del català
 
+**Majúscules**
+
+La inicial dels títols i la lletra que segueix els dos punts.
+
 ### Majúscules als títols de llibres i articles
 
 En títols d’articles i llibres, reserveu les majúscules per al primer mot i els que en requereixen pel seu compte. Distingiu-los de les capçaleres de publicacions periòdiques.
@@ -1905,6 +1909,12 @@ En títols d’articles i llibres, reserveu les majúscules per al primer mot i 
 - **Ús justificat.** La Veu del Pati (revista).
 - **Ús justificat.** Els ocells de Girona (article).
 Referències de la fitxa. IEC, Regles d’ús de les majúscules i les minúscules, §§ 16.1, 16.2 i 16.4
+
+[Regles d’ús de les majúscules i les minúscules, § 16.1](<https://criteria.iec.cat/wp-content/uploads/2019/05/3-1-2_Regles-de-maj%C3%BAscules-i-min%C3%BAscules-amb-%C3%ADndex_05-1.pdf#page=38>)
+
+[§ 16.2, publicacions periòdiques](<https://criteria.iec.cat/wp-content/uploads/2019/05/3-1-2_Regles-de-maj%C3%BAscules-i-min%C3%BAscules-amb-%C3%ADndex_05-1.pdf#page=39>)
+
+[§ 16.4, parts d’una obra](<https://criteria.iec.cat/wp-content/uploads/2019/05/3-1-2_Regles-de-maj%C3%BAscules-i-min%C3%BAscules-amb-%C3%ADndex_05-1.pdf#page=40>)
 
 ### Majúscules després dels dos punts
 
@@ -1917,7 +1927,19 @@ Si l’explicació continua la frase, useu minúscula. Respecteu els noms propis
 - **Ús justificat.** Hi ha un sol destí: Girona.
 Referències de la fitxa. Optimot, fitxa 106/3 i Manual d’estil, VIII, § 2.2.1
 
-### Gerundi de posterioritat o de conseqüència
+[Optimot, fitxa 106/3, majúscules o minúscules després de dos punts](<https://aplicacions.llengua.gencat.cat/llc/AppJava/index.html?action=Principal&database=FITXES_PUB&idFont=9824&input_cercar=despr%EF%BF%BDs+dos+punts&method=detall_completa&numPagina=1&tipusCerca=cerca.normes&titol=maj%EF%BF%BDscules+o+min%EF%BF%BDscules+despr%EF%BF%BDs+de+dos+punts>)
+
+[Manual d’estil, cap. VIII, § 2.2.1, inici de citació](<https://estil.iec.cat/wp-content/uploads/sites/24/2019/02/08_Pag_279-318_p.pdf#page=4>)
+
+**Usos del gerundi**
+
+La relació entre accions i els gerundis que acompanyen un nom.
+
+### El gerundi de posterioritat i de resultat
+
+Distingiu si el gerundi explica com es fa l’acció o si introdueix un altre fet. Un resultat pot ser immediat. Per això, mirar només si les accions coincideixen en el temps pot induir a error. Si un sol fragment expressa una conseqüència immediata, feu un sol avís. Indiqueu-hi el matís temporal.
+
+#### Gerundi de posterioritat o de conseqüència
 
 Establiu l’ordre dels fets i la causalitat. Si el segon és posterior o conseqüència del primer, feu servir un verb conjugat. La manera i l’anterioritat poden admetre el gerundi.
 - **Esborrany.** Vam lliurar el treball divendres, rebent la nota dilluns.
@@ -1928,7 +1950,15 @@ Establiu l’ordre dels fets i la causalitat. Si el segon és posterior o conseq
 - **Ús justificat.** Havent acabat la feina, vam sortir.
 Referències normatives de la fitxa. GIEC, § 32.3.2a, GIEC, § 24.6.2a, GEIEC, § 29.5
 
-### El gerundi copulatiu i el resultat simultani
+[GIEC, § 32.3.2a](<https://giec.iec.cat/textgramatica/codi/32.3.2a>)
+
+[GIEC, § 24.6.2a](<https://giec.iec.cat/textgramatica/codi/24.6.2a>)
+
+[GEIEC, § 29.5](<https://geiec.iec.cat/text/29.5>)
+
+[Novetats, § 4.11.3.3 (PDF, pàg. 293)](<https://publicacions.iec.cat/repository/pdf/00000495/00000088.pdf#page=293>)
+
+#### El gerundi copulatiu i el resultat simultani
 
 Proveu de coordinar els dos verbs amb "i". Si el segon fet és independent o un resultat, la coincidència temporal no basta. Mantingueu el gerundi si explica com es fa l’acció.
 - **Esborrany.** Vaig tancar la porta atrapant-me els dits.
@@ -1938,6 +1968,8 @@ Proveu de coordinar els dos verbs amb "i". Si el segon fet és independent o un 
 - **Ús justificat.** Vaig tancar la porta empenyent-la amb el peu.
 - **Ús justificat.** Va obrir la capsa estirant la cinta.
 Referències normatives de la fitxa. GIEC, § 32.3.2a
+
+[GIEC, § 32.3.2a, gerundi copulatiu](<https://giec.iec.cat/textgramatica/codi/32.3.2a>)
 
 ### El gerundi en lloc d’una relativa especificativa
 
@@ -1950,6 +1982,10 @@ Si el gerundi restringeix quins individus formen el grup, feu servir una relativ
 - **Ús justificat.** Veig els infants jugant al pati.
 Referències normatives de la fitxa. GEIEC, § 29.5.3
 
+[GEIEC, § 29.5.3](<https://geiec.iec.cat/text/29.5.3>)
+
+[IEC, Novetats, § 4.11.3.8](<https://publicacions.iec.cat/repository/pdf/00000495/00000088.pdf#page=296>)
+
 ### El gerundi que expressa el contingut d’un escrit
 
 Per expressar què diu un escrit, feu servir una relativa. Comproveu que hi hagi alhora un verb d’aparició i un complement del nom abans del gerundi, com "de la direcció".
@@ -1960,6 +1996,14 @@ Per expressar què diu un escrit, feu servir una relativa. Comproveu que hi hagi
 - **Ús justificat.** Ha aparegut un cartell de l’associació anunciant la reunió.
 - **Ús justificat.** Ha aparegut un missatge de la direcció advertint del perill.
 Referències normatives de la fitxa. GIEC, § 32.3.5c, GEIEC, § 29.5.3
+
+[GIEC, § 32.3.5c](<https://giec.iec.cat/textgramatica/codi/32.3.5c>)
+
+[GEIEC, § 29.5.3](<https://geiec.iec.cat/text/29.5.3>)
+
+**Pronoms febles**
+
+El nom que recupera "en" i el conjunt a què remet "hi" amb "incloent".
 
 ### El pronom "en" amb un complement directe quantificat
 
@@ -1972,6 +2016,8 @@ Si ometeu el nom del complement directe indefinit quantificat, recupereu-lo amb 
 - **Ús justificat.** Dues alumnes han arribat tard.
 Referències normatives de la fitxa. GIEC, § 18.6.3.1, quadre 18.3
 
+[GIEC, § 18.6.3.1, quadre 18.3](<https://giec.iec.cat/textgramatica/codi/18.6.3.1>)
+
 ### El pronom "hi" amb "incloent"
 
 Identifiqueu el conjunt on incloeu un element. Recupereu-lo amb "hi" quan queda implícit en aquesta construcció. Eviteu duplicar el pronom si ja precedeix el verb.
@@ -1982,6 +2028,14 @@ Identifiqueu el conjunt on incloeu un element. Recupereu-lo amb "hi" quan queda 
 - **Ús justificat.** Estem incloent els dibuixos a la revista.
 - **Ús justificat.** Hi estem incloent els dibuixos.
 Referències normatives de la fitxa. GIEC, § 18.6.4.1a i Optimot, fitxa 8142/2
+
+[GIEC, § 18.6.4.1a](<https://giec.iec.cat/textgramatica/codi/18.6.4.1a>)
+
+[Optimot, fitxa 8142/2, "incloent o incloent-hi?"](<https://aplicacions.llengua.gencat.cat/llc/AppJava/index.html?database=FITXES_PUB&idFont=15370&input_cercar=incloent-hi&method=detall&numPagina=1&tipusCerca=cerca.normes&titol=incloent-hi>)
+
+**Possessió i èmfasi**
+
+La tria entre "propi" i "mateix" segons el sentit de la frase.
 
 ### "Propi" i "mateix" per expressar possessió o èmfasi
 
@@ -1994,6 +2048,14 @@ Si voleu dir "en persona", trieu "mateix" o "mateixa". Mantingueu "propi" si exp
 - **Ús justificat.** Cadascú té una veu pròpia.
 Referències de la fitxa. GIEC, § 15.5.3b i Optimot, fitxa 4106/5
 
+[IEC, GIEC § 15.5.3b](<https://giec.iec.cat/textgramatica/codi/15.5.3b>)
+
+[Optimot, fitxa 4106/5](<https://aplicacions.llengua.gencat.cat/llc/AppJava/index.html?database=FITXES_PUB&idFont=10967&input_cercar=propi+mateix&method=detall&numPagina=1&tipusCerca=cerca.normes&titol=propi+o+mateix%253F>)
+
+**Enllaç d’oracions**
+
+La tria del relatiu, la conjunció "que" i les oracions de finalitat.
+
 ### Preposició i relatiu amb antecedent explícit
 
 Amb antecedent explícit, en registre formal trieu la preposició que regeix el verb i un relatiu adequat, com "en què" o "en el qual". Distingiu-ne les relatives sense antecedent explícit.
@@ -2004,6 +2066,25 @@ Amb antecedent explícit, en registre formal trieu la preposició que regeix el 
 - **Ús justificat.** Confio en el que dius.
 - **Ús justificat.** De les dues carpetes, escriu a la que té l’etiqueta verda.
 Referències normatives de la fitxa. GIEC, § 27.4.2.3
+
+[GIEC, § 27.4.2.3](<https://giec.iec.cat/textgramatica/codi/27.4.2.3>)
+
+### La conjunció "que" en les subordinades substantives declaratives
+
+Mantingueu "que" si una subordinada declarativa amb verb conjugat expressa allò que es creu, s’espera o es demana. Distingiu l’infinitiu i eviteu copiar l’omissió anglesa de "that".
+- **Esborrany.** Crec necessitem més temps.
+  **Revisió possible.** Crec que necessitem més temps.
+- **Esborrany.** La tutora espera arribeu puntuals.
+  **Revisió possible.** La tutora espera que arribeu puntuals.
+- **Ús justificat.** Crec haver trobat la clau.
+- **Ús justificat.** Crec que necessitem més temps.
+Referències normatives de la fitxa. GIEC, § 26.4, GEIEC, § 23.2a
+
+[GIEC, § 26.4](<https://giec.iec.cat/textgramatica/codi/26.4>)
+
+[GEIEC, § 23.2a](<https://geiec.iec.cat/text/23.2>)
+
+[Novetats, § 4.21.2.1 (PDF, pàg. 398)](<https://publicacions.iec.cat/repository/pdf/00000495/00000088.pdf#page=398>)
 
 ### "Perquè" i "per tal que" per expressar finalitat
 
@@ -2016,13 +2097,6 @@ Per indicar propòsit amb un verb conjugat, useu "perquè" o "per tal que" i sub
 - **Ús justificat.** He preparat una guia per a les famílies.
 Referències normatives de la fitxa. GIEC, § 29.3.3c, GIEC, § 29.3.1
 
-### La conjunció "que" en les subordinades substantives declaratives
+[GIEC, § 29.3.3c](<https://giec.iec.cat/textgramatica/codi/29.3.3c>)
 
-Mantingueu "que" si una subordinada declarativa amb verb conjugat expressa allò que es creu, s’espera o es demana. Distingiu l’infinitiu i eviteu copiar l’omissió anglesa de "that".
-- **Esborrany.** Crec necessitem més temps.
-  **Revisió possible.** Crec que necessitem més temps.
-- **Esborrany.** La tutora espera arribeu puntuals.
-  **Revisió possible.** La tutora espera que arribeu puntuals.
-- **Ús justificat.** Crec haver trobat la clau.
-- **Ús justificat.** Crec que necessitem més temps.
-Referències normatives de la fitxa. GIEC, § 26.4, GEIEC, § 23.2a
+[GIEC, § 29.3.1](<https://giec.iec.cat/textgramatica/codi/29.3.1>)

@@ -182,7 +182,7 @@ body{width:min(91%,1190px)}
 }
 @media(max-width:420px){.topic .total{font-size:13px}.topic .total svg{display:none}.topic b{font-size:17px}.topic{gap:7px 9px;padding:15px}}
 
-#caTopics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+#caTopics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
 #catala .find{width:100%;margin:16px 0 20px;border-color:#bdb5ba;border-radius:9px;gap:12px}
 #caFilter{font-size:16px;font-weight:400;width:100%;min-width:0;min-height:46px;padding:8px 0;border:none;outline:0}
 #caFilter::placeholder{color:#665e65}
@@ -321,3 +321,10 @@ body{width:min(91%,1190px)}
 
 .family .groupDesc{grid-column:1/-1;margin:0 0 .75rem;line-height:1.45;color:#544c50}
 #labContext a{font-size:15px;text-underline-offset:.2em}
+
+#catala .groupDesc{grid-column:1/-1;margin:0 0 .6rem;color:#544c50}
+#catala .caVariant{scroll-margin:1.5rem}
+#catala .caVariant>h4:first-child{font-size:1.25rem;color:var(--accent);margin-bottom:1rem}
+#catala .caVariant+.caVariant{margin-top:2rem;border-top:1px solid var(--line)}
+#catala .caGroup>.caCase:only-of-type{grid-column:1/-1}
+@media(min-width:1061px){#caTopics .topic{padding:16px;gap:12px 9px}#caTopics .topic b{font-size:18px}}

@@ -1,6 +1,6 @@
 # Amb veu pròpia
 
-Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 72 pàgines de patrons i dotze casos específics del català.
+Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 72 pàgines de patrons i 11 fitxes d’ús del català en cinc categories.
 
 ## Ús
 
@@ -176,6 +176,14 @@ La informació que necessita el destinatari per seguir una instrucció o utilitz
   - [Restes de conversa amb l’assistent](patrons/restes-de-conversa-amb-lassistent.html?v=categories#cas-restes-de-conversa-amb-lassistent)
   - [Restes del procés de preparació](patrons/restes-de-conversa-amb-lassistent.html?v=categories#cas-restes-del-proces-de-preparacio)
 - [Crides promocionals dins d’instruccions](patrons/crida-promocional.html)
+
+## Ús del català
+
+- [Majúscules](index.html#ca-majuscules)
+- [Usos del gerundi](index.html#ca-gerundis)
+- [Pronoms febles](index.html#ca-pronoms)
+- [Possessió i èmfasi](index.html#ca-emfasi)
+- [Enllaç d’oracions](index.html#ca-oracions)
 
 ## Proves de les seqüències
 
