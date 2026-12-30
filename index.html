@@ -1216,14 +1216,14 @@ const rules=[
 /(?:segons (?:els |diversos |molts |alguns )?(?:experts|especialistes|estudis|investigadors|analistes|fonts)|(?:diversos|alguns|molts) (?:estudis|experts|autors|especialistes) (?:apunten|assenyalen|afirmen|suggereixen|indiquen))/,
 /(?:aqu[ií] (?:ho )?(?:tens|teniu|et deixo|us deixo|hi ha la versió)|espero que (?:et|us|t’|això)|si (?:vols|voleu),? (?:també )?(?:puc|et puc|us puc)|com a model (?:de llenguatge|d’intel·ligència artificial))/,
 /(?:demostr(?:a|en|ava|aven|at)|prov(?:a|en|at)|confirm(?:a|en|at)|evidenci(?:a|en)|garanteix(?:en)?|deix(?:a|en) clar) (?:clarament )?que/,
-/(?:evidentment|òbviament|clarament|sens dubte|sense cap (?:mena de )?dubte|indubtablement|inequívocament|és (?:obvi|evident|indiscutible|innegable) que)/,
+/(?:evidentment|òbviament|clarament|sens dubte|sens(?:e)? cap (?:mena de )?dubte|indubtablement|inequívocament|és (?:obvi|evident|indiscutible|innegable) que)/,
 /(?:(?:cosa que|fet que|la qual cosa|això) (?:ens )?(?:pot )?(?:fa (?:pensar|suposar)|suggereix|podria indicar|indica|porta a pensar|deixa entreveure) que)/,
 /(?:(?:podria ser que|és possible que|és probable que|sembla que) (?:potser|possiblement|probablement|tal vegada)|(?:potser|possiblement|probablement|tal vegada) (?:\p{L}+ ){0,2}(?:podr(?:ia|ien|íem|íeu|ies)|és possible|sembla que))/,
 /(?:dur a terme|port(?:ar|a|em|en|eu) a terme|duu(?:en)? a terme|realitz(?:ar|a|em|eu|en)|efectu(?:ar|a|em|eu|en)|fer|fem|feu|procedir a) (?:la |el |les |els |un |una |uns |unes |l’)(?:\p{L}+ )?[\p{L}·]+(?:ció|cions|sió|sions|ment|ments|atge|atges|lisi|lisis)/,
 /(?:constitueix(?:en)?|constitueixen|represent(?:a|en)|esdevé|esdevenen|es configura com|actua com a) (?:un|una|uns|unes|el|la|els|les)/,
 /(?:(?:l’|el |la |els |les )?(?:esmenta(?:t|ts|da|des)|cita(?:t|ts|da|des)|susdit(?:a|s|es)?|referi(?:t|ts|da|des)|menciona(?:t|ts|da|des)) [\p{L}·]+)/,
 /(?:després de|abans de|tot i|malgrat|segons|un cop|a banda de) [\p{L}’·-]+/,
-/(?:(?:cal|convé|és (?:important|necessari|interessant|fonamental)|val la pena|s’ha de) (?:destacar|remarcar|recordar|assenyalar|subratllar|tenir en compte|esmentar) que)/,
+/(?:(?:cal|convé|és (?:important|necessari|interessant|fonamental)|val la pena|s’ha de) (?:destacar|remarcar|recordar|assenyalar|subratllar|tenir en compte|esmentar|fer constar|fer notar|posar en relleu|posar de manifest) que)/,
 /(?:a continuació|tot seguit|en aquest(?:a)? (?:apartat|article|text|capítol|secció)|en les línies següents) (?:us |et |es )?(?:explicar|veur|analitzar|descriur|presentar|abordar|explorar|tractar|parlar|exposar|mostrar)\p{L}+/,
 /(?:no (?:és|són|som|era|es tracta|consisteix|es limita) (?:només|solament|tan sols|simplement)|no (?:només|solament|tan sols) [^.!?\n,]{1,65},? sinó|no (?:és|són|era|es tracta de|volem|busquem|cal|hi ha) [^.!?\n,]{1,45}, sinó)/,
 /(?:(?:el|la|els|les|un|una) [\p{L}·-]+|i (?:ara|això)|per què|com|què (?:passa|cal fer))\?(?= \p{Lu})/u,
@@ -1343,7 +1343,7 @@ add(27,m.index,m[0].length);return false;
 if(/^\s*(?:els|les) (?:alumnes|estudiants|docents|professors|professores|persones|famílies|infants|grups|participants|equips)\s+$/iu.test(left)&&/^(?:assistint|participant|treballant|fent|cursant|estudiant|utilitzant|vivint|arribant|entrant|sortint|presentant|preparant)$/iu.test(m[0])&&/\s(?:han de|han d’|necessiten|poden|podran|hauran|rebran|tenen|són|cal que|es consideren|portaran)(?!\p{L})/iu.test(right)){
 add(28,m.index,m[0].length);return false;
 }
-if(/(?:^|\s)(?:cartells?|missatges?|cartes|carta|documents?|escrits?|avisos|avís|bans?|resolucions?|ordres?|sentències|sentència|correus?)\s+$/iu.test(left)&&/^(?:anunciant|indicant|informant|comunicant|avisant|explicant|demanant|convocant|prohibint|autoritzant|recordant|especificant|detallant|confirmant)$/iu.test(m[0])){
+if(/(?:^|\s)(?:taulers?|pòsters?|panells?|plafó|plafons|rètols?|notíc(?:ia|ies)|anuncis?|fullets?|circulars?|notes?|informes?|comunicats?|pancartes?|cartells?|missatges?|cartes|carta|documents?|escrits?|avisos|avís|bans?|resolucions?|ordres?|sentències|sentència|correus?)\s+$/iu.test(left)&&/^(?:descrivint|resumint|recollint|presentant|advertint|assenyalant|anunciant|indicant|informant|comunicant|avisant|explicant|demanant|convocant|prohibint|autoritzant|recordant|especificant|detallant|confirmant)$/iu.test(m[0])){
 add(29,m.index,m[0].length);return false;
 }
 const consequence=/^(?:provoc|caus|gener|ocasion|origin|comport|permet|imped|oblig|afavor|facilit|contribu|aconsegu|deix|don|result|deriv|desencaden|augment|redu|millor|produ|destac|mostr|reflect|port|convert|fent|creant|arrib|obten|rebent|guany|perdent|acabant|morint|trencant|sent|essent)/iu.test(m[0]);
@@ -1352,9 +1352,9 @@ return (consequence&&/[,;]\s*$|(?:tot) +$/iu.test(left))||/(?:després|més tard
 scan(25,/(?<!\p{L})(?:crec|creiem|penso|pensem|considero|considerem|suposo|suposem|sembla|espero|esperem|espera|esperen|demana|demanen|diu|diuen|afirma|afirmem|recordeu|preguem|demanem|volem|suggereix|sabem|entenc|entenen|confio|opino|opinem|indica|vull|sé|assegura|sospito|recomanem|agrairem|demano|confirma|mostra|demostra) +(?:(?:el|la|els|les|en|aquest|aquesta|aquests|aquestes) +[\p{L}·’]+ +|l’[\p{L}·]+ +|(?:jo|tu|ell|ella|nosaltres|vosaltres|ells|elles|això|tothom|avui|demà) +)?(?:no +)?(?:hi +|ens +|us +|es +|ho +|s’)?(?:és|són|som|serà|seran|era|eren|sigui|siguin|sigueu|està|estan|estem|estigui|cal|caldria|caldrà|falta|falten|tinc|tenim|té|tenen|ha|han|hem|heu|has|hagi|havia|hauríem|hauria|pot|puc|poden|podem|podria|podríem|va|van|vam|farà|fa|fan|fas|funciona|vindrà|vindran|val|plourà|plou|vol|vols|vull|sap|agrada|convé|necessita|necessiten|necessito|necessites|funcionarà|millorarà|podreu|podran|anirà|arribarà|vindrà|seria|anem|tindrem|[\p{L}·]{3,}(?:em|eu|im|iu|essin|aran|irem|arà|in))(?!\p{L})/giu,m=>!/\bque\b/iu.test(m[0]));
 scan(26,/(?<![\p{L}’])(?:el +propi|la +pròpia|els +propis|les +pròpies) +[\p{L}·’–-]+(?!\p{L})/giu,m=>! / (?:de|del|dels|a|o|i|és|en|que|per|amb|com|d’\p{L}+|[aeiou]ls?)$/iu.test(m[0]));
 // Avisos orientatius. Limitem la cerca als contextos amb indicis sintàctics.
-scan(30,/(?<![\p{L}’])(?:triar|escollir|comprar|agafar|portar|necessitar|tenir|voler|llegir|preparar|demanar|fer|tria|trio|triem|escull|escollim|compro|compra|comprem|agafo|agafa|portem|necessit(?:o|a|em|en|eu)|tinc|tens|té|tenim|teniu|tenen|vull|vols|vol|volem|volen|llegeixo|demano|(?:comprar|triar|portar|agafar|llegir|demanar|preparar|escollir)(?:é|às|à|em|eu|an))\s+(?:un|una|dos|dues|tres|quatre|cinc|sis|set|vuit|nou|deu|\d+)(?=\s*(?:$|[.,;?!]))/giu,m=>{
+scan(30,/(?<![\p{L}’])(?:seleccion(?:ar|o|em|eu|en|at|arà|arem|aré)|reserv(?:ar|o|em|eu|en|at|aré|arem)|(?:tri|compr|agaf|prepar|port|deman|encarreg|guard|des|lliur)at|escollit|llegit|triar|escollir|comprar|agafar|portar|necessitar|tenir|voler|llegir|preparar|demanar|fer|tria|trio|triem|escull|escollim|compro|compra|comprem|agafo|agafa|portem|necessit(?:o|a|em|en|eu)|tinc|tens|té|tenim|teniu|tenen|vull|vols|vol|volem|volen|llegeixo|demano|(?:comprar|triar|portar|agafar|llegir|demanar|preparar|escollir)(?:é|às|à|em|eu|an))\s+(?:un|una|dos|dues|tres|quatre|cinc|sis|set|vuit|nou|deu|\d+)(?=\s*(?:$|[.,;?!]|per (?:a |al |als |la |les |l’|el |demà|avui|després|[\p{L}·]+(?:ar|er|re|ir)(?!\p{L}))|(?:aquesta|aquest) (?:tarda|matí|nit|vespre|setmana)|més(?=[.,;?!]|$)))/giu,m=>{
 const prefix=s.slice(Math.max(0,m.index-65),m.index).split(/[.!?;\n]/).pop();
-return !/(?:^|[^\p{L}])(?:en +(?:\p{L}+ +){0,2}|n’\p{L}+ +(?:de +)?|(?:un|una|el|la) +)$/iu.test(prefix);
+return !/(?:^|[^\p{L}])(?:en +(?:\p{L}+ +){0,2}|n’\p{L}+ +(?:(?:de|pogut|volgut|hagut de) +)?|(?:un|una|el|la) +)$/iu.test(prefix);
 });
 scan(31,/(?<!\p{L})incloent(?![-\p{L}])(?= +[\p{L}\d])/giu,m=>{
 const left=s.slice(0,m.index).split(/[.!?;\n]/).pop();
@@ -1484,7 +1484,7 @@ function expressiveDash(h){
 for(const [i,h] of prose.entries()){
  const nearby=[prose[i-1],prose[i+1]].some(k=>k&&Math.abs(k.word-h.word)<=60);
  if(!h.spacing&&expressiveDash(h)&&!(nearby&&h.id!==42))continue;
- if(h.spacing||nearby||h.id===43||h.id===45||h.id===41&&/—(?:i |amb |però |només |si |sobretot )/iu.test(h.fragment)){
+ if(h.spacing||nearby||h.id===43||h.id===45||h.id===41&&/—(?:i |amb |però |només |si |sobretot |excepte |tret d[’e]|llevat d[’e]|a excepció d[’e]|sempre que |fora d[’e]|a condició que )/iu.test(h.fragment)){
   hits.push({...h,nearby,uses:prose.length,words:wordCount});
  }
 }
@@ -1509,22 +1509,43 @@ function pertinent(h){
  case 12:
   return !/["“”\n]/u.test(part);
  case 15:
+  if(/(?:a (?:la|les) |a dos quarts |a un quart )[^,;\n]{1,28}, sinó (?:a (?:la|les) |a (?:un|dos|tres) quarts? )/iu.test(part+next.split(/[.!?;\n]/u)[0]))return false;
   return !(/\bsinó/iu.test(part)&&rectificacio(part+next.split(/[.!?;\n]/u)[0].slice(0,30)));
  case 17:
+  // Quan el text enumera productes o materials, la llista pot ser un inventari.
+  if(/(?:veureu|veuràs|veiem|hi veig|necessitava|necessitaven|necessita|necessiten|trobareu|trobaràs|ofereix(?:en)?|prepar(?:ar|en|em|eu|at)|comprat|repart(?:ir|it)|recoll(?:ir|it)|venem|venen|inclou(?:en)?|conté|contenen|porteu|portem|porta|comprem|comprar|necessitem|necessiteu|cal portar|hi ha|ens calen|repartim|servim|serveix|vam comprar|hem comprat)\s+$/iu.test(prev))return false;
   // Els noms de criteris independents no són una sèrie d’adjectius redundants.
   return !/(?:\p{L}+(?:ció|sió|itat|esa|ència|ància|isme|ment|atge|ura)), \p{L}+(?:ció|sió|itat|esa|ència|ància|isme|ment|atge|ura) (?:i|o) \p{L}+(?:ció|sió|itat|esa|ència|ància|isme|ment|atge|ura)$/iu.test(part);
  case 18:{
+  if(/^(?:de |del |dels |d’)(?:(?:la|les) |l’)?(?:visit(?:a|es)|excursió|excursions|arribad[ae]s?|retorn|tornada|accés|assistència|viatges?|entrad[ae]s?|inscripcions|inscripció|participació|pujada|baixada|anada|estada|trasllat) (?:a|al|als) /iu.test(part))return false;
+  if(/^d’aquí\s+(?:a|al|als)\s/iu.test(part))return false;
+  if(/ (?:que|i|però|mentre|sobre|amb|entre|quan|havien|havia|van|vaig|vam|heu|hem|han|podem|poden|podreu|podran|haurem|hauran|cal|volen|volem|es|s’ha|s’han|quedat|arribat|situat|situada|ubicat|ubicada) /iu.test(part))return false;
+  // Amb un verb de desplaçament o un itinerari, els extrems solen ser llocs.
+  const approach=prev.split(/[.!?;\n,]/u).pop();
+  const journey=prev.split(/[.!?;\n]/u).pop();
+  if(/(?:camí|ruta|trajecte|recorregut|tram|itinerari)\s*,\s*$/iu.test(journey))return false;
+  if(/(?:^| )(?:banc|grup|ramat|colla|estol|equip|parella|munió|conjunt|parell|manat|capsa|pila|munt|grapat|bossa|capses|caixa|carpeta|ampolla)\s+$/iu.test(approach)&&!/(?:temes|competències|disciplines|àmbits|assumptes|continguts|activitats|qüestions)/iu.test(part))return false;
+  const route=/(?:^|[ ’])(?:anar|anem|aneu|anir\p{L}*|anava|anaven|anat|vaig|vinc|venim|venen|venia|vingut|venir|torn\p{L}+|marx\p{L}+|camin\p{L}+|viatj\p{L}+|recórrer|recorre|recorregut|desplaç\p{L}+|passej\p{L}+|portar|arribar|traslladar|sortir|travessar|baixar|pujar|ruta|trajecte|camí|itinerari|autobús|autocar|tren|bus|línia|tram|excursió|vol)(?:\s+[\p{L}·’]+){0,3}\s+$/iu.test(approach);
+  if(route&&!/(?:temes|competències|disciplines|àmbits|assumptes|continguts|activitats|qüestions)/iu.test(approach))return false;
+  if(/ (?:a|al|als) (?:peu|peus|temps|punt|terme|càrrec|vista|través|partir|mitges|prop|casa|bord|fora|dins|l’altra|l’altre)$/iu.test(part)&&!/^de cap a peus$/iu.test(part))return false;
   if(/(?:\p{L}+(?:ar|er|ir|re)-(?:la|les|lo|los|hi|ne|nos|li|ho|se)|\p{L}+ment) (?:a|al|als) /iu.test(part))return false;
   const endpoints=part.toLowerCase().replace(/^des /,'').replace(/^(?:de |del |dels |d’)(?:(?:la|les) |l’)?/u,'').split(/ (?:fins )?(?:al |als |a (?:(?:la|les) |l’)?)/u);
   const [a,b]=endpoints;
   if(!b)return true;
-  const scales=[['lleu','moderada','moderat','greu','molt greu','crític','crítica'],['baix','mitjà','alt'],['baixa','mitjana','alta'],['fàcil','difícil'],['mínim','màxim'],['mínima','màxima'],['cap','peus'],['dalt','baix'],['principi','fi'],['llavor','germinació','brot','plàntula','planta','arbre','flor','fruit'],['infància','adolescència','joventut','maduresa','vellesa'],['esborrany','versió final','publicació']];
+  const scales=[['fluix','moderat','fort','molt fort','intens'],['feble','moderat','intens'],['fred','tebi','calent'],['lent','ràpid'],['clar','fosc'],['lleu','moderada','moderat','greu','molt greu','crític','crítica'],['baix','mitjà','alt'],['baixa','mitjana','alta'],['fàcil','difícil'],['mínim','màxim'],['mínima','màxima'],['cap','peus'],['dalt','baix'],['principi','fi'],['llavor','germinació','brot','plàntula','planta','arbre','flor','fruit'],['infància','adolescència','joventut','maduresa','vellesa'],['esborrany','versió final','publicació']];
   return !scales.some(g=>g.includes(a)&&g.includes(b));
  }
  case 20:
  case 19:
+  if(/(?:pont|clau|motor|cor) /iu.test(part)){
+   const obj=(part+next).replace(/^.*?(?:pont|clau|motor|cor) (?:del |dels |de |d’)(?:la |les |l’)?/iu,'');
+   if(/^(?:fusta|pedra|ferro|maó|formigó|metall|acer|plàstic|vidre|alumini|llautó|corda|cambra|veus|nens|nenes|cantaires|gospel|gòspel|gasolina|benzina|dièsel|combustió|vapor|pas|sol|fa|re|do)(?!\p{L})/iu.test(obj))return false;
+   if(/pont /iu.test(part)&&/(?:travessar|creuar|creuem|travess\p{L}+|passar per|construir|sota|damunt|vora) +$/iu.test(prev))return false;
+  }
   return !(/clau/iu.test(part)&&/^\s*(?:la |el |l’)?(?:casa|porta|pis|pany|cotxe|garatge|bústia|armari|habitació|taquilla|magatzem|oficina|despatx)(?!\p{L})/iu.test((part+next).replace(/^.*?clau (?:del|dels|de) /iu,"")));
  case 22:
+  // Els camps breus separats tipogràficament poden començar amb majúscula.
+  if(/(?:\s[•·|▪]\s.*){2}/u.test(part)&&part.split(/\s[•·|▪]\s/u).every(c=>!/\s\p{Lu}\p{Ll}/u.test(c)))return false;
   if(/:\s+\p{Lu}\p{Ll}+(?:, \p{Lu}\p{Ll}+)* i \p{Lu}\p{Ll}+$/u.test(part))return false;
   if(/(?:^| )(?:[Ee]n|[Ll]a|[Ee]l|[Aa]mb|[Aa]) \p{Lu}\p{Ll}+ (?:hi |va |ha |no |és |i |es |té |diu |van )/u.test(part)&&/\b(?:va|van|ha|han|hi|no|diu)\b/u.test(part))return false;
   // Una capçalera breu amb article i dos noms admet la lectura de nom propi.
@@ -1533,6 +1554,9 @@ function pertinent(h){
   return !/(?:vendre|venc|ven|venen|venut|comprar|comprat|obrir|obert|fundar|fundat|crear|creat|construir|construït|gestionar|gestiona|dirigir|dirigeix|tenir|té|tenen|perdre|perdut|recuperar|recuperat|defensar|defensa|expressar|expressa|publicar|publicat|escriure|escrit) +$/iu.test(prev);
  case 47:
   return !/(?:vergonya|em (?:feia|fa|va fer) (?:por|cosa)|em costa (?:dir|admetre|confessar)|no (?:m’atrevia|gosava|he gosat)|vaig mentir|et vaig enganyar|m’avergonyeix)/iu.test(next.split(/[.!?\n]/u)[0]);
+ case 108:
+  if(/^\s*(?:gràcies|moltes gràcies|agraïments|salutacions|una abraçada|atentament|cordialment|fins (?:aviat|demà|dilluns|divendres)|una salutació)(?!\p{L})/iu.test(part.slice(1)))return false;
+  return true;
  case 102:
   return !/(?:perquè|ja que|només queda|l’únic que (?:queda|falta)|ja (?:ha|hem|han) resolt)/iu.test(local);
  case 137:
