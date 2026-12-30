@@ -24,7 +24,7 @@ Llegiu també el contrast en ordre invers, com a "Una proposta, no una ordre". M
 
 ## 4. Valoració afegida al final
 
-[Claude-isms, setembre (4)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa ampliada — [Importància sense justificació](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html)
+[Claude-isms, setembre (4)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa ampliada — [Importància sense justificació (importància sense justificació)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html?v=variants#cas-importancia-sense-justificacio)
 
 Si un titular acaba amb "i això importa", expliciteu a qui afecta el canvi.
 
@@ -54,7 +54,7 @@ Compareu diverses frases seguides. Si tots els guions introdueixen una causa, pr
 
 ## 9. Eco de l’encàrrec
 
-[Claude-isms, setembre (9)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa nova — [Repetició de l’encàrrec abans de respondre](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/eco-de-l-encarrec.html)
+[Claude-isms, setembre (9)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa nova — [Introduccions que repeteixen informació (repetició de l’encàrrec abans de respondre)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/anunci-abans-del-contingut.html?v=variants#cas-eco-de-l-encarrec)
 
 Una reformulació pot ser útil si fixa una condició ambigua abans de començar la feina.
 
@@ -66,13 +66,13 @@ A "val la pena assenyalar que demà tanquem", la data orienta millor el lector q
 
 ## 11. Retorn sense informació nova
 
-[Claude-isms, setembre (11)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa ampliada — [Importància atribuïda a posteriori](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-atribuida-a-posteriori.html)
+[Claude-isms, setembre (11)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa ampliada — [Importància sense justificació (importància atribuïda a posteriori)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html?v=variants#cas-importancia-atribuida-a-posteriori)
 
 Després de "i justament per això", busqueu la conseqüència concreta que encara no s’havia explicat.
 
 ## 12. Alternativa imaginada
 
-[Claude-isms, setembre (12)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa nova — [Alternatives que ningú no ha plantejat](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/alternativa-suposada.html)
+[Claude-isms, setembre (12)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa nova — [Contrastos amb posicions inventades (alternatives que ningú no ha plantejat)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/objeccio-inventada.html?v=variants#cas-alternativa-suposada)
 
 Identifiqueu qui havia proposat l’opció descartada o en quina situació seria plausible.
 
@@ -96,7 +96,7 @@ En una acta, "el trimestre ha decidit" pot amagar qui pren l’acord. En un cont
 
 ## 16. Veredicte anunciat
 
-[Claude-isms, setembre (16)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa ampliada — [Revelació preparada](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html)
+[Claude-isms, setembre (16)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa ampliada — [Informació que es fa esperar (revelació preparada)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html?v=variants#cas-revelacio-preparada)
 
 Llegiu el text sense "ja tenim el veredicte". Conserveu l’anunci si situa una votació o un concurs real.
 
@@ -108,7 +108,7 @@ Si després de donar la raó ve un elogi de la pròpia solució, reviseu cada af
 
 ## 18. Marc narratiu imposat
 
-[Claude-isms, setembre (18)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa ampliada — [Distància entre el subjecte i el verb](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/distancia-entre-el-subjecte-i-el-verb.html)
+[Claude-isms, setembre (18)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) — Fitxa ampliada — [Incisos que separen parts de la frase (distància entre el subjecte i el verb)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/distancia-entre-el-subjecte-i-el-verb.html?v=variants#cas-distancia-entre-el-subjecte-i-el-verb)
 
 Localitzeu el verb principal. Si costa arribar-hi perquè la frase imita una narració aliena al tema, separeu el marc de l’acció.
 
@@ -120,7 +120,7 @@ Una negació seguida d’una afirmació pot rectificar una dada prèvia. Comprov
 
 ## 20. Prioritat declarada
 
-[Claude-isms, setembre (20)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Importància sense justificació](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html)
+[Claude-isms, setembre (20)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Importància sense justificació (importància sense justificació)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html?v=variants#cas-importancia-sense-justificacio)
 
 Si el text diu "la qüestió de debò", expliqueu per quin criteri té prioritat.
 
@@ -132,7 +132,7 @@ Una taula pot mostrar dades per convenció. Si sembla decidir què cal fer, iden
 
 ## 22. Nom retingut
 
-[Claude-isms, setembre (22)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Nom ajornat](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/nom-ajornat.html)
+[Claude-isms, setembre (22)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Informació que es fa esperar (nom ajornat)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html?v=variants#cas-nom-ajornat)
 
 Substituïu "una cosa" pel nom que apareix després i comproveu si encara cal la segona frase.
 
@@ -144,19 +144,19 @@ Un títol que es llegeix fora de context ha de permetre trobar el tema a l’ín
 
 ## 24. Dos punts per crear expectació
 
-[Claude-isms, setembre (24)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Anuncis que repeteixen el contingut](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/anunci-abans-del-contingut.html)
+[Claude-isms, setembre (24)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Introduccions que repeteixen informació (anuncis que repeteixen el contingut)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/anunci-abans-del-contingut.html?v=variants#cas-anunci-abans-del-contingut)
 
 A "La dada que faltava: dotze baixes", valoreu si el primer tram identifica realment la dada o només en prepara l’efecte.
 
 ## 25. Referent ocult al final
 
-[Claude-isms, setembre (25)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Nom ajornat](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/nom-ajornat.html)
+[Claude-isms, setembre (25)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Informació que es fa esperar (nom ajornat)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html?v=variants#cas-nom-ajornat)
 
 Si el text acaba amb "només un és car", comproveu que el lector pugui identificar quin sense haver de refer el càlcul.
 
 ## 26. Fragments amb solemnitat
 
-[Claude-isms, setembre (26)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Successió de fragments paral·lels](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/fragments-parallels.html)
+[Claude-isms, setembre (26)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Fragments nominals en paral·lel (successió de fragments paral·lels)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/estructures-nominals-bimembres.html?v=variants#cas-fragments-parallels)
 
 Compareu "Dos grups. Una aula." amb una frase que digui si comparteixen l’espai o hi van per torns.
 
@@ -174,25 +174,25 @@ Un elogi a una altra versió és informatiu si diu quina ambigüitat resol.
 
 ## 29. Represa teatral de l’obertura
 
-[Claude-isms, setembre (29)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Revelació preparada](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html)
+[Claude-isms, setembre (29)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Informació que es fa esperar (revelació preparada)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html?v=variants#cas-revelacio-preparada)
 
 Si es recupera la frase final del capítol anterior, expliqueu què permet entendre ara.
 
 ## 30. Exageració de magnitud
 
-[Claude-isms, setembre (30)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Elogis genèrics i vocabulari de prestigi](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/vocabulari-de-prestigi.html)
+[Claude-isms, setembre (30)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) — Fitxa ampliada — [Elogis genèrics i to publicitari (elogis genèrics i vocabulari de prestigi)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/vocabulari-de-prestigi.html?v=variants#cas-vocabulari-de-prestigi)
 
 Davant de "desplom", compareu el valor inicial amb el final i conserveu la unitat de mesura.
 
 ## 31. Metàfora espacial
 
-[Claude-isms, setembre (31)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Metàfores per situar una dificultat](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/metafores-que-situen-una-dificultat.html)
+[Claude-isms, setembre (31)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Metàfores que substitueixen l’explicació (metàfores per situar una dificultat)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/metafora-que-substitueix-lexplicacio.html?v=variants#cas-metafores-que-situen-una-dificultat)
 
 Si "el punt de fricció" és una incompatibilitat d’horaris, digueu quines franges coincideixen.
 
 ## 32. Suspens amb dos punts
 
-[Claude-isms, setembre (32)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Suspens en una explicació](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/suspens-en-una-explicacio.html)
+[Claude-isms, setembre (32)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Informació que es fa esperar (suspens en una explicació)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html?v=variants#cas-suspens-en-una-explicacio)
 
 En un avís d’incidència, avanceu la causa si permet actuar abans.
 
@@ -210,7 +210,7 @@ Comproveu si la resposta breu concreta la causa o només en repeteix l’anunci.
 
 ## 35. Objecció atribuïda al lector
 
-[Claude-isms, setembre (35)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Refutació d’una objecció inventada](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/objeccio-inventada.html)
+[Claude-isms, setembre (35)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Contrastos amb posicions inventades (refutació d’una objecció inventada)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/objeccio-inventada.html?v=variants#cas-objeccio-inventada)
 
 Distingiu una pregunta recollida en una reunió d’una rèplica imaginada per qui escriu.
 
@@ -222,7 +222,7 @@ Compteu els incisos complets i separeu-los de les ratlles de diàleg. El llindar
 
 ## 37. Preàmbul
 
-[Claude-isms, setembre (37)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Entradeta que repeteix l’índex](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/entradeta-que-repeteix-lindex.html)
+[Claude-isms, setembre (37)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Introduccions que repeteixen informació (entradeta que repeteix l’índex)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/anunci-abans-del-contingut.html?v=variants#cas-entradeta-que-repeteix-lindex)
 
 Un índex llarg pot orientar. En una instrucció breu, proveu de començar pel primer pas.
 
@@ -241,7 +241,7 @@ Vocabulari de desenvolupadors.
 
 ## 40. Lèxic recurrent
 
-[Claude-isms, setembre (40)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Elogis genèrics i vocabulari de prestigi](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/vocabulari-de-prestigi.html)
+[Claude-isms, setembre (40)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) — Fitxa ampliada — [Elogis genèrics i to publicitari (elogis genèrics i vocabulari de prestigi)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/vocabulari-de-prestigi.html?v=variants#cas-vocabulari-de-prestigi)
 
 Busqueu quina propietat observable distingeix una solució dita "robusta" d’una que ha fallat.
 
@@ -295,7 +295,7 @@ Si "el problema és real" respon a un dubte documentat, indiqueu quina observaci
 
 ## 49. Desenllaç anunciat
 
-[Claude-isms, setembre (49)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Revelació preparada](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html)
+[Claude-isms, setembre (49)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Informació que es fa esperar (revelació preparada)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html?v=variants#cas-revelacio-preparada)
 
 En una explicació, "ara ve la sorpresa" pot retardar la dada que permet entendre el resultat.
 
@@ -325,7 +325,7 @@ En un discurs, repetir l’inici pot ajudar a recordar les demandes. En una acta
 
 ## 54. Exclusivitat
 
-[Claude-isms, setembre (54)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Importància sense justificació](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html)
+[Claude-isms, setembre (54)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Importància sense justificació (importància sense justificació)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html?v=variants#cas-importancia-sense-justificacio)
 
 Si es diu "l’únic criteri que compta", identifiqueu per a quina decisió i segons quina norma.
 
@@ -343,7 +343,7 @@ Separeu les preguntes d’una entrevista de les que només preparen una resposta
 
 ## 57. Gir anunciat
 
-[Claude-isms, setembre (57)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Revelació preparada](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html)
+[Claude-isms, setembre (57)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Informació que es fa esperar (revelació preparada)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html?v=variants#cas-revelacio-preparada)
 
 Substituïu "aquí ve el gir" per la condició que modifica el resultat.
 
@@ -355,7 +355,7 @@ Distingiu la retirada efectiva d’un recurs de l’opinió que ha quedat antiqu
 
 ## 59. Importància retrospectiva
 
-[Claude-isms, setembre (59)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Importància atribuïda a posteriori](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-atribuida-a-posteriori.html)
+[Claude-isms, setembre (59)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Importància sense justificació (importància atribuïda a posteriori)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html?v=variants#cas-importancia-atribuida-a-posteriori)
 
 Si el relat explica per què una decisió va importar, identifiqueu la conseqüència que va tenir.
 
@@ -387,7 +387,7 @@ En un diàleg, "mira" pot demanar el torn. Reviseu-lo si només reclama credibil
 
 ## 64. Prioritat subjectiva
 
-[Claude-isms, setembre (64)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Importància sense justificació](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html)
+[Claude-isms, setembre (64)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Importància sense justificació (importància sense justificació)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html?v=variants#cas-importancia-sense-justificacio)
 
 Manteniu la primera persona si "el que em preocupa" expressa una preferència individual.
 
@@ -399,7 +399,7 @@ Una llista de tres materials necessaris és precisa encara que vagi després de 
 
 ## 66. Paraules prestigioses
 
-[Claude-isms, setembre (66)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Elogis genèrics i vocabulari de prestigi](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/vocabulari-de-prestigi.html)
+[Claude-isms, setembre (66)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Elogis genèrics i to publicitari (elogis genèrics i vocabulari de prestigi)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/vocabulari-de-prestigi.html?v=variants#cas-vocabulari-de-prestigi)
 
 Si "minuciós" descriu un procediment, indiqueu què s’ha revisat i amb quin detall.
 
@@ -417,7 +417,7 @@ A "serveix de recordatori", valoreu si el text explica una funció real o simple
 
 ## 69. Paper decisiu
 
-[Claude-isms, setembre (69)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Importància sense justificació](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html)
+[Claude-isms, setembre (69)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Importància sense justificació (importància sense justificació)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/importancia-sense-justificacio.html?v=variants#cas-importancia-sense-justificacio)
 
 Si s’afirma que un canvi és decisiu, especifiqueu quin resultat depèn d’aquest canvi.
 
@@ -447,13 +447,13 @@ Separeu la valoració del fet i manteniu-ne l’autoria si consta a l’original
 
 ## 74. To turístic
 
-[Claude-isms, setembre (74)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Llenguatge de fullet publicitari](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/llenguatge-de-fullet-publicitari.html)
+[Claude-isms, setembre (74)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Elogis genèrics i to publicitari (llenguatge de fullet publicitari)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/vocabulari-de-prestigi.html?v=variants#cas-llenguatge-de-fullet-publicitari)
 
 Feu explícit si l’elogi és una opinió de qui ha visitat el lloc o una afirmació de la guia.
 
 ## 75. Marques de conversa
 
-[Claude-isms, setembre (75)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Restes de conversa amb l’assistent](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/restes-de-conversa-amb-lassistent.html)
+[Claude-isms, setembre (75)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) — Fitxa ampliada — [Restes de la preparació del text (restes de conversa amb l’assistent)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/restes-de-conversa-amb-lassistent.html?v=variants#cas-restes-de-conversa-amb-lassistent)
 
 Reviseu també els avisos sobre el límit de coneixement del model que hagin passat al document final.
 
@@ -477,7 +477,7 @@ Demaneu a dues persones que expliquin el vincle entre les frases. Si n’inferei
 
 ## 79. Metàfora convencional
 
-[Claude-isms, setembre (79)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#5-whole-text-tells) — Fitxa ampliada — [Metàfora que substitueix l’explicació](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/metafora-que-substitueix-lexplicacio.html)
+[Claude-isms, setembre (79)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#5-whole-text-tells) — Fitxa ampliada — [Metàfores que substitueixen l’explicació (metàfora que substitueix l’explicació)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/metafora-que-substitueix-lexplicacio.html?v=variants#cas-metafora-que-substitueix-lexplicacio)
 
 Dues imatges diferents poden repetir la mateixa idea. Comproveu quina propietat del fenomen explica la metàfora.
 
@@ -489,7 +489,7 @@ Busqueu qui pot executar cada acció. Si l’agent es desconeix, conserveu la in
 
 ## 81. Càrrega inicial
 
-[Claude-isms, setembre (81)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) — Fitxa ampliada — [Distància entre el subjecte i el verb](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/distancia-entre-el-subjecte-i-el-verb.html)
+[Claude-isms, setembre (81)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) — Fitxa ampliada — [Incisos que separen parts de la frase (distància entre el subjecte i el verb)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/distancia-entre-el-subjecte-i-el-verb.html?v=variants#cas-distancia-entre-el-subjecte-i-el-verb)
 
 Proveu de situar un subjecte breu al costat del verb i traslladar la precisió al final.
 
@@ -501,13 +501,13 @@ Comenceu per la dada que connecta amb el paràgraf anterior i presenteu després
 
 ## 83. Llargada segons la tasca
 
-[Claude-isms, setembre (83)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) — Fitxa nova — [Condicions entre el verb i el complement](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/verb-i-complement.html)
+[Claude-isms, setembre (83)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) — Fitxa nova — [Incisos que separen parts de la frase (condicions entre el verb i el complement)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/distancia-entre-el-subjecte-i-el-verb.html?v=variants#cas-verb-i-complement)
 
 Les xifres angleses no fixen un límit català. Comproveu si cal rellegir per relacionar l’acció amb l’objecte.
 
 ## 84. Acció expressada amb un verb
 
-[Claude-isms, setembre (84)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) — Fitxa ampliada — [Nominalitzacions en consignes](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/nominalitzacions-en-consignes.html)
+[Claude-isms, setembre (84)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) — Fitxa ampliada — [Nominalitzacions en títols i consignes (nominalitzacions en consignes)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/nominalitzacions-en-consignes.html?v=variants#cas-nominalitzacions-en-consignes)
 
 En una consigna, proveu una forma verbal directa. El temps verbal ha de conservar la cronologia original.
 
@@ -603,7 +603,7 @@ Si totes les vinyetes repeteixen l’etiqueta al text, conserveu només la versi
 
 ## 100. Abast excessiu d’una dada
 
-[Claude-isms, desembre (100)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) — Fitxa ampliada — [Generalitzacions a partir d’una mostra](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/abast-duna-conclusio.html)
+[Claude-isms, desembre (100)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) — Fitxa ampliada — [Generalitzacions a partir de dades parcials (generalitzacions a partir d’una mostra)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/abast-duna-conclusio.html?v=variants#cas-abast-duna-conclusio)
 
 Manteniu el denominador i el grup de referència al costat del percentatge.
 
@@ -615,25 +615,25 @@ Indiqueu si la fletxa representa temps transcorregut, una transformació o una i
 
 ## 102. Etiqueta detectivesca
 
-[Claude-isms, desembre (102)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) — Fitxa ampliada — [Suspens en una explicació](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/suspens-en-una-explicacio.html)
+[Claude-isms, desembre (102)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) — Fitxa ampliada — [Informació que es fa esperar (suspens en una explicació)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/revelacio-preparada.html?v=variants#cas-suspens-en-una-explicacio)
 
 Si "la prova definitiva" precedeix un fragment del registre, expliqueu quina hipòtesi permet descartar.
 
 ## 103. Diferència magnificada
 
-[Claude-isms, desembre (103)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa ampliada — [Elogis genèrics i vocabulari de prestigi](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/vocabulari-de-prestigi.html)
+[Claude-isms, desembre (103)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa ampliada — [Elogis genèrics i to publicitari (elogis genèrics i vocabulari de prestigi)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/vocabulari-de-prestigi.html?v=variants#cas-vocabulari-de-prestigi)
 
 Descriviu què es fa de manera diferent abans d’anomenar-ho canvi de paradigma.
 
 ## 104. Distinció sense conseqüències
 
-[Claude-isms, desembre (104)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa nova — [Alternatives que ningú no ha plantejat](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/alternativa-suposada.html)
+[Claude-isms, desembre (104)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa nova — [Contrastos amb posicions inventades (alternatives que ningú no ha plantejat)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/objeccio-inventada.html?v=variants#cas-alternativa-suposada)
 
 Proveu de dir què faria diferent el lector si triés l’altra opció.
 
 ## 105. Preàmbul que retarda l’ajuda
 
-[Claude-isms, desembre (105)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa ampliada — [Entradeta que repeteix l’índex](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/entradeta-que-repeteix-lindex.html)
+[Claude-isms, desembre (105)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa ampliada — [Introduccions que repeteixen informació (entradeta que repeteix l’índex)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/anunci-abans-del-contingut.html?v=variants#cas-entradeta-que-repeteix-lindex)
 
 En una guia d’incidències, poseu primer la instrucció que permet recuperar la feina.
 
@@ -669,7 +669,7 @@ Una reformulació es justifica si aporta una definició o un exemple que facilit
 
 ## 111. Relació interrompuda
 
-[Claude-isms, desembre (111)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa nova — [Condicions entre el verb i el complement](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/verb-i-complement.html)
+[Claude-isms, desembre (111)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa nova — [Incisos que separen parts de la frase (condicions entre el verb i el complement)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/distancia-entre-el-subjecte-i-el-verb.html?v=variants#cas-verb-i-complement)
 
 Si entre el verb i el complement hi ha una condició extensa, llegiu-la al començament i compareu-ne l’abast.
 
@@ -687,7 +687,7 @@ Si l’original no diu si s’ha fet una prova, no afegiu "no ho he comprovat" p
 
 ## 114. Notes de procés
 
-[Claude-isms, desembre (114)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa ampliada — [Restes del procés de preparació](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/restes-del-proces-de-preparacio.html)
+[Claude-isms, desembre (114)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) — Fitxa ampliada — [Restes de la preparació del text (restes del procés de preparació)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/restes-de-conversa-amb-lassistent.html?v=variants#cas-restes-del-proces-de-preparacio)
 
 Busqueu recordatoris com "la resta queda igual" que depenen d’un esborrany anterior.
 
@@ -699,13 +699,13 @@ Indiqueu què trobarà el lector al destí i per a quina tasca ho necessita.
 
 ## 116. Repetició del títol
 
-[Claude-isms, desembre (116)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#9-from-the-ste80-humanizer) — Fitxa nova — [Primera frase que repeteix el títol](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/eco-del-titol.html)
+[Claude-isms, desembre (116)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#9-from-the-ste80-humanizer) — Fitxa nova — [Introduccions que repeteixen informació (primera frase que repeteix el títol)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/anunci-abans-del-contingut.html?v=variants#cas-eco-del-titol)
 
 La primera frase sota l’encapçalament hauria de permetre avançar en la lectura.
 
 ## 117. Comentari sobre el document
 
-[Claude-isms, desembre (117)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#9-from-the-ste80-humanizer) — Fitxa ampliada — [Anuncis que repeteixen el contingut](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/anunci-abans-del-contingut.html)
+[Claude-isms, desembre (117)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#9-from-the-ste80-humanizer) — Fitxa ampliada — [Introduccions que repeteixen informació (anuncis que repeteixen el contingut)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/anunci-abans-del-contingut.html?v=variants#cas-anunci-abans-del-contingut)
 
 Si la taula ja és visible, destaqueu la comparació que se’n desprèn. Manteniu les referències útils per navegar.
 
@@ -735,7 +735,7 @@ Desplegueu els noms creats per agrupar conceptes i expliqueu quina relació tene
 
 ## 122. Història privada del treball
 
-[Claude-isms, desembre (122)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#10-from-the-write-for-humans-skill) — Fitxa ampliada — [Restes del procés de preparació](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/restes-del-proces-de-preparacio.html)
+[Claude-isms, desembre (122)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#10-from-the-write-for-humans-skill) — Fitxa ampliada — [Restes de la preparació del text (restes del procés de preparació)](https://miquelangelfuentes.github.io/amb-veu-propia/patrons/restes-de-conversa-amb-lassistent.html?v=variants#cas-restes-del-proces-de-preparacio)
 
 Una decisió de maquetació pot ser útil en una memòria de disseny i sobrar en la guia d’ús.
 

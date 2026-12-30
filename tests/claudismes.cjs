@@ -2,7 +2,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const read=f=>fs.readFileSync(path.join(__dirname,'..',f),'utf8');
 const html=read('index.html');
-const analyse=require('node:vm').runInNewContext(html.slice(html.indexOf('const hints=['),html.indexOf('function isCatalan('))+'\nanalyse',{cards:[]});
+const {analyse,variants,groupHits}=require('node:vm').runInNewContext(html.slice(html.indexOf('const variants='),html.indexOf('function isCatalan('))+'\n({analyse,variants,groupHits})',{cards:[]});
 const cases=[
  ['Molt bona pregunta! Dilluns hi haurà classe.','Teniu raó perquè heu comparat les dates.'],
  ['Em demanes que et resumeixi el debat. Hi va haver acord.','Em demanes ajuda amb el calendari.'],
@@ -23,15 +23,16 @@ const cases=[
 ];
 let n=0;
 function check(s,id,want){
- assert.equal(analyse(s).some(h=>h.id===id),want,id+' '+s);
+ assert.equal(analyse(s).some(h=>h.rules?.includes(id)??(h.id===id)),want,id+' '+s);
  n++;
 }
 function plain(s){return s.replace(/<br>/g,'\n').replace(/<[^>]+>/g,'').trim()}
 for(const [i,[yes,no]] of cases.entries()){
  const id=301+i;
  check(yes,id,true);check(no,id,false);
- const file=html.split('id="fitxa-'+id+'" href="')[1].split('?')[0];
- const page=read(file);
+ const v=variants[id];
+ const file=html.split('id="fitxa-'+(v?.group??id)+'"')[1].split('href="')[1].split('?')[0];
+ const page=v?read(file).split('id="'+v.anchor+'"')[1].split('</section>')[0]:read(file);
  const quotes=[...page.matchAll(/<blockquote>(.*?)<\/blockquote>/gs)].map(m=>plain(m[1]));
  assert.equal(quotes.length,4);
  quotes.forEach((s,j)=>check(s,id,j%2===0));
@@ -52,4 +53,16 @@ check('El pati estava tancat. Després vam decidir tornar perquè plovia.',306,f
 check('La classe acaba divendres. És a dir, divendres acaba la classe.',309,true);
 check('Consulteu la guia per revisar les dades.',310,false);
 check('Segons el recompte, la majoria dels grups (6 de 8) van votar.',312,false);
+const combined=groupHits([{id:141,start:0,end:23},{id:5,start:5,end:25},{id:141,start:25,end:36}]);
+assert.equal(combined.length,2);
+assert.deepEqual([...combined[0].rules],[141,5]);
+assert.equal(combined[0].end,25);
+assert.equal(combined[1].id,5);
+for(const [id,v] of Object.entries(variants)){
+ const file=html.split('id="fitxa-'+v.group+'"')[1].split('href="')[1].split('?')[0];
+ const variant=read(file).split('id="'+v.anchor+'"')[1].split('</section>')[0];
+ const pairs=[...variant.matchAll(/<blockquote>(.*?)<\/blockquote>/gs)].map(m=>plain(m[1]));
+ assert.equal(pairs.length,4);
+ pairs.forEach((s,j)=>check(s,+id,j%2===0));
+}
 console.log(n+' comprovacions superades');

@@ -309,3 +309,12 @@ body{width:min(91%,1190px)}
  .topic{grid-template-columns:32px minmax(0,1fr);grid-template-rows:auto auto auto}
  .topic .total{grid-row:3;grid-column:2;justify-content:space-between}
 }
+
+.story .casos{margin:0 0 2rem;padding:.65rem 1rem;border-left:3px solid var(--accent);background:var(--wash,#f8f6f5)}
+.story .casos a{display:block;color:var(--accent);padding:.38rem 0;text-underline-offset:.2em}
+.story .variant{scroll-margin-top:1rem;padding:1.6rem 0 0;margin:0 0 2.4rem}
+.story .variant h2{margin-top:0;color:var(--accent);font-size:clamp(23px,3vw,29px);line-height:1.2}
+.story .variant .intro{font-size:17px}
+.story .variant .exampleTitle{font-size:18px;margin:1.5rem 0 .6rem;color:var(--accent)}
+.story .tornar{display:inline-block;margin-top:1rem;color:var(--accent);font-size:.92rem}
+#variants{scroll-margin-top:1rem}
