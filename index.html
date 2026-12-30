@@ -80,7 +80,7 @@
 <div id="repeats"></div><div id="result"></div><div id="notes"></div>
 <details><summary>Criteris i límits de l’anàlisi</summary>
 <p>Busca variants de les expressions del catàleg i estructures com dues frases nominals seguides o dos extrems units per "del ... al ...". No pot saber si aquests extrems tenen una relació lògica ni si una afirmació està ben fonamentada.</p>
-<p>Per detectar majúscules de títol, posa cada encapçalament en una línia pròpia. El laboratori també revisa les majúscules després dels dos punts. A més, busca gerundis que podrien expressar una conseqüència i possibles omissions de "que". Quan troba "propi" davant d’un nom, el context ajuda a distingir el valor possessiu de l’ús emfàtic.</p>
+<p>Per detectar majúscules de títol, posa cada encapçalament en una línia pròpia. El laboratori també revisa les majúscules després dels dos punts. També assenyala possibles omissions de "que" i alguns gerundis que expressen un resultat o fan de complement d’un nom. Quan troba "propi" davant d’un nom, el context ajuda a distingir el valor possessiu de l’ús emfàtic.</p>
 <p>El recompte agrupa les coincidències de cada fitxa. Dues aparicions ja compten com a repetició. Repetir una fórmula en dues frases seguides pot tenir més pes que fer-ho en dos capítols diferents. Valora si la repetició ajuda a seguir el fil.</p></details></section>
 
 <section id="patrons"><div class="topline"><h2><svg class="ico " aria-hidden="true" viewBox="0 0 24 24">
@@ -418,7 +418,7 @@
 <path stroke="#683c36" fill="none" stroke-width="1.6" d="M12 133h340l-6-5m6 5-6 5"/>
 <circle cx="97" cy="133" r="6" fill="#812e3c"/><circle cx="270" cy="133" r="6" fill="#9b5611"/>
 <g text-anchor="middle"><text x="97" y="158">Lliurar el treball</text><text x="270" y="158">Rebre la nota</text></g></g></svg>
-<p>Què passa primer en cada frase? En quina hi ha dues accions simultànies?</p>
+<p>Fixa’t en l’ordre dels fets. Encara que coincideixin, cal distingir la manera de fer una acció del resultat que té.</p><p>Altres usos que convé revisar</p><ul><li><a href="#ger-cop">Un resultat immediat</a></li><li><a href="#ger-rel">El gerundi en lloc d’una relativa</a></li><li><a href="#ger-text">El contingut d’un cartell o d’un escrit</a></li></ul>
 <ul><li>Vam lliurar el treball divendres, rebent la nota dilluns.</li><li>La canonada es va trencar, provocant la inundació del gimnàs.</li><li>Vam travessar el pati corrent.</li></ul>
 <details><summary>Comprova la relació entre les accions</summary>
 <p><b>Posterioritat</b><br>Vam lliurar el treball divendres i en vam rebre la nota dilluns.</p>
@@ -426,8 +426,20 @@
 <p><b>Conseqüència</b><br>La canonada es va trencar i això va provocar la inundació del gimnàs.</p>
 <p>La inundació és el resultat del trencament. El gerundi adjunt no és acceptable per expressar aquesta conseqüència. La revisió amb "i això" manté explícita la relació causal.</p>
 <p>L’<a href="https://raw.githubusercontent.com/oaustegard/claude-skills/main/declauding/references/register.md">entrada 25 de Declauding</a> descriu un patró anglès en què s’afegeix un comentari al final de la frase amb una forma en <i lang="en">-ing</i>. En traduir "The pipe burst, flooding the gym", cal decidir quina relació hi ha entre els fets. Aquí el segon és una conseqüència del primer.</p><p><b>Simultaneïtat i anterioritat</b><br>Conservem "Vam travessar el pati corrent" perquè "corrent" indica com el vam travessar. També podem dir "Havent acabat l’assaig, vam desar els instruments". En aquest cas, l’assaig ja havia acabat quan vam desar els instruments.</p>
-<p><b>A l’aula</b><br>Dibuixeu una línia del temps per a cada exemple. Després compareu "La canonada es va trencar i el gimnàs es va inundar" amb la versió que inclou "això va provocar". Quina afirma explícitament que un fet és la causa de l’altre?</p>
+<p>Dibuixeu una línia del temps per a cada exemple. Després compareu "La canonada es va trencar i el gimnàs es va inundar" amb la versió que inclou "això va provocar". Quina afirma explícitament que un fet és la causa de l’altre?</p>
 <p>Fonts de l’IEC. <a href="https://giec.iec.cat/textgramatica/codi/32.3.2a">GIEC, § 32.3.2a</a>, <a href="https://giec.iec.cat/textgramatica/codi/24.6.2a">GIEC, § 24.6.2a</a>, <a href="https://geiec.iec.cat/text/29.5">GEIEC, § 29.5</a> i <a href="https://publicacions.iec.cat/repository/pdf/00000495/00000088.pdf#page=293">Novetats, § 4.11.3.3 (PDF, pàg. 293)</a>.</p></details>
+<h3 id="ger-cop">El gerundi copulatiu</h3>
+<p>Un resultat pot ser immediat. Si ens enganxem els dits just quan tanquem la porta, els dos fets coincideixen. Tot i així, el gerundi no és acceptable per expressar aquesta conseqüència.</p>
+<div class="compare"><div><b>Per revisar</b><blockquote>Vaig tancar la porta <mark>atrapant-me</mark> els dits.</blockquote></div><div><b>Revisió</b><blockquote><mark>En tancar</mark> la porta, <mark>em vaig atrapar</mark> els dits.</blockquote></div></div>
+<details><summary>Com distingir la manera del resultat</summary><p>A "Vaig tancar la porta empenyent-la amb el peu", el gerundi explica com la vaig tancar. En canvi, atrapar-me els dits va ser un accident. També ho puc explicar amb dos verbs coordinats si vull destacar què em va passar. "Vaig tancar la porta i em vaig atrapar els dits".</p><p><a href="https://giec.iec.cat/textgramatica/codi/32.3.2a">GIEC, § 32.3.2a, gerundi copulatiu</a></p></details>
+<h3 id="ger-rel">El gerundi en lloc d’una relativa</h3>
+<p>A <i lang="en">Students attending the workshop need a laptop</i>, el grup <i lang="en">attending the workshop</i> delimita quins alumnes necessiten ordinador. Si traslladem aquesta forma en <i lang="en">-ing</i> directament al català, obtenim un gerundi inadequat.</p>
+<div class="compare"><div><b>Per revisar</b><blockquote>Els alumnes <mark>assistint</mark> al taller necessiten un portàtil.</blockquote></div><div><b>Revisió</b><blockquote>Els alumnes <mark>que assisteixen</mark> al taller necessiten un portàtil.</blockquote></div></div>
+<details><summary>Quan descrivim una escena</summary><p>"Hem fotografiat els alumnes fent l’experiment" descriu què feien en el moment de la foto. També podem dir "La fotografia dels alumnes fent l’experiment ha sortit borrosa". En canvi, si volem precisar a qui s’adreça un avís, escrivim "Els alumnes que fan l’experiment han de dur bata".</p><p><a href="https://geiec.iec.cat/text/29.5.3">GEIEC, § 29.5.3</a> i <a href="https://publicacions.iec.cat/repository/pdf/00000495/00000088.pdf#page=296">IEC, Novetats, § 4.11.3.8</a></p></details>
+<h3 id="ger-text">El gerundi després de "cartell" o "missatge"</h3>
+<p>En anglès podem escriure <i lang="en">There is a sign announcing the meeting</i>. En català, per indicar què diu el cartell, hi escau una oració de relatiu.</p>
+<div class="compare"><div><b>Per revisar</b><blockquote>Hi ha un cartell <mark>anunciant</mark> la reunió.</blockquote></div><div><b>Revisió</b><blockquote>Hi ha un cartell <mark>que anuncia</mark> la reunió.</blockquote></div></div>
+<details><summary>L’excepció amb verbs d’aparició</summary><p>"Ha aparegut un cartell de l’associació anunciant la reunió" és admissible. El verb "ha aparegut" expressa aparició i el nom ja duu un complement abans del gerundi, "de l’associació". Calen totes dues condicions. Amb "hi ha", fins i tot si hi afegim "de l’associació", escriurem "que anuncia".</p><p><a href="https://giec.iec.cat/textgramatica/codi/32.3.5c">GIEC, § 32.3.5c</a> i <a href="https://geiec.iec.cat/text/29.5.3">GEIEC, § 29.5.3</a></p></details>
 <h3 id="propi">"Propi" o "mateix" davant del nom</h3>
 <p>En una traducció del castellà, "la propia autora" pot esdevenir "la pròpia autora". Si es vol remarcar que va intervenir ella en persona, aquesta traducció és un calc inadequat. La posició de l’adjectiu, tota sola, no permet decidir-ho.</p>
 <div class="compare"><div><b>Calc emfàtic</b><blockquote>La <mark>pròpia</mark> autora va llegir el conte.</blockquote></div><div><b>Revisió</b><blockquote>La <mark>mateixa</mark> autora va llegir el conte.</blockquote></div></div>
@@ -536,7 +548,10 @@ const extra=[
 ['cas1','Majúscula després dels dos punts','Si és una explicació, comença amb minúscula. Mantén la majúscula en noms propis i citacions completes.'],
 ['cas2','Possible gerundi de posterioritat o conseqüència','Què passa primer? Si el gerundi expressa un fet posterior, prova "i després". Si expressa una conseqüència, prova "i això va…". Conserva’l si indica com es fa l’acció.'],
 ['calc-4','Possible omissió de "que"','Comprova si el segon verb conjugat introdueix una subordinada. Prova d’intercalar "que" després del primer verb.'],
-['propi','Possible ús emfàtic de "propi"','Si vols dir "en persona", fes servir "mateix" amb la concordança corresponent. Si expresses possessió, pots conservar "propi".']
+['propi','Possible ús emfàtic de "propi"','Si vols dir "en persona", fes servir "mateix" amb la concordança corresponent. Si expresses possessió, pots conservar "propi".'],
+['ger-cop','Possible gerundi copulatiu','Si és un resultat immediat, coordina els verbs amb "i". Conserva el gerundi si explica com es fa l’acció.'],
+['ger-rel','Possible gerundi en lloc d’una relativa','Si el gerundi delimita de quin grup parles, prova "que" i un verb conjugat.'],
+['ger-text','Possible gerundi de complement del nom','Si indiques què diu l’escrit, prova "que anuncia" o "en què s’explica". Comprova l’excepció amb verbs d’aparició.']
 ];
 const rules=[
 /(?:es (?:considera|creu|pensa|diu|dona per fet|pressuposa|pot afirmar)|se sol dir|hom (?:creu|considera|diu)) que/,
@@ -606,10 +621,19 @@ if(/(?:certifico|exposo|sol·licito|disposo|manifesten|declaro|faig constar|va d
 if(/^(?:Barcelona|Girona|Tarragona|Lleida|Catalunya|València|Mallorca|Andorra|Madrid|Europa|Maria|Anna|Júlia|Aina|Núria|Pere|Joan|Marc|Pau|Laia|Ramon|França|Institut|Universitat|Escola|Ajuntament|Generalitat|Sant|Santa)$/u.test(word))return false;
 return !/^\s*(?:,| i \p{Lu}| \p{Lu})/u.test(s.slice(m.index+m[0].length));
 });
-scan(24,/(?<!\p{L})(?:[\p{L}·]{2,}(?:ant|int|ent))(?:-(?:se|ne|hi|lo|la|les|los)|’[nls])?(?!\p{L})/giu,m=>{
+scan(24,/(?<!\p{L})(?:[\p{L}·]{2,}(?:ant|int|ent))(?:-(?:me|te|se|nos|vos|ne|hi|lo|la|les|los)|’[nls])?(?!\p{L})/giu,m=>{
 const left=s.slice(Math.max(0,m.index-150),m.index).split(/[.!?;\n]/).pop();
 const right=s.slice(m.index+m[0].length,m.index+m[0].length+90).split(/[.!?;\n]/)[0];
 if(!left.trim()||/^(?:durant|abans|infant|gran|davant|estudiant|docent|present|absent|següent|evident|diferent|important|mentre|finalment|constant|excel·lent|tant|bastant|sovint|malgrat|interessant|pendent|ambient|moment|talent|accident|resultant|conseqüent|recent|urgent|solament|.*ment)$/iu.test(m[0]))return false;
+if(/(?:tancar|tancava|tanco|tancat|tancant) (?:la porta|el calaix|la finestra),?\s*$/iu.test(left)&&/^(?:atrapant|enganxant|aixafant)/iu.test(m[0])&&/^\s+(?:els dits|el dit|la mà)/iu.test(right)){
+add(27,m.index,m[0].length);return false;
+}
+if(/^\s*(?:els|les) (?:alumnes|estudiants|docents|professors|professores|persones|famílies|infants|grups|participants|equips)\s+$/iu.test(left)&&/^(?:assistint|participant|treballant|fent|cursant|estudiant|utilitzant|vivint|arribant|entrant|sortint|presentant|preparant)$/iu.test(m[0])&&/\s(?:han de|han d’|necessiten|poden|podran|hauran|rebran|tenen|són|cal que|es consideren|portaran)(?!\p{L})/iu.test(right)){
+add(28,m.index,m[0].length);return false;
+}
+if(/(?:^|\s)(?:cartells?|missatges?|cartes|carta|documents?|escrits?|avisos|avís|bans?|resolucions?|ordres?|sentències|sentència|correus?)\s+$/iu.test(left)&&/^(?:anunciant|indicant|informant|comunicant|avisant|explicant|demanant|convocant|prohibint|autoritzant|recordant|especificant|detallant|confirmant)$/iu.test(m[0])){
+add(29,m.index,m[0].length);return false;
+}
 const consequence=/^(?:provoc|caus|gener|ocasion|origin|comport|permet|imped|oblig|afavor|facilit|contribu|aconsegu|deix|don|result|deriv|desencaden|augment|redu|millor|produ|destac|mostr|reflect|port|convert|fent|creant|arrib|obten|rebent|guany|perdent|acabant|morint|trencant|sent|essent)/iu.test(m[0]);
 return (consequence&&/[,;]\s*$|(?:tot) +$/iu.test(left))||/(?:després|més tard|endemà|posteriorment|finalment|al cap de|dilluns|dimarts|dimecres|dijous|divendres|dissabte|diumenge|així)(?!\p{L})/iu.test(right)&&!/^(?:anava|estava|està|continua|va seguir) $/i.test(left)||/^(?:provocant|causant|ocasionant|desencadenant|obligant|generant)$/iu.test(m[0])&&left.split(/\s+/).length>3&&!/(?:està|estan|estava|continua|segueix) +$/iu.test(left);
 });
