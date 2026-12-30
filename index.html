@@ -81,7 +81,7 @@
 <details><summary>Criteris i límits de l’anàlisi</summary>
 <p>Busca variants de les expressions del catàleg i estructures com dues frases nominals seguides o dos extrems units per "del ... al ...". No pot saber si aquests extrems tenen una relació lògica ni si una afirmació està ben fonamentada.</p>
 <p>Per detectar majúscules de títol, posa cada encapçalament en una línia pròpia. El laboratori també revisa les majúscules després dels dos punts. Revisa també els pronoms "en" i "hi", els relatius amb preposició i l’ús de "per a que". Assenyala possibles omissions de "que" i alguns gerundis que expressen un resultat o fan de complement d’un nom. Quan troba "propi" davant d’un nom, el context ajuda a distingir el valor possessiu de l’ús emfàtic.</p>
-<p>El recompte agrupa les coincidències de cada fitxa. Dues aparicions ja compten com a repetició. Repetir una fórmula en dues frases seguides pot tenir més pes que fer-ho en dos capítols diferents. Valora si la repetició ajuda a seguir el fil.</p></details></section>
+<p>Els <a href="patrons/incis-final-amb-guio.html">guions llargs</a> es compten per usos i per proximitat. Una parella que delimita un incís compta una vegada. Per als <a href="patrons/marques-tipografiques-acumulades.html#separadors">separadors repetits</a>, el recompte es fa per línia.</p><p>El recompte agrupa les coincidències de cada fitxa. Dues aparicions ja compten com a repetició. Repetir una fórmula en dues frases seguides pot tenir més pes que fer-ho en dos capítols diferents. Valora si la repetició ajuda a seguir el fil.</p></details></section>
 
 <section id="patrons"><div class="topline"><h2><svg class="ico " aria-hidden="true" viewBox="0 0 24 24">
   <path d="M12 7v14" />
@@ -201,7 +201,7 @@
   <path d="M5 12h14" />
   <path d="m12 5 7 7-7 7" />
 </svg></a>
-<a class="entry"  href="patrons/incis-final-amb-guio.html" data-search="Una precisió situada després d’un guió pot semblar una sorpresa, fins i tot quan fixa una condició indispensable per entendre la frase. Veu i estil 16 "><span><b>Incís final amb guió</b><small>Tothom pot entrar al taller —amb reserva prèvia.</small></span><svg class="ico " aria-hidden="true" viewBox="0 0 24 24">
+<a class="entry"  href="patrons/incis-final-amb-guio.html" data-search="Incís final amb guió llarg, espaiat, incisos, revelació, contrast, densitat. Una precisió situada després d’un guió pot semblar una sorpresa, fins i tot quan fixa una condició indispensable per entendre la frase. Veu i estil 16 "><span><b>Guions llargs i incisos</b><small>Tothom pot entrar al taller —amb reserva prèvia.</small></span><svg class="ico " aria-hidden="true" viewBox="0 0 24 24">
   <path d="M5 12h14" />
   <path d="m12 5 7 7-7 7" />
 </svg></a>
@@ -261,7 +261,7 @@
   <path d="M5 12h14" />
   <path d="m12 5 7 7-7 7" />
 </svg></a>
-<a class="entry"  href="patrons/marques-tipografiques-acumulades.html" data-search="Quan el text destaca gairebé tot, costa distingir els termes importants. Les majúscules dels títols i la negreta tenen funcions diferents i s’han de revisar per separat. Textos informatius i respostes de la IA 30 "><span><b>Marques tipogràfiques acumulades</b><small>Guia de Lectura per a Famílies</small></span><svg class="ico " aria-hidden="true" viewBox="0 0 24 24">
+<a class="entry"  href="patrons/marques-tipografiques-acumulades.html" data-search="Separadors repetits, punt volat, barra vertical, pic rodó. Quan el text destaca gairebé tot, costa distingir els termes importants. Les majúscules dels títols i la negreta tenen funcions diferents i s’han de revisar per separat. Textos informatius i respostes de la IA 30 "><span><b>Marques tipogràfiques acumulades</b><small>Guia de Lectura per a Famílies</small></span><svg class="ico " aria-hidden="true" viewBox="0 0 24 24">
   <path d="M5 12h14" />
   <path d="m12 5 7 7-7 7" />
 </svg></a>
@@ -749,12 +749,72 @@ for(const [i,line] of s.split('\n').entries()){
  titles.push({start:start+line.indexOf(heading[1]),line:i+1,text});
 }
 if(titles.length>1)for(const t of titles)hits.push({id:40,start:t.start,end:t.start+4,line:t.line,heading:t.text});
+// Un incís compta una vegada. Els signes de diàleg i de llista a l'inici de línia queden fora.
+const editorial=[];
+let wordCount=0,baseOffset=0,inCode='';
+const wordsIn=t=>(t.match(/[\p{L}\d]+(?:[’·-][\p{L}\d]+)*/gu)||[]).length;
+for(const [lineIndex,line] of s.split('\n').entries()){
+ const base=baseOffset;baseOffset+=line.length+1;
+ const fenceStart=line.trimStart().match(/^(?:\x60{3,}|~{3,})/u);
+ if(fenceStart){const c=fenceStart[0][0];inCode=inCode===c?'':inCode||c;continue}
+ if(inCode||/^\s*(?:[—–]|> *—|[|]|https?:\/\/)/u.test(line))continue;
+ const masked=line.replace(/\x60[^\x60]*\x60|https?:\/\/\S+/gu,t=>' '.repeat(t.length));
+ const lineWords=wordsIn(masked);
+ let cursor=0,local=0;
+ function record(id,pos,fragment,spacing=false){
+  local+=wordsIn(masked.slice(cursor,pos)); cursor=pos;
+  editorial.push({id,start:base+pos,end:base+pos+1,line:lineIndex+1,word:wordCount+local,fragment,spacing});
+ }
+ for(const match of masked.matchAll(/(?:[^.!?;\n]|[!?](?=—))+(?:[.!?;]+|$)/gu)){
+  const clause=match[0],dashes=Array.from(clause.matchAll(/—/gu),m=>m.index);
+  if(!dashes.length||/^\s*—/u.test(clause))continue;
+  for(let i=0;i<dashes.length;i++){
+   const open=dashes[i],close=dashes[i+1];
+   const lead=clause.slice(0,open).trim(),end=clause.slice(open+1);
+   if(!lead||!/\p{L}/u.test(end)||/^\s*(?:va(?:n)? (?:dir|preguntar|respondre|exclamar|afegir)|digué|respongué)\b/iu.test(end))continue;
+   const paired=close!==undefined&&close>open+1&&!(/\s$/u.test(clause.slice(0,close))&&/^\S/u.test(clause.slice(close+1))&&!/^\s/u.test(end));
+   const right=end.trim();
+   const spacing=/^\s/u.test(end)||!/\s/u.test(clause[open-1])||(paired&&(/\s/u.test(clause[close-1])||/[\p{L}\d]/u.test(clause[close+1]||'')));
+   let id=paired?42:/^(?:no|ni|en lloc de|i no|però no|més que)(?!\p{L})/iu.test(right)?45:/(?<!\p{L})(?:una (?:sola |única )?(?:cosa|raó|paraula|pregunta|resposta|veu|opció|condició)|un (?:(?:sol |únic )[\p{L}·]+|secret|mot|objectiu|problema|requisit|detall|nom|obstacle|document)|el secret|la clau|el resultat|això|només això)$/iu.test(lead)?43:41;
+   if(paired)i++;
+   record(spacing?44:id,match.index+open,clause.trim(),spacing);
+  }
+ }
+ // Els separadors tipogràfics s’agrupen per línia. Excloem taules, operacions i inicials de llista.
+ if(lineWords&&/\p{L}/u.test(masked)&&!/\|\s*$|[=×÷]|^\s*[-:| ]+$/u.test(masked)){
+  const tableRow=masked.includes('|')&&/^[ \t]*:?-{3,}[ \t]*\|/u.test(s.slice(base+line.length+1,base+line.length+90));
+  if(tableRow){wordCount+=lineWords;continue}
+  const signs=Array.from(masked.matchAll(/(?<=\s)[·•|∙⋅▪‧](?=\s)|(?<=\p{L})[·•|▪‧](?=\p{L})/gu)).filter(m=>{
+   const a=masked.slice(Math.max(0,m.index-30),m.index).trimEnd(),b=masked.slice(m.index+1,m.index+31).trimStart();
+   if(m[0]==='·'&&/l$/iu.test(masked.slice(Math.max(0,m.index-1),m.index))&&/^l/iu.test(masked.slice(m.index+1,m.index+2)))return false;
+   return a&&b&&!(/[\d)]$/u.test(a)&&/^[\d(]/u.test(b))&&!(/(?:^|\s)[a-z]$/u.test(a)&&/^[a-z](?!\p{L})/u.test(b));
+  });
+  if(signs.length){
+   editorial.push({id:46,start:base+signs[0].index,end:base+signs[0].index+1,line:lineIndex+1,fragment:line.trim(),count:signs.length});
+  }
+ }
+ wordCount+=lineWords;
+}
+const prose=editorial.filter(h=>h.id!==46);
+for(const [i,h] of prose.entries()){
+ const nearby=[prose[i-1],prose[i+1]].some(k=>k&&Math.abs(k.word-h.word)<=60);
+ if(h.spacing||nearby||h.id===43||h.id===45||h.id===41&&/—(?:i |amb |però |només |si |sobretot )/iu.test(h.fragment)){
+  hits.push({...h,nearby,uses:prose.length,words:wordCount});
+ }
+}
+const dividers=editorial.filter(h=>h.id===46);
+for(const [i,h] of dividers.entries()){
+ if(h.count>=2||[dividers[i-1],dividers[i+1]].some(k=>k&&Math.abs(k.line-h.line)===1))hits.push(h);
+}
+
 return hits.sort((a,b)=>a.start-b.start||a.id-b.id);
 }
 
 function isCatalan(id){return id>21&&id<=33}
 const wikiHints=["Busca el verb que descriu la feina. Si nom\u00e9s coneixes el vincle, evita atribuir responsabilitats.", "Substitueix la previsi\u00f3 gen\u00e8rica per la dificultat pendent o per una decisi\u00f3 que ja tingui data.", "Comprova si \u00e9s una denominaci\u00f3 real. Si nom\u00e9s \u00e9s el tema de la p\u00e0gina, obre amb una dada sobre el contingut.", "Separa la difusi\u00f3 del resultat. Si estudies la cobertura, concreta quins mitjans has analitzat.", "Localitza una resposta concreta a l\u2019obra. Si nom\u00e9s en coneixes el tema, descriu-lo.", "Comprova si sota el t\u00edtol hi ha una distinci\u00f3 identificable. Si nom\u00e9s hi ha elogis, revisa si cal l\u2019apartat."];
+const signs={"41": ["emfasi", "\u00c8mfasi al final de la frase", "Si la precisi\u00f3 condiciona el missatge, prova de posar-la abans. Conserva la pausa si expressa el teu to."], "42": ["incisos", "Incisos reiterats", "Compara els incisos propers. Cada parella de guions compta com un sol inc\u00eds."], "43": ["revelacio", "El gui\u00f3 abans d\u2019una revelaci\u00f3", "Prova de dir directament el nom que has ajornat. En una narraci\u00f3, la pausa pot tenir sentit."], "44": ["espaiat", "Espais a l\u2019interior de l\u2019inc\u00eds", "En un inc\u00eds interior, els guions toquen el text que emmarquen i se separen del text exterior."], "45": ["oposicio", "El gui\u00f3 davant d\u2019una oposici\u00f3", "Comprova si hi ha una rectificaci\u00f3 o si totes dues idees s\u00f3n compatibles."], "46": ["separadors", "Separadors repetits", "Si els signes uneixen accions, valora si cal explicitar-ne l\u2019ordre. En una agenda pot ser \u00fatil separar dades."]};
 function titleFor(id){
+if(signs[id])return signs[id][1];
 if(id===18)return 'Rang per comprovar';return isCatalan(id)?extra[id-22][1]:$('fitxa-'+id).querySelector('b').textContent.trim();
 }
 let cleared='';
@@ -777,16 +837,30 @@ function read(k){try{return sessionStorage.getItem('veu-'+k)||''}catch{return ''
 function render(s,hits){
 const freq=new Map();
 for(const h of hits)freq.set(h.id,(freq.get(h.id)||0)+1);
-const list=hits.filter(h=>$('category').value==='repeat'?freq.get(h.id)>1:$('category').value==='all'||(isCatalan(h.id)?'ca':'style')===$('category').value);
+const repeatedUse=h=>freq.get(h.id)>1||h.nearby||h.count>1;
+const list=hits.filter(h=>$('category').value==='repeat'?repeatedUse(h):$('category').value==='all'||(isCatalan(h.id)?'ca':'style')===$('category').value);
 $('repeats').replaceChildren();result.replaceChildren();notes.replaceChildren();
 statusLine.textContent=!list.length?(hits.length?'Cap coincidència en aquest grup. Selecciona "Totes les coincidències" per veure la resta.':'Cap coincidència amb les regles actuals.'):list.length===1?'1 coincidència':list.length+' coincidències';
 if(!list.length)return;
-const repeated=Array.from(new Set(list.map(h=>h.id))).filter(id=>freq.get(id)>1).sort((a,b)=>freq.get(b)-freq.get(a));
+const dashHits=list.filter(h=>h.uses);
+if(dashHits.length){
+ const {uses,words}=dashHits[0],info=document.createElement('p');
+ const rate=(100*uses/Math.max(words,1)).toLocaleString('ca',{maximumFractionDigits:2});
+ info.textContent='Guions llargs. '+uses+(uses===1?' ús en ':' usos en ')+words+' paraules de prosa ('+rate+' per 100). '+(dashHits.some(h=>h.nearby)?'Hi ha usos a 60 paraules o menys de distància. ':'')+'Cada incís compta una vegada.';
+ $('repeats').append(info);
+}
+const repeated=Array.from(new Set(list.filter(repeatedUse).map(h=>h.id))).sort((a,b)=>freq.get(b)-freq.get(a));
 if(repeated.length){
 const title=document.createElement('h3');title.textContent='Patrons repetits';$('repeats').append(title);
 for(const id of repeated){
 const row=document.createElement('p'),strong=document.createElement('b');
 strong.textContent=titleFor(id)+' ('+freq.get(id)+')';
+if(signs[id]){
+ const items=list.filter(h=>h.id===id);
+ const lines=[...new Set(items.map(h=>h.line))];
+ strong.textContent=titleFor(id)+' ('+items.reduce((n,h)=>n+(h.count||1),0)+')';
+ row.append(strong,document.createElement('br'),(lines.length>1?'Línies ':'Línia ')+lines.join(', '));$('repeats').append(row);continue;
+}
 if(id===40){
  row.append(strong);$('repeats').append(row);
  const titles=document.createElement('ul');
@@ -800,14 +874,14 @@ row.append(strong,document.createElement('br'),forms.slice(0,5).join(', ')+(form
 }}
 let pos=0;
 for(const [i,h] of list.entries()){
-const [ref,name,hint]=extra[h.id-22]||['fitxa-'+h.id,titleFor(h.id),h.id===40?'Compara aquests inicis amb els de l’esborrany. Si la repetició expressa el ritme que busques, conserva-la.':h.id>=34?wikiHints[h.id-34]:hints[h.id-1]];
+const [ref,name,hint]=signs[h.id]||extra[h.id-22]||['fitxa-'+h.id,titleFor(h.id),h.id===40?'Compara aquests inicis amb els de l’esborrany. Si la repetició expressa el ritme que busques, conserva-la.':h.id>=34?wikiHints[h.id-34]:hints[h.id-1]];
 const n=i+1;
-const fragment=h.heading||s.slice(h.start,h.end);
+const fragment=h.fragment||h.heading||s.slice(h.start,h.end);
 const box=document.createElement('details'),head=document.createElement('summary'),label=document.createElement('strong');
 box.id='nota-'+n;label.textContent=n+'. '+name;
 head.append(label,document.createElement('br'),fragment);box.append(head);
-const p=document.createElement('p');p.textContent=hint;
-const a=document.createElement('a');a.textContent='Consulta la fitxa';a.href=isCatalan(h.id)?'#'+ref:$(ref).getAttribute('href');
+const p=document.createElement('p');p.textContent=h.count?h.count+(h.count===1?' separador en aquesta línia. ':' separadors en aquesta línia. ')+hint:hint;
+const a=document.createElement('a');a.textContent='Consulta la fitxa';a.href=signs[h.id]?(h.id===46?'patrons/marques-tipografiques-acumulades.html':'patrons/incis-final-amb-guio.html')+'#'+ref:isCatalan(h.id)?'#'+ref:$(ref).getAttribute('href');
 if(isCatalan(h.id))a.onclick=()=>{let el=$(ref).nextElementSibling;while(el&&el.tagName!=='DETAILS')el=el.nextElementSibling;if(el)el.open=true};
 else{a.target='_blank';a.rel='noopener';a.textContent='Obre la fitxa en una altra pestanya'}
 box.append(p,a);notes.append(box);

@@ -6,7 +6,7 @@ Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA
 
 Manteniu la carpeta `patrons` al costat de `index.html`. Obriu `index.html` amb un navegador actual. La fotografia, les icones, el gràfic i el laboratori funcionen sense connexió. Per consultar les fonts externes cal accés a Internet.
 
-Analitzeu el text d’exemple o enganxeu-hi un fragment propi. El filtre "Només patrons repetits" selecciona els patrons amb dues coincidències o més. Els títols amb "Quan..." es destaquen quan almenys dues línies tenen aquest inici i semblen encapçalaments. El recompte no determina si una construcció és excessiva. Cal valorar-ne el context.
+Analitzeu el text d’exemple o enganxeu-hi un fragment propi. El filtre "Només patrons repetits" selecciona els patrons amb dues coincidències o més. Els títols amb "Quan..." es destaquen quan almenys dues línies tenen aquest inici i semblen encapçalaments. Els guions llargs es compten per usos, amb una finestra de 60 paraules. Els separadors repetits s’agrupen per línia. El recompte no determina si una construcció és excessiva. Cal valorar-ne el context.
 
 El navegador processa el text localment. Les regles poden marcar usos adequats i deixar passar errors. No serveixen per determinar l’autoria ni per qualificar l’alumnat.
 
@@ -20,7 +20,7 @@ Fotografia de [Jay Turner](https://unsplash.com/@t6adventures) a [Unsplash](http
 
 ## Catàleg
 
-Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oaustegard/claude-skills/blob/61efc049d08ee2c2f6d7492a7f39ac0019f81006/declauding/references/register.md). Cinc ampliacions adapten qüestions de veu, atribució, abast, nominalització i ritme al treball escolar. Les sis fitxes de divulgació i biografies parteixen de la guia de Wikipedia. El laboratori cobreix 28 patrons i dotze casos de català. La resta requereix lectura manual.
+Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oaustegard/claude-skills/blob/61efc049d08ee2c2f6d7492a7f39ac0019f81006/declauding/references/register.md). Cinc ampliacions adapten qüestions de veu, atribució, abast, nominalització i ritme al treball escolar. Les sis fitxes de divulgació i biografies parteixen de la guia de Wikipedia. El laboratori cobreix 30 patrons i dotze casos de català. La resta requereix lectura manual.
 
 ### Com es presenta una idea
 
@@ -44,7 +44,7 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 - [Modèstia de fórmula](patrons/modestia-de-formula.html)
 - [Fragments paral·lels](patrons/fragments-parallels.html)
 - [Estructures nominals bimembres](patrons/estructures-nominals-bimembres.html)
-- [Incís final amb guió](patrons/incis-final-amb-guio.html)
+- [Guions llargs i incisos](patrons/incis-final-amb-guio.html)
 - [Fórmules d’èmfasi](patrons/formules-demfasi.html)
 - [Una instrucció presentada com a descoberta](patrons/una-instruccio-presentada-com-a-descoberta.html)
 - [Argot tècnic imprecís](patrons/argot-tecnic-imprecis.html)
