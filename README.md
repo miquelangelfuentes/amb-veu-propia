@@ -1,6 +1,6 @@
 # Amb veu pròpia
 
-Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 77 pàgines de patrons i dotze casos específics del català.
+Eina per a docents que volen revisar patrons recurrents en textos escrits amb IA. El laboratori agrupa variants d’una mateixa fórmula i mostra en quins fragments apareixen. Inclou 93 pàgines de patrons i dotze casos específics del català.
 
 ## Ús
 
@@ -134,3 +134,6 @@ Les pàgines 1 a 61 segueixen el [registre de Declauding](https://github.com/oau
 ## Proves de les seqüències
 
 Executeu `node tests/series.cjs` a l’arrel del projecte. Es comproven els exemples de les quatre fitxes, les revisions i els usos justificats. També hi ha casos independents i un text mixt.
+
+
+[Correspondència dels 128 punts de Claude-isms amb el catàleg](correspondencies.md)

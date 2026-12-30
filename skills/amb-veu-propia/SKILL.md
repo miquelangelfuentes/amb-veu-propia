@@ -27,6 +27,9 @@ Exemple. "El grup va acabar el mural, demostrant la seva capacitat de cooperaci�
 
 ## Aplicació de les fitxes
 
+Els dos reculls de Claude-isms combinen observacions d’edició i criteris de llegibilitat en anglès. Les 63 regles del segon article compten coincidències al blog dels autors. Aquestes dades no mesuren la freqüència dels patrons en català. Dels 128 punts, 127 es treballen en 57 fitxes ampliades i 16 de noves. Les altres 20 fitxes del catàleg mantenen les seves fonts. El punt 125 tracta variants ortogràfiques de l’anglès. Els enllaços indiquen la procedència. Apliqueu les pautes incloses aquí sense obrir-los. Quan una comprovació exigeixi l’original o una dada externa, indiqueu què falta per decidir. Si el recompte no quadra, presenteu les dues possibilitats abans de canviar-lo. No completeu una llista amb elements inventats.
+
+
 Feu una primera lectura global i després contrasteu cada candidat amb els usos justificats. Una coincidència literal no basta. Si canvien el gènere o el context, expliqueu quin canviaria el diagnòstic. No copieu cap dada d’un exemple a l’original. Si el text és llarg, reviseu també les seqüències entre paràgrafs. En una revisió completa, passeu per totes les famílies i informeu dels canvis que cal valorar. Separeu els ajustos de convenció gràfica de les qüestions gramaticals.
 
 Prova de control. A "No només va escriure la peça, sinó que també la va dirigir. No era dijous, sinó divendres", distingiu l’ampliació de la rectificació. Si simplifiqueu la primera, mantingueu les dues feines. Si la segona corregeix un cartell, mantingueu la negació.
@@ -49,6 +52,11 @@ El dia de tancament es llegeix de seguida. La segona frase conserva el to de sor
 - **Ús justificat.** El culpable era al menjador (desenllaç d’un conte).
 
 **Criteri de revisió.** Comproveu si el lector necessita saber primer què passa o si l’espera forma part de l’experiència. En un avís, podeu conservar la sorpresa després de la dada.
+
+- [Claude-isms, setembre (16)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Veredicte anunciat.** Llegiu el text sense "ja tenim el veredicte". Conserveu l’anunci si situa una votació o un concurs real.
+- [Claude-isms, setembre (29)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Represa teatral de l’obertura.** Si es recupera la frase final del capítol anterior, expliqueu què permet entendre ara.
+- [Claude-isms, setembre (49)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Desenllaç anunciat.** En una explicació, "ara ve la sorpresa" pot retardar la dada que permet entendre el resultat.
+- [Claude-isms, setembre (57)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Gir anunciat.** Substituïu "aquí ve el gir" per la condició que modifica el resultat.
 
 ### Paral·lelismes negatius
 
@@ -89,6 +97,11 @@ Encercleu la paraula "només". Suprimiu-la i torneu a llegir la frase. Si ara es
 
 **Criteri de revisió.** Proveu primer de recuperar la relació lògica. Una rectificació exclou l’opció inicial i una ampliació la conserva. En una oposició inversa, comproveu si el text introdueix una alternativa que ningú no havia proposat.
 
+- [Claude-isms, setembre (3)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Contrast per negació.** Llegiu també el contrast en ordre invers, com a "Una proposta, no una ordre". Manteniu-lo si resol un malentès concret.
+- [Claude-isms, setembre (13)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Antítesis encadenades.** Dues oposicions seguides poden sonar convincents encara que comparin coses sense cap criteri comú.
+- [Claude-isms, setembre (19)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Revelació en dues frases.** Una negació seguida d’una afirmació pot rectificar una dada prèvia. Comproveu si el text l’havia plantejada.
+- [Claude-isms, setembre (44)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Ordre de canviar el nom.** A "No en digueu fracàs. Digueu-ne aprenentatge", expliqueu què avala el canvi de valoració.
+
 ### Importància sense justificació
 
 L’adjectiu "veritable" o l’expressió "el que importa" estableixen una jerarquia. Per valorar-la, el lector necessita saber què s’està comparant i amb quin criteri.
@@ -106,6 +119,12 @@ La valoració queda lligada a l’efecte del trasllat.
 
 **Criteri de revisió.** Pregunteu-vos què faria canviar l’ordre de prioritats. Si el temps disponible és el criteri, indiqueu quant n’hi ha. Reserveu "principal" per als casos en què realment es comparen opcions.
 
+- [Claude-isms, setembre (4)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Valoració afegida al final.** Si un titular acaba amb "i això importa", expliciteu a qui afecta el canvi.
+- [Claude-isms, setembre (20)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Prioritat declarada.** Si el text diu "la qüestió de debò", expliqueu per quin criteri té prioritat.
+- [Claude-isms, setembre (54)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Exclusivitat.** Si es diu "l’únic criteri que compta", identifiqueu per a quina decisió i segons quina norma.
+- [Claude-isms, setembre (64)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Prioritat subjectiva.** Manteniu la primera persona si "el que em preocupa" expressa una preferència individual.
+- [Claude-isms, setembre (69)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Paper decisiu.** Si s’afirma que un canvi és decisiu, especifiqueu quin resultat depèn d’aquest canvi.
+
 ### Decisions atribuïdes a entitats abstractes
 
 Un nom abstracte pot ocupar el lloc de la persona que decideix. La frase resulta fluida, però dificulta saber qui ha d’explicar o reconsiderar la decisió.
@@ -122,6 +141,10 @@ El grup assumeix la interpretació de les dades i manté la necessitat d’ampli
 
 **Criteri de revisió.** Proveu d’atribuir la decisió a una persona concreta. Si no en coneixeu el nom, distingiu el que estableix el criteri del que algú ha decidit en aplicar-lo.
 
+- [Claude-isms, setembre (15)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Personificació del temps.** En una acta, "el trimestre ha decidit" pot amagar qui pren l’acord. En un conte, el temps pot ser un personatge.
+- [Claude-isms, setembre (21)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Acció atribuïda a una abstracció.** Una taula pot mostrar dades per convenció. Si sembla decidir què cal fer, identifiqueu qui n’ha extret la conclusió.
+- [Claude-isms, desembre (123)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#10-from-the-write-for-humans-skill) **Verb literari per a un fet ordinari.** Comproveu si el verb figurat atribueix voluntat a un objecte o només descriu una variació.
+
 ### Nom ajornat
 
 Paraules com "cosa" o "element" obliguen a retenir una incògnita. Sovint el nom concret ja és a la frase següent.
@@ -137,6 +160,9 @@ Qui acaba la maqueta pot localitzar de seguida la peça que ha d’afegir.
 
 **Criteri de revisió.** Cerqueu el nom que resol la incògnita. Si apareix just després i la descoberta no té cap funció, proveu de posar-lo al lloc de "cosa" o "element".
 
+- [Claude-isms, setembre (22)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Nom retingut.** Substituïu "una cosa" pel nom que apareix després i comproveu si encara cal la segona frase.
+- [Claude-isms, setembre (25)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Referent ocult al final.** Si el text acaba amb "només un és car", comproveu que el lector pugui identificar quin sense haver de refer el càlcul.
+
 ### Metàfores per situar una dificultat
 
 Un nus, una frontera o una frontissa poden assenyalar una relació poc clara. Busqueu els dos processos que la imatge vol connectar.
@@ -151,6 +177,8 @@ Sabem què frena el treball. Ens falta saber quin problema hi ha amb la bibliogr
 - **Ús justificat.** El coll d’ampolla és la impressora, que només admet un treball alhora.
 
 **Criteri de revisió.** Situeu la dificultat dins la tasca. Una metàfora espacial pot indicar on s’encalla el procés sense explicar quina decisió costa prendre.
+
+- [Claude-isms, setembre (31)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Metàfora espacial.** Si "el punt de fricció" és una incompatibilitat d’horaris, digueu quines franges coincideixen.
 
 ### Títols que amaguen el tema o anticipen el veredicte
 
@@ -169,6 +197,8 @@ El títol és "La tria del menú". La segona frase recull la tesi que l’articl
 
 **Criteri de revisió.** Llegiu el títol abans de veure el cos del text. Ha de permetre identificar el tema. Si l’apartat estudia una hipòtesi, eviteu donar-la per demostrada a l’encapçalament.
 
+- [Claude-isms, setembre (23)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Encapçalament enigmàtic o concloent.** Un títol que es llegeix fora de context ha de permetre trobar el tema a l’índex.
+
 ### Suspens en una explicació
 
 El text retarda la causa d’un fet amb una pausa construïda per crear intriga. En una explicació pràctica, la causa sol orientar el pas següent.
@@ -183,6 +213,9 @@ La frase explicita la causa que suggereix el relat. No sabem si s’hi va arriba
 - **Ús justificat.** La pista final era al calaix (relat de misteri).
 
 **Criteri de revisió.** Identifiqueu el moment en què es dona a conèixer la causa. Si la tasca consisteix a diagnosticar el problema, ajornar-la pot ser pedagògicament útil.
+
+- [Claude-isms, setembre (32)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Suspens amb dos punts.** En un avís d’incidència, avanceu la causa si permet actuar abans.
+- [Claude-isms, desembre (102)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Etiqueta detectivesca.** Si "la prova definitiva" precedeix un fragment del registre, expliqueu quina hipòtesi permet descartar.
 
 ### Salt de paràgraf emfàtic
 
@@ -199,6 +232,9 @@ En una acta, interessa que es vegi la relació entre la comprovació i el result
 
 **Criteri de revisió.** Llegiu el fragment amb les frases seguides. Si la pausa només afegeix solemnitat, reuniu-les. Mantingueu una línia independent si l’avís ha de ser visible abans d’actuar.
 
+- [Claude-isms, setembre (33)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Frase aïllada.** El canvi de paràgraf és útil quan canvia la persona que parla o el pas que cal fer.
+- [Claude-isms, setembre (86)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Canvi de paràgraf motivat.** Feu coincidir el salt amb el canvi d’interlocutor o de tesi quan faciliti el seguiment.
+
 ### Pregunta retòrica amb resposta immediata
 
 Una pregunta que l’autor contesta de seguida pot servir per canviar de tema. Si es repeteix a cada paràgraf, el lector acaba anticipant la mateixa pausa.
@@ -213,6 +249,8 @@ En un missatge curt a les famílies, les respostes ja s’entenen soles. En una 
 - **Ús justificat.** On lliuro el treball? A la secretaria (preguntes freqüents).
 
 **Criteri de revisió.** Tapeu la resposta i decidiu si el lector disposa d’un moment per pensar. Si la pregunta només serveix per introduir un fragment de resposta, una frase completa pot resultar més clara.
+
+- [Claude-isms, setembre (34)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Pregunta i fragment de resposta.** Comproveu si la resposta breu concreta la causa o només en repeteix l’anunci.
 
 ### Refutació d’una objecció inventada
 
@@ -229,6 +267,8 @@ Les inscripcions serveixen per rebatre la idea que el club només interessa als 
 
 **Criteri de revisió.** Comproveu si algú ha formulat realment l’objecció. Si és una hipòtesi de l’autor, marqueu-la com a tal. Una xifra pot qüestionar una afirmació sense arribar a refutar-la.
 
+- [Claude-isms, setembre (35)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Objecció atribuïda al lector.** Distingiu una pregunta recollida en una reunió d’una rèplica imaginada per qui escriu.
+
 ### Màxima al final del text
 
 Una màxima final pot convertir una observació local en una lliçó universal. Pregunteu-vos què permet concloure l’experiència concreta.
@@ -244,6 +284,50 @@ La reflexió es refereix a l’experiència concreta del grup.
 - **Ús justificat.** "Volem el riu viu", tornada del manifest.
 
 **Criteri de revisió.** Aïlleu l’última frase i proveu de posar-la al final d’un altre relat. Si encaixa igual de bé en qualsevol història, recupereu el detall que justifica la reflexió en aquesta.
+
+- [Claude-isms, setembre (14)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Tancament simètric.** Un final com "visible a classe, invisible a casa" necessita que s’hagi explicat què es veu en cada lloc.
+- [Claude-isms, desembre (94)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Etiqueta final.** Després de llegir el paràgraf sense l’última frase, comproveu si s’ha perdut cap dada.
+
+### Introduccions sobre el món actual
+
+Una referència als canvis del món pot servir per encetar gairebé qualsevol tema. Mireu si explica per què una decisió es pren ara.
+- **Esborrany.** En un món en constant evolució, avui obrim la biblioteca.
+**Revisió possible.** Avui obrim la biblioteca.
+La data relativa continua situant l’obertura.
+- **Esborrany.** En la societat canviant d’avui dia, les famílies poden consultar les notes en línia.
+**Revisió possible.** Avui les famílies poden consultar les notes en línia.
+Es manté la disponibilitat actual del servei.
+**Usos justificats**
+
+- Des del canvi d’horari, la biblioteca obre a la tarda.
+- En la societat industrial del segle XIX, moltes criatures treballaven a les fàbriques.
+
+El canvi d’horari explica una novetat i la referència històrica delimita el període.
+
+**Criteri de revisió.** Conserveu el canvi que situa els fets i la seva cronologia. Si només hi ha una al·lusió genèrica, comenceu pel tema.
+
+- [Claude-isms, setembre (70)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Marc temporal genèric.** Una obertura sobre el món actual és útil si situa un canvi rellevant per al text.
+
+### Alternatives que ningú no ha plantejat
+
+Expressions com "en comptes de" poden presentar com a opció real una conducta absurda o irrellevant. Comproveu si el text havia plantejat la tria.
+- **Esborrany.** En comptes de no fer res, vam reparar la tanca.
+**Revisió possible.** Vam reparar la tanca.
+L’acció ja exclou la inacció. El text no explica que hi hagués cap proposta d’esperar.
+- **Esborrany.** En lloc de quedar-nos de braços plegats, vam trucar al centre.
+**Revisió possible.** Vam prendre la iniciativa de trucar al centre.
+La iniciativa conserva el matís d’actuació voluntària.
+**Usos justificats**
+
+- En comptes de comprar una tanca, vam reparar la vella.
+- Vam decidir actuar en lloc d’esperar el permís, tal com ens havien proposat.
+
+La compra i l’espera són alternatives identificables que afecten la decisió.
+
+**Criteri de revisió.** Si es corregeix una pràctica documentada, conserveu el contrast. Si només es contraposa una acció a no fer res, valoreu si ajuda a entendre la decisió.
+
+- [Claude-isms, setembre (12)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Alternativa imaginada.** Identifiqueu qui havia proposat l’opció descartada o en quina situació seria plausible.
+- [Claude-isms, desembre (104)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Distinció sense conseqüències.** Proveu de dir què faria diferent el lector si triés l’altra opció.
 
 ## Veu i estil
 
@@ -280,6 +364,8 @@ El marge d’error dona un criteri per valorar la precisió del mapa.
 
 **Criteri de revisió.** Llegiu la frase sense l’adjectiu amb què l’equip es puntua. Si no queda cap rastre del procediment, demaneu una operació que es pugui comprovar.
 
+- [Claude-isms, setembre (27)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Comentari sobre el propi raonament.** A "aquesta distinció ho canvia tot", preciseu quina decisió canvia segons el cas.
+
 ### Modèstia de fórmula
 
 Una fórmula de modèstia pot rebaixar el valor d’una aportació abans que ningú no la pugui valorar. Si hi ha un dubte real, preciseu què us fa dubtar.
@@ -296,6 +382,9 @@ La xifra continua sent provisional. Si l’autor només volia suavitzar el desac
 
 **Criteri de revisió.** Valoreu si la reserva afecta la proposta o la imatge de qui parla. Si falta una dada, indiqueu quina és. Si es vol reproduir la inseguretat d’un personatge, pot convenir conservar la fórmula.
 
+- [Claude-isms, setembre (28)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Modèstia escenificada.** Un elogi a una altra versió és informatiu si diu quina ambigüitat resol.
+- [Claude-isms, desembre (113)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Límit inventat.** Si l’original no diu si s’ha fet una prova, no afegiu "no ho he comprovat" per semblar prudent.
+
 ### Successió de fragments paral·lels
 
 L’acumulació de grups breus crea ritme i dona un pes semblant a cada element. Quan s’ometen els verbs, la relació entre dades pot quedar oberta.
@@ -310,6 +399,8 @@ El ritme de treball relaciona les presses amb el temps disponible i el nombre d�
 - **Ús justificat.** "La boira. El silenci. La por." (poema).
 
 **Criteri de revisió.** Recompteu els fragments i identifiqueu quina relació queda implícita entre ells. Si els uniu, preserveu les quantitats i eviteu inventar una causa del conflicte.
+
+- [Claude-isms, setembre (26)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Fragments amb solemnitat.** Compareu "Dos grups. Una aula." amb una frase que digui si comparteixen l’espai o hi van per torns.
 
 ### Estructures nominals bimembres
 
@@ -402,6 +493,9 @@ En un testimoni, el contrast expressa exactament la distinció que vol fer qui p
 
 **Criteri de revisió.** Identifiqueu què aporta la pausa. El cop d’efecte final és el cas més proper a l’entrada anglesa. La densitat d’incisos i l’espaiat tenen criteris propis, i un guió de diàleg fa una altra funció.
 
+- [Claude-isms, setembre (8)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Guions com a enllaç habitual.** Compareu diverses frases seguides. Si tots els guions introdueixen una causa, proveu de fer-la explícita amb "perquè".
+- [Claude-isms, setembre (36)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Densitat de guions.** Compteu els incisos complets i separeu-los de les ratlles de diàleg. El llindar anglès és orientatiu.
+
 ### Fórmules d’èmfasi abans de la informació
 
 Expressions com "convé recordar" orienten l’atenció. Quan precedeixen totes les dades, deixen de distingir la informació nova de la que ja coneix el lector.
@@ -417,6 +511,12 @@ La data al començament de l’avís ja destaca el termini.
 
 **Criteri de revisió.** Comproveu si la fórmula inicial explica per què convé destacar aquella dada. En una circular, començar pel termini pot fer més visible la informació urgent.
 
+- [Claude-isms, setembre (10)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Importància anunciada.** A "val la pena assenyalar que demà tanquem", la data orienta millor el lector que l’avís previ.
+- [Claude-isms, setembre (48)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Realitat reafirmada.** Si "el problema és real" respon a un dubte documentat, indiqueu quina observació el resol.
+- [Claude-isms, setembre (50)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Èmfasi en l’acte de dir.** A "cal posar nom a això", distingiu l’acció de definir un terme de l’anunci buit.
+- [Claude-isms, setembre (51)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Negació atenuadora.** A "i això no és poca cosa", concreteu l’efecte. Manteniu la lítote si expressa la veu de qui parla.
+- [Claude-isms, setembre (67)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Necessitat de destacar.** En un avís de seguretat, identifiqueu el risc concret que justifica l’èmfasi.
+
 ### Una instrucció presentada com a descoberta
 
 El text converteix una dada disponible al manual en una revelació. Això pot amagar al lector on trobarà la instrucció la pròxima vegada.
@@ -431,6 +531,9 @@ En una guia, la finalitat orienta el lector. La sorpresa és una reacció que no
 - **Ús justificat.** No sabia que calia prémer Retorn fins que ho he provat (entrevista).
 
 **Criteri de revisió.** Compareu la suposada descoberta amb les instruccions que ja té el lector. Si el procediment és el que consta al manual, feu-lo visible. Un diari personal pot explicar com s’ha descobert.
+
+- [Claude-isms, setembre (38)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Descoberta d’un ús documentat.** Si la novetat és personal, podeu dir "fins avui no sabia que..." sense atribuir-la a tothom.
+- [Claude-isms, setembre (61)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Descoberta de fórmula.** A "resulta que", comproveu si hi ha una expectativa prèvia que justifiqui la sorpresa.
 
 ### Argot informàtic imprecís
 
@@ -449,6 +552,9 @@ Els símptomes permeten identificar la incidència sense atribuir-li cap causa.
 
 **Criteri de revisió.** En un informe d’incidències, identifiqueu l’acció que s’estava fent i el símptoma observable. Si només coneixeu l’expressió col·loquial, demaneu què va passar abans de concretar-la.
 
+- [Claude-isms, setembre (39)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Argot de programació.** Davant d’una metàfora entre especialistes, descriviu quin error pot cometre qui utilitza l’eina.
+- [Claude-isms, setembre (62)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Promeses de simplicitat.** Preciseu si "sense configuració" vol dir que hi ha valors per defecte o que el centre ja ho ha preparat.
+
 ### Elogis genèrics i vocabulari de prestigi
 
 Una acumulació d’elogis intercanviables pot deixar sense explicar què ha canviat. Compareu els adjectius amb els fets que el text posa a disposició del lector.
@@ -466,6 +572,11 @@ Les sensacions expliquen què volen dir "immersiva" i "d’alt impacte" en aques
 
 **Criteri de revisió.** Busqueu quin canvi justifica l’elogi. La guia anglesa assenyala la concentració de determinats mots. Els adjectius catalans dels exemples són propostes de lectura sense una freqüència comparativa mesurada.
 
+- [Claude-isms, setembre (30)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Exageració de magnitud.** Davant de "desplom", compareu el valor inicial amb el final i conserveu la unitat de mesura.
+- [Claude-isms, setembre (40)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Lèxic recurrent.** Busqueu quina propietat observable distingeix una solució dita "robusta" d’una que ha fallat.
+- [Claude-isms, setembre (66)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Paraules prestigioses.** Si "minuciós" descriu un procediment, indiqueu què s’ha revisat i amb quin detall.
+- [Claude-isms, desembre (103)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Diferència magnificada.** Descriviu què es fa de manera diferent abans d’anomenar-ho canvi de paradigma.
+
 ### Pèrdua de la veu en el discurs referit
 
 Una mateixa fórmula administrativa pot fer que persones diferents semblin parlar igual. En una paràfrasi convé respectar què va dir cadascú i amb quina intensitat ho va expressar.
@@ -480,6 +591,10 @@ La valoració és favorable. En Biel no ha dit si voldria repetir la sortida.
 - **Ús justificat.** En Pau va votar en contra (l’acta només recull el sentit del vot).
 
 **Criteri de revisió.** Compareu el discurs referit amb les paraules documentades. Una paràfrasi pot conservar la intensitat del comentari sense inventar una citació literal. Si teniu la gravació, valoreu si cal reproduir-ne un fragment.
+
+- [Claude-isms, setembre (41)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Cites suavitzades.** Si "va expressar preocupació" substitueix una protesta, recupereu-ne la intensitat i distingiu la citació del resum.
+- [Claude-isms, setembre (90)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Orientació de la pregunta.** Compareu "No és massa tard?" amb "És massa tard?". La primera pregunta pot anticipar una resposta afirmativa.
+- [Claude-isms, desembre (112)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Canvi dels fets en reescriure.** Compareu qui fa què a qui en totes dues versions. Reviseu també l’ordre temporal.
 
 ### Durades vagues o exagerades
 
@@ -497,6 +612,8 @@ La durada i la impaciència del grup queden diferenciades.
 - **Ús justificat.** Se’m va fer molt llarg, aquell vespre.
 
 **Criteri de revisió.** Situeu l’inici i el final del període en un calendari. Si l’autor vol transmetre com ha viscut l’espera, podeu conservar també la durada percebuda.
+
+- [Claude-isms, setembre (42)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Durada inflada.** Compareu "fa temps" amb les dates del registre abans de substituir-ho per una durada precisa.
 
 ### Valoració implícita del narrador
 
@@ -533,6 +650,8 @@ El lector pot identificar els treballs a la bibliografia. En un text real cal ci
 
 **Criteri de revisió.** Proveu de localitzar la font a partir del text. Si ja s’ha identificat al paràgraf anterior, pot bastar una referència breu. Si se’n desconeix la identitat, no la completeu per intuïció.
 
+- [Claude-isms, setembre (71)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Autoritat imprecisa.** Si es resumeix un informe, distingiu la conclusió dels autors de l’opinió de les persones entrevistades.
+
 ### Perífrasis en lloc de "ser"
 
 Quan una frase defineix o classifica una cosa, un verb llarg pot afegir solemnitat sense precisar-ne el sentit. Abans de substituir-lo, determineu si expressa un canvi.
@@ -547,6 +666,9 @@ En aquesta definició, el canvi de verb conserva la funció de la sala.
 - **Ús justificat.** Aquestes dues peces formen una unitat inseparable.
 
 **Criteri de revisió.** Proveu "és" o "té" i comproveu què es perd. Si el verb expressa una transformació o una funció temporal, pot aportar més informació que la simple identificació.
+
+- [Claude-isms, setembre (68)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Funció testimonial.** A "serveix de recordatori", valoreu si el text explica una funció real o simplement presenta un objecte.
+- [Claude-isms, desembre (119)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#9-from-the-ste80-humanizer) **Alternativa a ser o tenir.** Si "compta amb" només expressa possessió, proveu "té". Conserveu la perífrasi quan signifiqui que es confia en algú.
 
 ### Comentari afegit amb gerundi
 
@@ -564,6 +686,8 @@ Si el gerundi expressa un resultat immediat, la simultaneïtat no el justifica. 
 
 **Criteri de revisió.** Separeu el fet de la interpretació. El verb conjugat pot fer explícita la valoració sense presentar-la com una dada nova. El participi anglès i el gerundi català tenen usos diferents.
 
+- [Claude-isms, setembre (73)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Comentari amb gerundi.** Separeu la valoració del fet i manteniu-ne l’autoria si consta a l’original.
+
 ### Enumeracions de tres elements forçades
 
 Una sèrie de tres paraules crea un ritme fàcil de recordar. Quan dos termes fan la mateixa feina, el lector pot buscar diferències que el text no explica.
@@ -578,6 +702,9 @@ Un resum pot ser curt i contenir detalls sobrers. La revisió conserva també l�
 - **Ús justificat.** Hem mesurat l’alçada, l’amplada i la fondària.
 
 **Criteri de revisió.** Proveu de donar un exemple diferent per a cada terme. Si dos es valoraran amb la mateixa evidència, potser se n’ha afegit un pel ritme. Una llista de tres requisits independents és informativa.
+
+- [Claude-isms, setembre (5)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Tríades forçades.** Proveu de suprimir cada element per separat. Si desapareix una condició de la tasca, l’enumeració és útil.
+- [Claude-isms, setembre (65)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Tríada després de dos punts.** Una llista de tres materials necessaris és precisa encara que vagi després de dos punts.
 
 ### Variació de sinònims que confon
 
@@ -594,6 +721,8 @@ La revisió pressuposa que sempre parlem de la mateixa carpeta. Si el directori 
 - **Ús justificat.** Obriu la carpeta d’origen i trieu un directori de destinació diferent.
 
 **Criteri de revisió.** Assigneu un referent a cada nom. Si totes les denominacions assenyalen el mateix objecte, conserveu-ne una o repreneu-la amb un pronom. Si canvia la destinació, identifiqueu-la.
+
+- [Claude-isms, setembre (76)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#5-whole-text-tells) **Canvi de referent.** El mateix mot pot designar grups diferents en dos paràgrafs. Repetiu el nom del grup quan canviï.
 
 ### Rangs il·lògics
 
@@ -630,6 +759,8 @@ El verb conserva l’obligació de dur el material.
 
 **Criteri de revisió.** Compareu la paraula en negreta amb l’inici de la frase que la segueix. Si es repeteix, conserveu l’etiqueta per facilitar la consulta o redacteu una frase seguida, segons el format.
 
+- [Claude-isms, desembre (99)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Etiqueta en negreta.** Si totes les vinyetes repeteixen l’etiqueta al text, conserveu només la versió que permet trobar la informació.
+
 ### Marques tipogràfiques acumulades
 
 En un títol, l’excés de majúscules pot reproduir una convenció anglesa. En el cos del text, l’acumulació de negretes o de separadors pot dificultar la lectura. Cada recurs demana una revisió diferent.
@@ -659,6 +790,8 @@ Reviseu dos o més separadors en una línia o la repetició en línies consecuti
 
 **Criteri de revisió.** Distingiu la convenció dels títols del ressalt visual. La presència de separadors repetits és una ampliació editorial de la guia. Una ela geminada no separa elements d’una llista.
 
+- [Claude-isms, desembre (120)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#10-from-the-write-for-humans-skill) **Emojis com a vinyetes.** Comproveu que les etiquetes de les seccions es puguin entendre sense interpretar l’emoji.
+
 ### Restes de conversa amb l’assistent
 
 Una resposta pot contenir dues veus. Una s’adreça a qui ha fet l’encàrrec i l’altra al públic final. Si es copien juntes, canvien el destinatari dins del mateix text.
@@ -673,6 +806,8 @@ La nota personal acompanya l’avís i es pot enviar a qui l’ha encarregat.
 - **Ús justificat.** "Aquí tens la resposta" en un diàleg citat.
 
 **Criteri de revisió.** Separeu el missatge que rep l’editor del fragment destinat al públic. Si l’encàrrec és documentar la conversa, les intervencions es poden mantenir amb els torns identificats.
+
+- [Claude-isms, setembre (75)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Marques de conversa.** Reviseu també els avisos sobre el límit de coneixement del model que hagin passat al document final.
 
 ### Acumulació de reserves
 
@@ -689,6 +824,9 @@ La primera paraula ja presenta una hipòtesi. La prova consistirà a carregar la
 
 **Criteri de revisió.** Assigneu cada reserva a una afirmació. Si dues expressen el mateix grau de dubte sobre el mateix fet, comproveu si en podeu treure una sense alterar la probabilitat.
 
+- [Claude-isms, setembre (6)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Reserves superposades.** Distingiu la incertesa sobre la dada de la incertesa sobre la causa. Poden justificar dos matisos.
+- [Claude-isms, desembre (109)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Hipòtesi reiterada.** Marqueu on comença i on acaba la hipòtesi. Repetiu la reserva si una frase es pot llegir sola.
+
 ### Omplir buits amb conjectures
 
 Una dada absent pot donar peu a una hipòtesi. Si la manca d’informació és l’únic indici, el lector pot prendre una conjectura per una explicació documentada.
@@ -704,6 +842,8 @@ La datació probable continua sent una hipòtesi. La manca de data no és cap pr
 - **Ús justificat.** La llavor podria haver germinat abans. És una hipòtesi que provarem demà.
 
 **Criteri de revisió.** Distingiu què falta al registre del que proposeu com a hipòtesi. Canviar "probablement" per "és probable" manté la conjectura. Cal explicar si té algun indici a favor.
+
+- [Claude-isms, desembre (118)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#9-from-the-ste80-humanizer) **Llacunes atribuïdes al coneixement.** Distingiu "aquest document no ho especifica" de "no hi ha informació". La segona afirmació és més àmplia.
 
 ### Instruccions que descriuen una actualització
 
@@ -737,6 +877,9 @@ El verb manté l’obligació i la frase identifica la responsable.
 
 **Criteri de revisió.** Identifiqueu qui té l’obligació d’actuar. Les instruccions poden deixar el subjecte implícit si ja queda clar pel context. Si hi ha diversos responsables possibles, consulteu el protocol abans d’assignar-los la feina.
 
+- [Claude-isms, setembre (80)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Agent i acció.** Busqueu qui pot executar cada acció. Si l’agent es desconeix, conserveu la incertesa.
+- [Claude-isms, desembre (98)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Agent omès en una incidència.** Distingiu qui ha notificat l’error de qui l’ha causat. No deduïu l’un a partir de l’altre.
+
 ### Guionets traslladats de l’anglès
 
 En grups com "centrada en l’alumnat", els guionets poden provenir d’una traducció mecànica. Comproveu la construcció catalana abans de copiar la unió gràfica dels mots anglesos.
@@ -751,6 +894,50 @@ Els mots formen un grup sintàctic. Podem comprovar-ho ampliant el complement am
 - **Ús justificat.** La proposta té vint-i-dues pàgines.
 
 **Criteri de revisió.** La font anglesa tracta compostos que conserven el guionet en posició predicativa. En català es revisen grups de mots units artificialment. L’ortografia de cada compost català s’ha de comprovar per separat.
+
+- [Claude-isms, desembre (128)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#11-from-shreya-shankars-plain-writing-skill) **Adjectiu compost amb guionets.** Si el compost imita una forma anglesa, expliqueu la propietat amb una expressió catalana entenedora.
+
+### Repetició de l’encàrrec abans de respondre
+
+De vegades la resposta comença reproduint la petició sencera. Si l’encàrrec ja és visible, aquesta repetició pot retardar la resposta.
+- **Esborrany.** Em demaneu que us digui a quina hora obrim. Obrim a les vuit.
+**Revisió possible.** Obrim a les vuit.
+La resposta inclou l’hora i conserva qui obre.
+- **Esborrany.** M’heu demanat que us expliqui com desar el text. Premeu Desa.
+**Revisió possible.** Per desar el text, premeu Desa.
+La finalitat del botó queda explícita fins i tot fora del xat.
+**Usos justificats**
+
+- Abans de començar, confirmeu si voleu el resum en català.
+- Ens demaneu el calendari del curs vinent, però només tenim el d’enguany.
+
+La pregunta resol una ambigüitat i la segona resposta distingeix els dos cursos.
+
+**Criteri de revisió.** Comproveu si el resum resol cap dubte sobre l’abast. Manteniu les condicions que afecten el resultat.
+
+- [Claude-isms, setembre (9)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Eco de l’encàrrec.** Una reformulació pot ser útil si fixa una condició ambigua abans de començar la feina.
+
+### Crides promocionals dins d’instruccions
+
+Una petició de seguir un canal pot semblar un pas obligatori. Si es vol conservar l’oferta, separeu-la de la tasca i expliqueu-ne el caràcter voluntari.
+- **Esborrany.** Deseu el treball. No oblideu subscriure-us al canal del centre!
+**Revisió possible.** Deseu el treball.  
+Opcionalment, us podeu subscriure al canal del centre.
+La subscripció continua disponible i queda separada de l’acció de desar.
+- **Esborrany.** Tanqueu la sessió. No us oblideu de seguir-nos a les xarxes!
+**Revisió possible.** Tanqueu la sessió.  
+Si voleu, ens podeu seguir a les xarxes.
+El segon paràgraf diferencia la invitació de la instrucció.
+**Usos justificats**
+
+- Per rebre el butlletí, subscriviu-vos a la llista.
+- Si voleu veure els assajos, ens podeu seguir al canal de música.
+
+La primera subscripció és funcional i la segona invitació és explícitament opcional.
+
+**Criteri de revisió.** Comproveu si la subscripció és necessària per rebre el servei. Preserveu la invitació en un apartat diferenciat quan sigui opcional.
+
+- [Claude-isms, desembre (124)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#10-from-the-write-for-humans-skill) **Crida promocional.** Separeu l’acció necessària per completar la tasca de la invitació a seguir el canal.
 
 ## Precisió i estructura
 
@@ -771,6 +958,8 @@ L’acció de parlar concreta el sentit del pont en aquest cas.
 
 **Criteri de revisió.** Desfeu la metàfora amb un verb concret. Si una biblioteca és "el cor" de l’escola, esbrineu quina activitat hi reuneix la comunitat. No pressuposeu quina és.
 
+- [Claude-isms, setembre (79)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#5-whole-text-tells) **Metàfora convencional.** Dues imatges diferents poden repetir la mateixa idea. Comproveu quina propietat del fenomen explica la metàfora.
+
 ### Anuncis que repeteixen el contingut
 
 Un anunci breu com "dues coses per recordar" pot repetir el que ve tot seguit. En altres casos, qui escriu explica que donarà una instrucció i tot seguit la dona.
@@ -786,6 +975,9 @@ La consigna es dona abans de començar. No cal anunciar-la ni convertir aquest m
 - **Ús justificat.** En una audioguia, "A continuació sentireu la veu de l’artista".
 
 **Criteri de revisió.** Distingiu l’etiqueta que anuncia quants punts vindran de la frase que anuncia què farà qui escriu. Totes dues poden retardar l’avís si la informació ja es pot donar directament.
+
+- [Claude-isms, setembre (24)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#2-from-an-external-register-review) **Dos punts per crear expectació.** A "La dada que faltava: dotze baixes", valoreu si el primer tram identifica realment la dada o només en prepara l’efecte.
+- [Claude-isms, desembre (117)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#9-from-the-ste80-humanizer) **Comentari sobre el document.** Si la taula ja és visible, destaqueu la comparació que se’n desprèn. Manteniu les referències útils per navegar.
 
 ### Una dada convertida en regla general
 
@@ -848,6 +1040,8 @@ El verb inicial diu què ha de fer l’alumne. Conservaríem el nom si la consig
 
 **Criteri de revisió.** Recupereu el verb que hi ha dins el nom d’acció. Si el nom designa un producte ja existent que cal examinar, convertir-lo en verb pot canviar la feina demanada.
 
+- [Claude-isms, setembre (84)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Acció expressada amb un verb.** En una consigna, proveu una forma verbal directa. El temps verbal ha de conservar la cronologia original.
+
 ### Entradeta que repeteix l’índex
 
 Una entradeta que enumera els apartats ja visibles a l’índex desaprofita l’ocasió d’explicar què ha descobert l’autor. En un resum autònom, avançar l’estructura pot orientar la lectura.
@@ -864,6 +1058,50 @@ El lector coneix el tema, la comparació que s’ha fet i la conclusió.
 - **Ús justificat.** En un àudio, "Primer escoltareu el relat i després les preguntes".
 
 **Criteri de revisió.** Compareu l’entradeta amb els encapçalaments que es veuen tot seguit. Quan tots dos diuen el mateix, feu servir l’espai inicial per avançar una troballa documentada.
+
+- [Claude-isms, setembre (37)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#3-added-from-the-declauding-skill) **Preàmbul.** Un índex llarg pot orientar. En una instrucció breu, proveu de començar pel primer pas.
+- [Claude-isms, desembre (105)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Preàmbul que retarda l’ajuda.** En una guia d’incidències, poseu primer la instrucció que permet recuperar la feina.
+
+### Recompte que no coincideix amb la llista
+
+El nombre anunciat crea una expectativa. Si la llista sembla incompleta, comproveu si hi falta un element o si s’ha arrossegat una xifra d’una versió anterior.
+- **Esborrany.** Cal portar tres materials: paper i cola.
+**Revisió possible.** Cal portar dos materials: paper i cola.
+Suposem que la llista de material està confirmada. Si hi falta el tercer material, cal recuperar-lo.
+- **Esborrany.** Hi ha dos torns: matí, tarda i nit.
+**Revisió possible.** Hi ha tres torns: matí, tarda i nit.
+L’horari confirma que cada franja correspon a un torn diferent.
+**Usos justificats**
+
+- Hi ha dos torns: matí i tarda.
+- Cal portar tres materials: paper, cola i fil.
+
+El nombre anunciat coincideix amb els elements de cada llista.
+
+**Criteri de revisió.** Abans de canviar el nombre, confirmeu que la llista és completa. El laboratori només compta enumeracions simples.
+
+- [Claude-isms, desembre (95)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Recompte incoherent.** Compteu elements del mateix nivell. Una subllista pot desglossar un sol pas.
+
+### Llistes sense criteri d’agrupació
+
+Els ordinals poden introduir accions successives o opcions independents. Una frase inicial ajuda a saber si cal completar tota la llista.
+- **Esborrany.** Primer, enviar un correu. Segon, trucar a secretaria.
+**Revisió possible.** Podeu triar com contactar amb secretaria. Podeu enviar un correu o trucar-hi.
+En aquest centre n’hi ha prou amb una de les dues vies. No s’han de fer totes dues gestions.
+- **Esborrany.** Primer, obrir el fitxer. Segon, desar una còpia.
+**Revisió possible.** Per fer una còpia, obriu el fitxer i després deseu-ne una còpia.
+En aquest procediment cal seguir l’ordre indicat.
+**Usos justificats**
+
+- Teniu dues opcions. Primer, enviar un correu. Segon, trucar a secretaria.
+- Per crear una còpia, primer obriu el fitxer i després deseu-lo amb un altre nom.
+
+L’entrada distingeix una tria d’un procediment.
+
+**Criteri de revisió.** Abans de presentar els elements, comproveu si es pot triar i si l’ordre és obligatori.
+
+- [Claude-isms, setembre (85)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Avís abans d’una bifurcació.** Si hi ha recorreguts diferents, indiqueu a qui correspon cadascun abans d’enumerar-los.
+- [Claude-isms, setembre (92)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Nom de la llista.** Abans de "primer" i "segon", expliqueu si s’enumeren passos o alternatives.
 
 ## Abast i certesa
 
@@ -884,6 +1122,8 @@ Context fictici. L’autor aclareix que "els joves" són els alumnes de les dues
 
 **Criteri de revisió.** La mostra i la conclusió han de parlar del mateix grup. Subratlleu a qui s’ha preguntat i a qui s’atribueix l’opinió. Si els grups difereixen, expliqueu quin pas permet generalitzar.
 
+- [Claude-isms, desembre (100)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Abast excessiu d’una dada.** Manteniu el denominador i el grup de referència al costat del percentatge.
+
 ### Adverbis i locucions de certesa
 
 Un adverbi pot presentar la conclusió com una cosa que ningú no discutiria. L’efecte és especialment fort quan les dades admeten més d’una explicació.
@@ -898,6 +1138,10 @@ La frase atribueix l’augment a la cartellera amb la mateixa fermesa. Cal poder
 - **Ús justificat.** Sens dubte, ha estat el meu millor estiu (diari personal).
 
 **Criteri de revisió.** Comproveu si l’adverbi presenta com a evident una relació que el lector encara ha de poder discutir. Treure’l deixa intacta l’afirmació causal, que continua necessitant proves.
+
+- [Claude-isms, setembre (88)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Estat de l’afirmació.** A "ha funcionat fins ara", conserveu el límit temporal de la prova.
+- [Claude-isms, setembre (89)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Fidelitat al grau de certesa.** Compareu "sospito que" amb "sé que". Només el text de partida permet decidir si s’ha exagerat la certesa.
+- [Claude-isms, desembre (97)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Intensificador de certesa.** Si el resultat sembla evident per un càlcul, exposeu-lo perquè es pugui seguir.
 
 ### Eines que semblen prendre decisions
 
@@ -965,6 +1209,47 @@ La frase precisa a partir de quan compta "mai" i conserva tot el període.
 
 **Criteri de revisió.** Delimiteu el període i el conjunt examinat abans de fer servir "mai" o "ningú". Un registre complet pot justificar una negació absoluta dins dels límits del registre.
 
+### Previsions presentades com a resultats
+
+Una previsió i una observació poden compartir xifra. El verb i la procedència de la dada permeten distingir-les.
+- **Esborrany.** Segons la previsió, hem registrat 80 visites per a demà.
+**Revisió possible.** Preveiem 80 visites per a demà.
+La xifra correspon a visites previstes. Si fossin reserves rebudes, caldria anomenar-les reserves.
+- **Esborrany.** Segons la projecció, hem mesurat un estalvi del 12 % per al curs vinent.
+**Revisió possible.** La projecció situa l’estalvi del curs vinent en un 12 %.
+El percentatge i el període es mantenen com a estimació.
+**Usos justificats**
+
+- Hem registrat 80 reserves per a demà.
+- La previsió era del 12 % i l’estalvi mesurat ha estat del 9 %.
+
+Una reserva ja es pot comptar. La segona frase identifica les dues fonts de la xifra.
+
+**Criteri de revisió.** Comproveu el document de partida. Si només hi ha una estimació, indiqueu-ho al costat del nombre i conserveu-ne el marge.
+
+- [Claude-isms, setembre (93)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Resultat previst i antecedents.** Si hi ha dades de proves prèvies, separeu-les de la previsió nova i indiqueu a quin període corresponen.
+- [Claude-isms, desembre (96)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Predicció presentada com a mesura.** Comproveu d’on surt la xifra abans de triar entre "preveiem" i "hem registrat".
+
+### Quantitats vagues amb recompte disponible
+
+Una expressió com "gairebé tothom" pot amagar el pes d’una excepció. Si el text ja dona el total i el nombre de casos, contrasteu-los amb la descripció.
+- **Esborrany.** Gairebé tothom hi va votar a favor: 6 de 10 participants.
+**Revisió possible.** Hi van votar a favor 6 de 10 participants.
+Hi ha majoria, però quatre persones de deu no hi han votat a favor.
+- **Esborrany.** Pràcticament tots els equips van acabar: 7 de 12 equips.
+**Revisió possible.** Van acabar 7 dels 12 equips.
+Cinc equips queden fora de l’afirmació. La fracció permet valorar-ne el pes.
+**Usos justificats**
+
+- Gairebé tothom va venir: 99 de 100 participants.
+- Segons la tutora, hi havia força famílies. No es va fer cap recompte.
+
+En un cas la xifra avala l’aproximació. En l’altre s’identifica la persona que fa l’estimació.
+
+**Criteri de revisió.** Comproveu el denominador i manteniu-lo al costat del recompte. Per convidar a revisar expressions com "gairebé tothom", el laboratori assenyala proporcions inferiors al 85 %. És un llindar de prova, sense valor normatiu. Eviteu inventar una xifra per substituir una aproximació.
+
+- [Claude-isms, desembre (127)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#11-from-shreya-shankars-plain-writing-skill) **Quantitat imprecisa.** Si teniu el recompte, doneu el nombre de casos i el total. Si falta, manteniu l’aproximació.
+
 ## To i relació amb el lector
 
 ### Anuncis de sinceritat
@@ -982,6 +1267,9 @@ Si cada comentari comença amb "si he de ser sincer" o "francament", la fórmula
 
 **Criteri de revisió.** Observeu què passaria si el lector comencés pel fet que es confessa. Si la vacil·lació retrata qui parla, forma part del relat. En un comentari rutinari pot ser només un preàmbul.
 
+- [Claude-isms, setembre (1)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Sinceritat anunciada.** En un informe, "una valoració honesta" diu poc sobre què s’ha comprovat. Indiqueu si s’hi han consignat també els resultats adversos.
+- [Claude-isms, setembre (63)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Franquesa de fórmula.** En un diàleg, "mira" pot demanar el torn. Reviseu-lo si només reclama credibilitat.
+
 ### Negació final amb el verb elidit
 
 El contrast perd precisió si el lector ha de reconstruir què nega el final de la frase. Quan hi ha més d’una acció, cal aclarir si es neguen totes o només una part.
@@ -996,6 +1284,8 @@ Es mantenen les dues accions de la Sara. El text deixa obert si en Nil va arriba
 - **Ús justificat.** La primera mostra es va dissoldre. La segona no.
 
 **Criteri de revisió.** Recupereu el verb que faltaria després del "no". Si hi ha dues accions possibles, el final contundent pot ocultar una ambigüitat. L’anglès pot deixar l’auxiliar sol. En català, el contrast pot recaure en l’adverbi.
+
+- [Claude-isms, setembre (60)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **El·lipsi verbal.** En català també es pot ometre tot el predicat després de "no". Recupereu-lo si hi ha més d’una lectura.
 
 ### Importància atribuïda a posteriori
 
@@ -1014,6 +1304,9 @@ La frase conserva la mirada retrospectiva i explica què es va poder recuperar.
 
 **Criteri de revisió.** Substituïu "per això" pel fet anterior. La mirada retrospectiva és útil si permet veure quina conseqüència va tenir la decisió. Si només repeteix que va ser important, falta aquest vincle.
 
+- [Claude-isms, setembre (11)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Retorn sense informació nova.** Després de "i justament per això", busqueu la conseqüència concreta que encara no s’havia explicat.
+- [Claude-isms, setembre (59)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Importància retrospectiva.** Si el relat explica per què una decisió va importar, identifiqueu la conseqüència que va tenir.
+
 ### Explicacions reduïdes a un sol factor
 
 Reduir una feina a una única idea pot esborrar factors que continuen sent necessaris. Comproveu l’abast de mots com "tot" i "únic".
@@ -1030,6 +1323,8 @@ S’acota la conclusió a l’experiència que l’autor volia explicar. "Només
 - **Ús justificat.** L’única solució de x + 1 = 2 és x = 1.
 
 **Criteri de revisió.** Comproveu si l’explicació exclou totes les altres causes. Si es tracta d’una convicció personal, atribuir-la a qui la defensa en conserva la força i n’aclareix l’abast.
+
+- [Claude-isms, setembre (47)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Explicació exclusiva.** Comproveu si el factor es presenta com a necessari, suficient o simplement influent.
 
 ### Titulars de desaparició
 
@@ -1048,6 +1343,51 @@ La decisió s’atribueix al centre que l’ha presa.
 
 **Criteri de revisió.** Determineu l’abast del canvi. Si la mesura afecta un sol curs o un sol centre, indiqueu-ho al titular. El final d’una pràctica local pot ser una notícia sense anunciar-ne la desaparició general.
 
+- [Claude-isms, setembre (58)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Mort figurada.** Distingiu la retirada efectiva d’un recurs de l’opinió que ha quedat antiquat.
+
+### Acord automàtic abans de respondre
+
+L’elogi pot donar per bona una premissa que la resposta desmenteix. Llegiu la primera frase al costat de la dada que segueix.
+- **Esborrany.** Teniu tota la raó! De fet, el termini acaba divendres i no dijous.
+**Revisió possible.** El termini acaba divendres. La data de dijous és incorrecta.
+La data corregeix la proposta de dijous. Donar la raó a qui l’ha proposada crea una contradicció.
+- **Esborrany.** Excel·lent pregunta! La matrícula és gratuïta.
+**Revisió possible.** La matrícula és gratuïta.
+La resposta resol el dubte sense qualificar la pregunta.
+**Usos justificats**
+
+- Teniu raó en el càlcul perquè heu descomptat els dies festius.
+- Gràcies per avisar-nos de l’error en la data.
+
+En el primer cas es justifica l’acord. En el segon s’agraeix una acció concreta.
+
+**Criteri de revisió.** Separeu la cortesia de l’acord amb el contingut. Manteniu un reconeixement concret si hi ha motius per fer-lo.
+
+- [Claude-isms, setembre (2)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Acord automàtic.** Comproveu si l’elogi inicial avala una premissa que la resposta després corregeix.
+- [Claude-isms, setembre (7)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Disponibilitat de fórmula.** En una resposta ja resolta, "estaré encantat d’ajudar-vos" pot ajornar la primera dada útil. Conserveu una oferta concreta d’ajuda posterior.
+- [Claude-isms, setembre (17)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Entusiasme acumulat.** Si després de donar la raó ve un elogi de la pròpia solució, reviseu cada afirmació per separat.
+
+### Invitacions buides a aturar-se
+
+Una ordre de reflexionar pot donar pes a la frase anterior sense orientar la lectura. En una activitat, és útil indicar la tasca que es farà durant la pausa.
+- **Esborrany.** Han faltat dotze alumnes. Atureu-vos un moment a pensar-hi.
+**Revisió possible.** Han faltat dotze alumnes.
+La xifra queda disponible per valorar-la sense imposar una reacció.
+- **Esborrany.** La meitat del grup va triar poesia. Deixeu que això ressoni.
+**Revisió possible.** La meitat del grup va triar poesia.
+La proporció es conserva. La invitació final no especificava cap feina.
+**Usos justificats**
+
+- Atureu-vos un moment a comparar els dos mapes.
+- Penseu-hi abans de votar i anoteu els dubtes.
+
+Comparar els mapes i preparar la votació donen sentit a la pausa.
+
+**Criteri de revisió.** Busqueu una acció concreta després de la invitació. En un discurs oral, la pausa també pot tenir una funció expressiva.
+
+- [Claude-isms, setembre (45)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Pausa ordenada.** Si es demana una pausa, cal poder dir què hi farà el lector.
+- [Claude-isms, setembre (55)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Invitació a desconfiar.** Canvieu "no em cregueu perquè sí" per una comprovació concreta si ja se sap com fer-la.
+
 ## Sintaxi i comprensió
 
 ### Cadenes de complements del nom
@@ -1064,6 +1404,8 @@ El protocol explica com gestionar les peticions. Demanar un canvi i gestionar la
 - **Ús justificat.** Servei de Recursos Educatius (nom del servei).
 
 **Criteri de revisió.** Llegiu la cadena començant per l’últim nom. Si "de material" pot dependre de més d’un nom, un verb pot aclarir la relació. En anglès, els noms acostumen a acumular-se davant del nucli. Aquí la dificultat prové dels complements encadenats.
+
+- [Claude-isms, desembre (121)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#10-from-the-write-for-humans-skill) **Noms acumulats.** Desplegueu els noms creats per agrupar conceptes i expliqueu quina relació tenen.
 
 ### Verbs poc transparents creats a partir de noms
 
@@ -1110,6 +1452,9 @@ El viatger troba l’avís de retard al començament. La causa conserva tots els
 
 **Criteri de revisió.** Llegiu junts el subjecte i el verb. Si així queda clara la concordança, proveu de moure l’incís sense perdre’n el contingut ni alterar a què es refereix.
 
+- [Claude-isms, setembre (18)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#1-caught-in-our-own-text) **Marc narratiu imposat.** Localitzeu el verb principal. Si costa arribar-hi perquè la frase imita una narració aliena al tema, separeu el marc de l’acció.
+- [Claude-isms, setembre (81)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Càrrega inicial.** Proveu de situar un subjecte breu al costat del verb i traslladar la precisió al final.
+
 ### Relatives que deixen la conseqüència al final
 
 En una frase llarga, "cosa que" o "fet que" pot relegar al final la conseqüència més important. Si hi ha diversos fets previs, també pot quedar poc clar quin n’és la causa.
@@ -1126,6 +1471,70 @@ Es manté el conjunt de les obres com a antecedent. No es pot atribuir tot el so
 - **Ús justificat.** Va nevar, fet que va impedir el pas.
 
 **Criteri de revisió.** Resseguiu l’antecedent de "cosa que". El patró anglès també posa l’accent en les conseqüències relegades al final de diverses frases. Una relativa catalana aïllada amb referent clar és habitual.
+
+### Connectors que confonen la relació entre idees
+
+Dos connectors seguits poden donar instruccions de lectura incompatibles o repetir la mateixa relació. Rellegiu les frases per decidir si hi ha una conseqüència o una concessió.
+- **Esborrany.** Plou. Per tant, per això ajornem la sortida.
+**Revisió possible.** Plou i per això ajornem la sortida.
+La causa de l’ajornament es manté amb un sol enllaç.
+- **Esborrany.** Tot i que plovia, però vam sortir.
+**Revisió possible.** Tot i que plovia, vam sortir.
+La concessió ja indica que la pluja podia impedir la sortida.
+**Usos justificats**
+
+- Tot i que plovia, vam sortir amb impermeable.
+- La porta era tancada. Per tant, vam esperar a fora.
+
+Cada connector orienta la lectura sense duplicar la relació.
+
+**Criteri de revisió.** Si no coneixeu la causa, manteniu els fets separats. Un connector causal necessita una relació que l’original sostingui.
+
+- [Claude-isms, setembre (87)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Relació expressada pel connector.** Distingiu si la frase següent aporta una causa o introdueix una excepció.
+- [Claude-isms, setembre (91)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Concessió i excepció.** Acosteu l’excepció a la regla perquè quedi clar a quins casos s’aplica.
+- [Claude-isms, desembre (108)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Fets sense nexe explícit.** Si només consta la successió dels fets, preserveu l’ordre sense atribuir-hi causalitat.
+
+### Demostratius amb més d’un antecedent
+
+Després d’explicar diversos fets, "això" pot referir-se al darrer o a tots plegats. Identifiqueu el fet que permet entendre la frase següent.
+- **Esborrany.** Va ploure i es va espatllar l’autocar. Això va obligar a suspendre la visita.
+**Revisió possible.** Va ploure i es va espatllar l’autocar. L’avaria va obligar a suspendre la visita.
+En aquest exemple, el comunicat atribueix la suspensió a l’avaria. Sense aquesta dada, caldria preguntar-ho.
+- **Esborrany.** Vam obrir una aula i vam contractar una monitora. Això va permetre ampliar el grup.
+**Revisió possible.** Vam obrir una aula i vam contractar una monitora. Totes dues mesures van permetre ampliar el grup.
+Aquí el centre confirma que calien les dues mesures.
+**Usos justificats**
+
+- Es va espatllar l’autocar. Això va obligar a suspendre la visita.
+- Vam obrir una aula i vam contractar una monitora. La nova aula té finestres al pati.
+
+En el primer cas només hi ha un fet disponible. En el segon es reprèn el nom de l’espai.
+
+**Criteri de revisió.** Substituïu el demostratiu pel referent que consti a l’original. Si hi ha dubte, consulteu qui ha escrit el text.
+
+- [Claude-isms, setembre (82)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Informació coneguda abans de la nova.** Comenceu per la dada que connecta amb el paràgraf anterior i presenteu després la novetat.
+- [Claude-isms, desembre (126)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#11-from-shreya-shankars-plain-writing-skill) **Demostratiu sense referent clar.** Substituïu "això" pel fet concret si hi ha diversos antecedents possibles.
+
+### Condicions entre el verb i el complement
+
+Un incís llarg pot obligar a tornar al verb per entendre què s’ha de lliurar o demanar. La dificultat augmenta quan la condició inclou una altra acció.
+- **Esborrany.** Porteu, si encara no heu lliurat la documentació del curs anterior, el certificat.
+**Revisió possible.** Si encara no heu lliurat la documentació del curs anterior, porteu el certificat.
+Es manté la condició que determina qui ha de portar el certificat.
+- **Esborrany.** Envieu, sempre que hàgiu rebut la confirmació de la plaça per correu, la sol·licitud.
+**Revisió possible.** Sempre que hàgiu rebut la confirmació de la plaça per correu, envieu la sol·licitud.
+La recepció de la confirmació continua sent un requisit previ.
+**Usos justificats**
+
+- Porteu, si podeu, el rebut.
+- Si el termini continua obert, envieu la petició.
+
+Un incís curt és fàcil de seguir. La segona condició ja precedeix el verb.
+
+**Criteri de revisió.** Proveu de situar la condició abans del verb. Comproveu que continuï afectant la mateixa acció.
+
+- [Claude-isms, setembre (83)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#6-readability-rules-on-the-positive-side) **Llargada segons la tasca.** Les xifres angleses no fixen un límit català. Comproveu si cal rellegir per relacionar l’acció amb l’objecte.
+- [Claude-isms, desembre (111)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Relació interrompuda.** Si entre el verb i el complement hi ha una condició extensa, llegiu-la al començament i compareu-ne l’abast.
 
 ## Instruccions i materials docents
 
@@ -1146,6 +1555,8 @@ S’explica la relació entre l’enquesta i les propostes i es conserva l’ord
 
 **Criteri de revisió.** Llegiu cada fletxa en veu alta amb un verb. Si una vol dir "després" i l’altra "amb l’objectiu de", expliciteu les relacions. La tipografia sola no garanteix que hi hagi causalitat.
 
+- [Claude-isms, desembre (101)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#7-caught-in-our-own-text-since-september) **Fletxes en prosa.** Indiqueu si la fletxa representa temps transcorregut, una transformació o una instrucció.
+
 ### Termes nous sense explicació
 
 El redactor coneix el nom intern d’una activitat. El lector nou ha de descobrir què amaga i quina tasca li correspon.
@@ -1162,6 +1573,8 @@ Es manté el nom del recurs i s’explica com es fa servir.
 - **Ús justificat.** El "minut blau" és la pausa que dediquem a revisar la puntuació.
 
 **Criteri de revisió.** Situeu-vos en la primera aparició del terme. Si el grup encara no l’ha après, expliqueu què ha de fer abans de reutilitzar el nom curt.
+
+- [Claude-isms, desembre (107)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Nom sense propietat.** El nom d’una eina no explica per què resol el problema. Descriviu-ne la funció pertinent.
 
 ### Llenguatge de fullet publicitari
 
@@ -1180,6 +1593,8 @@ La invitació conserva l’entusiasme i deixa que el lector decideixi si l’act
 
 **Criteri de revisió.** Identifiqueu què podrà fer el participant. Si el mateix adjectiu serviria per a qualsevol taller, busqueu el tret concret que motiva l’entusiasme. Mantingueu el to d’invitació si és l’encàrrec.
 
+- [Claude-isms, setembre (74)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **To turístic.** Feu explícit si l’elogi és una opinió de qui ha visitat el lloc o una afirmació de la guia.
+
 ### Restes del procés de preparació
 
 Un document destinat a l’alumnat pot conservar notes de treball, comprovacions internes o indicacions que només servien a l’equip que el preparava.
@@ -1194,6 +1609,55 @@ L’hora queda a l’avís. L’encàrrec pendent continua disponible per a qui 
 - **Ús justificat.** Versió provisional per al seminari (document de treball).
 
 **Criteri de revisió.** Localitzeu les notes que només necessita l’equip que prepara el material. Traslladeu-les a l’historial de treball i mantingueu a la versió d’aula les instruccions que afecten l’alumnat.
+
+- [Claude-isms, desembre (114)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Notes de procés.** Busqueu recordatoris com "la resta queda igual" que depenen d’un esborrany anterior.
+- [Claude-isms, desembre (122)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#10-from-the-write-for-humans-skill) **Història privada del treball.** Una decisió de maquetació pot ser útil en una memòria de disseny i sobrar en la guia d’ús.
+
+### Enllaços que no indiquen el destí
+
+Una invitació a clicar pot quedar sense sentit quan es llegeix fora del paràgraf. Doneu un nom al recurs i expliqueu què permet fer.
+- **Esborrany.** Per descarregar el formulari de matrícula, cliqueu aquí.
+**Revisió possible.** Descarregueu el formulari de matrícula.
+Enllaceu les paraules "formulari de matrícula" amb la mateixa adreça.
+- **Esborrany.** Per consultar els horaris del menjador, feu clic aquí.
+**Revisió possible.** Consulteu els horaris del menjador.
+Feu que "horaris del menjador" sigui el text de l’enllaç.
+**Usos justificats**
+
+- Descarregueu el plànol de la planta baixa.
+- Consulteu els criteris de correcció de la prova escrita.
+
+Els dos textos permeten identificar el recurs fins i tot dins d’una llista d’enllaços.
+
+**Criteri de revisió.** Llegiu el text de l’enllaç aïllat. Conserveu l’adreça original i comproveu el destí abans de descriure’l.
+
+- [Claude-isms, desembre (115)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Enllaç sense finalitat.** Indiqueu què trobarà el lector al destí i per a quina tasca ho necessita.
+
+### Primera frase que repeteix el títol
+
+Una guia pot començar cada apartat repetint l’encapçalament abans de donar cap instrucció. Compareu el títol amb la línia següent.
+- **Esborrany.** Horari del menjador  
+L’horari del menjador és el següent. Obrim a la una.
+**Revisió possible.** Horari del menjador  
+Obrim a la una.
+L’hora es troba immediatament sota el títol.
+- **Esborrany.** Com desar una còpia  
+Aquí us expliquem com desar una còpia. Obriu el menú Fitxer.
+**Revisió possible.** Com desar una còpia  
+Obriu el menú Fitxer.
+La instrucció inicial ja indica per on començar.
+**Usos justificats**
+
+- Horari del menjador
+L’horari del menjador canvia a partir de dilluns.
+- Com desar una còpia
+Per desar una còpia xifrada, activeu la protecció.
+
+La data i la condició de xifratge afegeixen informació.
+
+**Criteri de revisió.** Manteniu el títol per navegar. Feu que la primera frase indiqui el pas que cal seguir o aporti una dada.
+
+- [Claude-isms, desembre (116)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#9-from-the-ste80-humanizer) **Repetició del títol.** La primera frase sota l’encapçalament hauria de permetre avançar en la lectura.
 
 ## Divulgació i biografies
 
@@ -1216,6 +1680,10 @@ L’arxiu en conserva cartes sense signatura. La incertesa forma part del result
 
 **Criteri de revisió.** Intenteu substituir el vincle genèric per l’activitat documentada. Si desconeixeu el paper de la persona, deixeu constància del límit en comptes de fer-la responsable del projecte.
 
+- [Claude-isms, setembre (77)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#5-whole-text-tells) **Profunditat aparent.** Proveu de dir quin cas concret quedaria fora de l’afirmació. Si no n’hi ha cap, potser és massa vaga.
+- [Claude-isms, setembre (78)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#5-whole-text-tells) **Connexió reconstruïda pel lector.** Demaneu a dues persones que expliquin el vincle entre les frases. Si n’infereixen causes diferents, aclariu-lo.
+- [Claude-isms, desembre (106)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Catàleg sense conseqüència.** Després de cada prestació, expliqueu quina tasca permet fer si el text ha d’orientar una tria.
+
 ### Conclusions genèriques sobre el futur
 
 Alguns informes acaben amb una dificultat imprecisa i la promesa que tot millorarà. Prova de traslladar el final a un informe sobre un altre tema. Si hi encaixa sense canviar cap dada, torna al darrer resultat del treball.
@@ -1234,6 +1702,8 @@ El contrast sorprèn perquè les mesures contradiuen la previsió del grup.
 El pla explica com es reprendrà l’estudi. El futur verbal hi té una funció precisa.
 
 **Criteri de revisió.** Busqueu quin entrebanc persisteix i quin fet permet esperar una millora. Una promesa de futur es podria traslladar intacta a molts projectes. Una previsió raonada depèn del cas concret.
+
+- [Claude-isms, setembre (72)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Futur obert.** En lloc de confiar la resposta al temps, indiqueu quina informació falta i quan es podria obtenir.
 
 ### El títol convertit en nom propi
 
@@ -1483,6 +1953,8 @@ Llegiu juntes dues o més preguntes contigües. Comproveu si s’espera una resp
 
 **Criteri de revisió.** Distingiu una bateria de preguntes que obre una explicació d’un qüestionari que requereix respostes separades. La quantitat permet localitzar la sèrie, però cal llegir el que ve després.
 
+- [Claude-isms, setembre (56)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Preguntes acumulades.** Separeu les preguntes d’una entrevista de les que només preparen una resposta única.
+
 ### Inicis de frase repetits
 
 Busqueu tres o més frases seguides amb el mateix inici significatiu. Descarteu coincidències d’article o pronom. Distingiu una anàfora volguda d’una repetició accidental.
@@ -1494,6 +1966,9 @@ Busqueu tres o més frases seguides amb el mateix inici significatiu. Descarteu 
 - **Ús justificat.** Observeu el color. Observeu la forma. Observeu la textura. (tres camps independents).
 
 **Criteri de revisió.** Llegiu només els inicis. Un mot repetit pot ordenar instruccions independents o sostenir una anàfora. Si la repetició es produeix per inèrcia, reuniu les frases que comparteixen una mateixa acció.
+
+- [Claude-isms, setembre (52)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Mateix motlle sintàctic.** Compareu les frases després d’eliminar-ne el primer mot. La repetició pot afectar tota l’estructura.
+- [Claude-isms, setembre (53)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Anàfora.** En un discurs, repetir l’inici pot ajudar a recordar les demandes. En una acta, comproveu si es poden agrupar.
 
 ### Cadenes de negacions
 
@@ -1507,6 +1982,8 @@ Compteu les clàusules negatives consecutives, també les que comencen per "sens
 
 **Criteri de revisió.** Compteu les exclusions i compareu-ne l’abast. La regla anglesa agrupa repeticions de "no". La cerca de sèries amb "sense" i "ni" és una adaptació catalana.
 
+- [Claude-isms, setembre (43)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Negacions en sèrie.** Si cada negació descarta un risc diferent, manteniu-ne la llista.
+
 ### Coneixements que es pressuposen
 
 Reviseu les apel·lacions que donen per après un contingut. Comproveu si el públic ha fet l’activitat prèvia i si necessita recuperar el procediment.
@@ -1519,3 +1996,24 @@ Reviseu les apel·lacions que donen per après un contingut. Comproveu si el pú
 
 **Criteri de revisió.** Identifiqueu on s’ha ensenyat allò que es dona per après. Si hi ha una activitat compartida, esmenteu-la. Si el lector arriba per primer cop, doneu-li la informació que necessita.
 
+- [Claude-isms, setembre (46)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-09-11-claudisms-itemized/#4-added-from-simon-willisons-clich%C3%A9-highlighter) **Coneixement pressupostat.** Substituïu "com ja sabeu" per la referència al treball previ quan sigui pertinent.
+
+### Paràfrasis que repeteixen la mateixa frase
+
+Una reformulació pot ajudar a entendre un terme difícil. Si reprodueix les mateixes paraules en el mateix ordre, comproveu quina ajuda ofereix.
+- **Esborrany.** El termini acaba divendres. Dit d’una altra manera, el termini acaba divendres.
+**Revisió possible.** El termini acaba divendres.
+El segon enunciat repeteix la data i la mateixa formulació.
+- **Esborrany.** La biblioteca obre a les nou. És a dir, la biblioteca obre a les nou.
+**Revisió possible.** La biblioteca obre a les nou.
+L’hora no necessita aquesta segona lectura idèntica.
+**Usos justificats**
+
+- Cal un quòrum del 50 %, és a dir, la meitat dels membres.
+- El termini acaba divendres. Dit d’una altra manera, encara teniu dos dies.
+
+La primera reformulació explica un terme i la segona calcula el temps disponible.
+
+**Criteri de revisió.** Llegiu només la segona versió. Conserveu totes dues quan la segona aporti una precisió útil.
+
+- [Claude-isms, desembre (110)](https://ayourtch-llm.github.io/apchat-blog/posts/2026-12-08-claudisms-three-months-on/#8-from-jyn514s-writing-skills) **Segona paràfrasi.** Una reformulació es justifica si aporta una definició o un exemple que facilita la comprensió.
